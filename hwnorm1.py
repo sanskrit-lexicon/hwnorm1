@@ -1,371 +1,340 @@
 # -*- coding: utf-8 -*-
-""" hwnorm1.py
+"""hwnorm1.py
 
-To generate normalization of headwords of sanhw1.txt
+To generate normalization of headwords of sanhw1.txt.
 Documentation at https://github.com/sanskrit-lexicon/CORRECTIONS/issues/43.
-  
 """
-import sys, re
-import codecs
-import string
-from string import maketrans
 import datetime
+import re
 
-# Function to return timestamp
+
 def timestamp():
+	"""Return the current local timestamp."""
 	return datetime.datetime.now()
 
-def sanhw1():
-	fin = open('../CORRECTIONS/sanhw1/sanhw1.txt','r', encoding='utf-8');
-	lines = fin.readlines()
+
+def load_sanhw1(path='../CORRECTIONS/sanhw1/sanhw1.txt'):
+	"""Load (word, dicts) tuples from sanhw1.txt."""
 	output = []
-	for line in lines:
-		line = line.strip()
-		split = line.split(':')
-		word = split[0]
-		dicts = split[1].split(',')
-		output.append((split[0],dicts)) # Added a tuple of (word,dicts)
+	with open(path, 'r', encoding='utf-8') as fin:
+		for line in fin:
+			line = line.strip()
+			if not line:
+				continue
+			word, dicts_str = line.split(':', 1)
+			output.append((word, dicts_str.split(',')))
 	return output
 
-headwithdicts = sanhw1()
 
-def hw1():
-	global headwithdicts
-	output = []
-	for (word,dicts) in headwithdicts:
-		output.append(word)
-	return output
-hw1 = hw1()
+def extract_hw1(headwithdicts):
+	"""Return the list of headwords from (word, dicts) tuples."""
+	return [word for (word, _dicts) in headwithdicts]
+
 
 def rchop(thestring, ending):
+	"""Remove ending suffix from thestring if present."""
 	if thestring.endswith(ending):
 		return thestring[:-len(ending)]
-	else:
-		return thestring
- 
-# See https://github.com/sanskrit-lexicon/CORRECTIONS/issues/43#issuecomment-65781239
-log = open("conv1/log.txt","a", encoding="utf-8")
-log.write(str(timestamp())+"\n")
-anu = [(1,["AP90"]),(2,["AP","BEN","BOP","BUR","CAE","CCS","MD","MW","MW72","PW","PWG","SCH","SHS","STC","VCP","WIL","YAT"]),(3,["SKD","AP90","BHS","WIL","PW","PWG","VCP"]),(4,["YAT"]),(5,["AP","AP90","CAE","CCS","MD","MW","PW","PWG","STC"]),(6,["BUR","MW72","SHS","VCP","WIL","YAT","SKD"])]
-def anu(headwithdicts,dictionary,convention):
-	if convention == 1:
-		anuwords = []
-		nasalwords = []
-		anun = [] # anusvAra+nasal consecutively
-		mn = [] # m+nasal consecutively
-		anufile = open("conv1/"+dictionary+"_anuwords.txt","w", encoding="utf-8")
-		nasalfile = open("conv1/"+dictionary+"_nasalwords.txt","w", encoding="utf-8")
-		anunfile = open("conv1/"+dictionary+"_anunwords.txt","w", encoding="utf-8")
-		mnfile = open("conv1/"+dictionary+"_mnwords.txt","w", encoding="utf-8")
-		log = open("conv1/log.txt","a", encoding="utf-8")
-		for (word,dicts) in headwithdicts:
-			#if dictionary in dicts and re.search('M[kKgGcCjJwWqQtTdDpPbB]',word) and not re.search('s[aA]M[kKgGcCjJwWqQtTdDpPbB]',word):
-			if dictionary in dicts and re.search('M[kKgGcCjJwWqQtTdDpPbB]',word):
-				anuwords.append(word+":"+dictionary)
-				anufile.write(word+":"+dictionary+"\n")
-			if dictionary in dicts and re.search('[NYRnm][kKgGcCjJwWqQtTdDpPbB]',word):
-				nasalwords.append(word+":"+dictionary)
-				nasalfile.write(word+":"+dictionary+"\n")
-			#if dictionary in dicts and re.search('M[NYRnm]',word) and not re.search('s[aA]M[NYRnm]',word) and not re.search('Mmanya',word):
-			if dictionary in dicts and re.search('M[NYRnm]',word):
-				anun.append(word+":"+dictionary)
-				anunfile.write(word+":"+dictionary+"\n")
-			if dictionary in dicts and re.search('[NYRnm][NYRnm]',word):
-				mn.append(word+":"+dictionary)
-				mnfile.write(word+":"+dictionary+"\n")
-		print len(anuwords), "words with anusvAra+consonant pattern."
-		print len(nasalwords), "words with m+consonant pattern."
-		print len(anun), "words with anusvAra+nasal pattern."
-		print len(mn), "words with m+nasal pattern."
-		log.write(dict+":"+str(len(anuwords))+":"+str(len(nasalwords))+":"+str(len(anun))+":"+str(len(mn))+"\n")
-alldicts = ["ACC","CAE","AP90","AP","BEN","BHS","BOP","BUR","CCS","GRA","GST","IEG","INM","KRM","MCI","MD","MW72","MW","PD","PE","PGN","PUI","PWG","PW","SCH","SHS","SKD","SNP","STC","VCP","VEI","WIL","YAT"]
-"""
-for dict in alldicts:
-	print dict, "is being handled"
-	anu(headwithdicts,dict,1)
-	print
-log.write("-------------------------\n")
-log.close()
-"""
-def notinarray(list,word):
-	for member in list:
-		if re.search(member,word):
-			return False
-			break
-	else:
-		return True
-consonants = ['k','K','g','G','N','c','C','j','J','Y','w','W','q','Q','R','t','T','d','D','n','p','P','b','B','m','y','r','l','v','S','z','s','h']
-def normduplication(list,word):
-	global consonants
-	for con in consonants:
-		word = word.replace('r'+con+con,'r'+con)
-	if word in list:
-		return True
-	else:
-		return False
-def duplicatedlist():
-	global consonants
-	output = []
-	for con in consonants:
-		output.append("r"+con+con)
-	for member in ['rkK','rgG','rcC','rjJ','rwW','rqQ','rtT','rdD','rpP','rbB']: # See https://github.com/sanskrit-lexicon/hwnorm1/issues/1#issuecomment-158735703
-		output.append(member)
-	return output
-def normupasarga(list,word):
-	upasarga = ['pr','prati','praty','api','parA','apa','sam','saM','aBi','aBy','anu','anv','ava','nir','niH','niz','dur','duH','duz','vi','vy','A','ni','ny','aDi','aDy','ati','aty','su','sv','ut','ud','ul','prati','praty','pari','pary','upa']
-	for upas in upasarga:
-		if re.sub("^"+upas,'',word) in list:
-			return True
-			break
-	else:
-		return False
-def normanusvara(list,word):
-	word = re.sub('M([kKgG])','N\g<1>',word)
-	word = re.sub('M([cCjJ])','Y\g<1>',word)
-	word = re.sub('M([wWqQ])','R\g<1>',word)
-	word = re.sub('M([tTdD])','n\g<1>',word)
-	word = re.sub('M([pPbB])','m\g<1>',word)
-	word = re.sub('M$','m',word)
-	if word in list:
-		return True
-	elif normduplication(list,word):
-		return True
-	elif normupasarga(list,word):
-		return True
-	else:
-		return False
+	return thestring
 
-#violation11 = codecs.open('proberrors/11violation.txt','w','utf-8')
-#violation12 = codecs.open('proberrors/12violation.txt','w','utf-8')
-#violation13 = codecs.open('proberrors/13violation.txt','w','utf-8')
-#violation14 = codecs.open('proberrors/14violation.txt','w','utf-8')
-#violation21 = codecs.open('conv2/21violation.txt','w','utf-8')
-#violation31 = codecs.open('conv3/31violation.txt','w','utf-8')
-#violation32 = codecs.open('conv3/32violation.txt','w','utf-8')
-#violation33 = codecs.open('conv3/33violation.txt','w','utf-8')
-#violation34 = codecs.open('conv3/34violation.txt','w','utf-8')
-#rxx = codecs.open('conv2/rxx.txt','w','utf-8')
-violation41 = open('proberrors/41violation.txt','w', encoding='utf-8')
-#violation61 = codecs.open('proberrors/61violation.txt','w','utf-8')
-#violation62 = codecs.open('proberrors/62violation.txt','w','utf-8')
-exclusionlist12 = ['[sS][aA][M][kKgGcCjJwWqQtTdDpPbB]','k[iE][M][kKgGcCjJwWqQtTdDpPbB]','aMk[aA]r','BujaMg','yaMdin','aMtap','aMg','MDar','aMBA','Mpac','a[hl]aMk','ahaM','aMBav','h[iu]Mk','oMk','aMDam','annaMBaww','yaMd','aMkf','apAM','dv[Aa]Mdv','aMkaz','[aAiIuU]Mjaya','puraMDr','MGuz','Mdam','Mtud','alaM','Mgat','MBar','MpaSy','Mk[Aa]r','raTaMt','AMpati','AMkf','AsyaMDa','itTaM','idaM','idAnIM','AMd[aA]','^IMkf','ilIMDr','[aA]laMkr','DvaMjAnu','fRaMcaya','evaM','EdaM','kaM[jdD]','kawaMkaw','k[Aa]TaM','karaMDay','p[Aa]raMpar','kAMdiS','puM','k[Uu]laM','ASuMga','karRaM','kAM','kupyaMjara','koyaMpurI','kzudraM','MDa[my]','gAM','gomaRiMda','svayaMB','ciraM','cUMkfta','jIvaM','tadAnIM','timiM','naktaM','tUzRIM','tElaM','zaMDi','tv[aA]M','daM','dayyAM','puraMdar','dAnaM','dAMpaty','devAnAM','devIMDiyaka','dEnaM','dEyAM','dyAM','druhaMtara','D[Aa]naM','DiyaM','DarmaM','DuMDuM','DenuM','naraM','nikftiM','paRyaM','paraM','pAMkt','putraM','p[uO]raM','pfTivIM','prARaM','bAlaMBawwa','B[aA]gaM','makzuM','mahiM','mArtyuM','mitaM','mftyuM','sAyaM','yuDiM','rAtriM','rATaM','lakzmIM','lokaM','varzaM','v[iE]SvaM','vftaM','SataM','S[aA]truM','SayyaM','SarDaM','SAkaM','SunaM','SuBaM','SyEnaM','samaM','samitiM','sarvaM','sahasraM','sAkaM','sAtyaM','suKaM','sEr[ai]M','stanaM','sv[aA]yaM','svarRaM','hUM',]
-exclusionlist61 = ['kf$','^f$','^[gjdnBnvsh]f$']
-exclusionlist62 = ['[GcjJPtvs]ar$','kzar$','antar$','punar$','prAtar','ahar$','kmar$','vaDar$','uzar$','^UDar$','^janar$']
-def conventionviolation(word,dict):
-	global hw1
-	"""
-	if dict in ["AP90"] and re.search('[NYRnm][kKgGcCjJwWqQtTdDpPbB]',word):
-		print '11', word, dict
-		violation11.write(dict.lower()+":"+word+":"+word+":n:\n")
-	if dict in ["AP","BEN","BOP","BUR","CAE","CCS","MD","MW","MW72","PW","PWG","SCH","SHS","STC","VCP","WIL","YAT"] and re.search('M[kKgGcCjJwWqQtTdDpPbB]',word):
-		if dict in ["AP","AP90","CAE","CCS","IEG","MCI","MD","MW","PD","PW","PWG","SCH","SHS","STC","VEI","WIL"] and notinarray(exclusionlist12,word):
-			print '12', word, dict
-			violation12.write(dict.lower()+":"+word+":"+word+":n:\n")
-	if dict in ["SKD","AP90","BHS","WIL","VCP"] and re.search('M$',word) and not normanusvara(hw1,word[:-1]):
-		violation13.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '13', word, dict
-	if dict in ["SKD","VCP","SHS","WIL","YAT"] and re.search('r[kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh]',word) and not re.search('r[kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh][kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh]',word): # PD removed
-		violation21.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '21', word, dict
-	if dict in ["SKD","VCP","SHS","WIL","YAT"] and re.search('r[kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh][kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh]',word):
-		rxx.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '22', word, dict
-	# Convention 3 is too tricky to enter. Leaving it as it is now.
-	"""
-	if dict in ["AP","AP90","SKD","VCP"] and re.search('[MH]$',word): # and (notinarray(hw1,word[:-1]) ):
-		if word[0] == 'a' and (word[1:] in hw1 or normanusvara(hw1,word[1:]) ): # agardaBaH
-			#print word, dict, "passed 0.1"
-			pass
-		elif word[0:2] == 'an' and (word[2:] in hw1 or normanusvara(hw1,word[2:]) ): # anekaH
-			#print word, dict, "passed 0.2"
-			pass
-		elif word[:-1] not in hw1 and not normanusvara(hw1,word[:-1]):
-			if word[-2] in ["A"] and (word[:-2]+"a" in hw1 or normanusvara(hw1,word[:-2]+"a")): # unmanAH
-				#print word, dict, "passed 1"
-				pass
-			elif word[-2:] in ["AH"] and (word[:-2]+"as" in hw1 or normanusvara(hw1,word[:-2]+"as")): # ukTaSAH
-				#print word, dict, "passed 2"
-				pass
-			elif word[-2:] in ["aH"] and (word[:-2]+"as" in hw1 or normanusvara(hw1,word[:-2]+"as")): # akAmataH
-				#print word, dict, "passed 3"
-				pass
-			elif word[-2:] in ["EH"] and (word[:-2]+"Es" in hw1 or normanusvara(hw1,word[:-2]+"Es")): # uccEH
-				#print word, dict, "passed 4"
-				pass
-			else:
-				print '41', word, dict
-				violation41.write(dict.lower()+":"+word+":"+word+":n:\n")
-	"""
-	# Convention 5 would take much mind. Skipping for now.
-	if dict in ["CCS","PW","PWG","SCH",] and re.search('f$',word) and notinarray(exclusionlist61,word):
-		violation61.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '61', word, dict
-	if dict in ["AP","AP90","BEN","BOP","BUR","CAE","GRA","MD","MW","MW72","STC"] and re.search('ar$',word) and notinarray(exclusionlist62,word):
-		violation62.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '62', word, dict
-	if dict in ["SHS","WIL","GST","MW","MW72","PD","MD"] and re.search('ant$',word) and not re.search('^ant$',word):
-		violation31.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '31', word, dict
-	if dict in ["BEN","CAE","CCS","STC","SCH","BHS","PW","PWG","SCH"] and re.search('at$',word) and len(word)>4 and not re.search('[AM]Sat$',word) and not (re.search('[mv]at$',word) and dict in ['PW','PWG']) and not (word.endswith('vat') and rchop(word,'vat') in hw1) and word not in ['pfzat','jagat','camat','avocat','jAgrat','viyat','pawat','mahat','sanat','sarat']:
-		violation32.write(dict.lower()+":"+word+":"+word+":n:\n")
-		print '32', word, dict
-	"""
-	
-for (word,dicts) in headwithdicts:
-	for dict in dicts:
-		conventionviolation(word,dict)
-#violation11.close()
-#violation12.close()
-#violation14.close()
-violation41.close()
-#violation61.close()
-#violation62.close()
-   
-def norminflection(list,word):
-	output = []
-	if word not in output:
-		word = re.sub('([aA])H','\1',word)
-		word = re.sub('[aA]m','\1',word)
-		if word in list:
-			output.append(word)
+
+# See https://github.com/sanskrit-lexicon/CORRECTIONS/issues/43#issuecomment-65781239
+ANU_CONVENTIONS = [
+	(1, ["AP90"]),
+	(2, ["AP", "BEN", "BOP", "BUR", "CAE", "CCS", "MD", "MW", "MW72", "PW", "PWG", "SCH", "SHS", "STC", "VCP", "WIL", "YAT"]),
+	(3, ["SKD", "AP90", "BHS", "WIL", "PW", "PWG", "VCP"]),
+	(4, ["YAT"]),
+	(5, ["AP", "AP90", "CAE", "CCS", "MD", "MW", "PW", "PWG", "STC"]),
+	(6, ["BUR", "MW72", "SHS", "VCP", "WIL", "YAT", "SKD"]),
+]
+
+ALLDICTS = [
+	"ACC", "CAE", "AP90", "AP", "BEN", "BHS", "BOP", "BUR", "CCS", "GRA",
+	"GST", "IEG", "INM", "KRM", "MCI", "MD", "MW72", "MW", "PD", "PE",
+	"PGN", "PUI", "PWG", "PW", "SCH", "SHS", "SKD", "SNP", "STC", "VCP",
+	"VEI", "WIL", "YAT",
+]
+
+CONSONANTS = [
+	'k', 'K', 'g', 'G', 'N', 'c', 'C', 'j', 'J', 'Y',
+	'w', 'W', 'q', 'Q', 'R', 't', 'T', 'd', 'D', 'n',
+	'p', 'P', 'b', 'B', 'm', 'y', 'r', 'l', 'v', 'S', 'z', 's', 'h',
+]
+
+
+def anu(headwithdicts, dictionary, convention):
+	"""Extract anusvara/nasal pattern word lists for a dictionary."""
+	if convention != 1:
+		return
+	anuwords = []
+	nasalwords = []
+	anun = []  # anusvAra+nasal consecutively
+	mn = []  # m+nasal consecutively
+	with (
+		open("conv1/" + dictionary + "_anuwords.txt", "w", encoding="utf-8") as anufile,
+		open("conv1/" + dictionary + "_nasalwords.txt", "w", encoding="utf-8") as nasalfile,
+		open("conv1/" + dictionary + "_anunwords.txt", "w", encoding="utf-8") as anunfile,
+		open("conv1/" + dictionary + "_mnwords.txt", "w", encoding="utf-8") as mnfile,
+		open("conv1/log.txt", "a", encoding="utf-8") as log,
+	):
+		for (word, dicts) in headwithdicts:
+			if dictionary not in dicts:
+				continue
+			if re.search('M[kKgGcCjJwWqQtTdDpPbB]', word):
+				anuwords.append(word + ":" + dictionary)
+				anufile.write(word + ":" + dictionary + "\n")
+			if re.search('[NYRnm][kKgGcCjJwWqQtTdDpPbB]', word):
+				nasalwords.append(word + ":" + dictionary)
+				nasalfile.write(word + ":" + dictionary + "\n")
+			if re.search('M[NYRnm]', word):
+				anun.append(word + ":" + dictionary)
+				anunfile.write(word + ":" + dictionary + "\n")
+			if re.search('[NYRnm][NYRnm]', word):
+				mn.append(word + ":" + dictionary)
+				mnfile.write(word + ":" + dictionary + "\n")
+		print(len(anuwords), "words with anusvAra+consonant pattern.")
+		print(len(nasalwords), "words with m+consonant pattern.")
+		print(len(anun), "words with anusvAra+nasal pattern.")
+		print(len(mn), "words with m+nasal pattern.")
+		log.write(f"{dictionary}:{len(anuwords)}:{len(nasalwords)}:{len(anun)}:{len(mn)}\n")
+
+
+def notinarray(patterns, word):
+	"""Return True if none of the regex patterns match word."""
+	return not any(re.search(member, word) for member in patterns)
+
+
+def normduplication(hw_set, word):
+	"""Return True if removing post-r consonant duplication yields a known headword."""
+	for con in CONSONANTS:
+		word = word.replace('r' + con + con, 'r' + con)
+	return word in hw_set
+
+
+def duplicatedlist():
+	"""Return all post-r duplicated consonant clusters."""
+	output = ["r" + con + con for con in CONSONANTS]
+	# See https://github.com/sanskrit-lexicon/hwnorm1/issues/1#issuecomment-158735703
+	output.extend(['rkK', 'rgG', 'rcC', 'rjJ', 'rwW', 'rqQ', 'rtT', 'rdD', 'rpP', 'rbB'])
 	return output
-	
-def difflist(outputfile,list1,list2):
-	fout = open(outputfile,'w', encoding='utf-8')
-	difflist = list(set(list1) - set(list2))
-	difflist = sorted(difflist);
-	fout.write("\n".join(difflist))
-	fout.close()
+
+
+def normupasarga(hw_set, word):
+	"""Return True if stripping a leading upasarga yields a known headword."""
+	upasargas = [
+		'pr', 'prati', 'praty', 'api', 'parA', 'apa', 'sam', 'saM', 'aBi', 'aBy',
+		'anu', 'anv', 'ava', 'nir', 'niH', 'niz', 'dur', 'duH', 'duz', 'vi', 'vy',
+		'A', 'ni', 'ny', 'aDi', 'aDy', 'ati', 'aty', 'su', 'sv', 'ut', 'ud', 'ul',
+		'pari', 'pary', 'upa',
+	]
+	for upas in upasargas:
+		if re.sub("^" + upas, '', word) in hw_set:
+			return True
+	return False
+
+
+def normanusvara(hw_set, word):
+	"""Return True if anusvara/duplication/upasarga normalization yields a known headword."""
+	word = re.sub('M([kKgG])', r'N\g<1>', word)
+	word = re.sub('M([cCjJ])', r'Y\g<1>', word)
+	word = re.sub('M([wWqQ])', r'R\g<1>', word)
+	word = re.sub('M([tTdD])', r'n\g<1>', word)
+	word = re.sub('M([pPbB])', r'm\g<1>', word)
+	word = re.sub('M$', 'm', word)
+	return (
+		word in hw_set
+		or normduplication(hw_set, word)
+		or normupasarga(hw_set, word)
+	)
+
+
+EXCLUSIONLIST12 = [
+	'[sS][aA][M][kKgGcCjJwWqQtTdDpPbB]', 'k[iE][M][kKgGcCjJwWqQtTdDpPbB]',
+	'aMk[aA]r', 'BujaMg', 'yaMdin', 'aMtap', 'aMg', 'MDar', 'aMBA', 'Mpac',
+	'a[hl]aMk', 'ahaM', 'aMBav', 'h[iu]Mk', 'oMk', 'aMDam', 'annaMBaww',
+	'yaMd', 'aMkf', 'apAM', 'dv[Aa]Mdv', 'aMkaz', '[aAiIuU]Mjaya', 'puraMDr',
+	'MGuz', 'Mdam', 'Mtud', 'alaM', 'Mgat', 'MBar', 'MpaSy', 'Mk[Aa]r',
+	'raTaMt', 'AMpati', 'AMkf', 'AsyaMDa', 'itTaM', 'idaM', 'idAnIM',
+	'AMd[aA]', '^IMkf', 'ilIMDr', '[aA]laMkr', 'DvaMjAnu', 'fRaMcaya', 'evaM',
+	'EdaM', 'kaM[jdD]', 'kawaMkaw', 'k[Aa]TaM', 'karaMDay', 'p[Aa]raMpar',
+	'kAMdiS', 'puM', 'k[Uu]laM', 'ASuMga', 'karRaM', 'kAM', 'kupyaMjara',
+	'koyaMpurI', 'kzudraM', 'MDa[my]', 'gAM', 'gomaRiMda', 'svayaMB', 'ciraM',
+	'cUMkfta', 'jIvaM', 'tadAnIM', 'timiM', 'naktaM', 'tUzRIM', 'tElaM',
+	'zaMDi', 'tv[aA]M', 'daM', 'dayyAM', 'puraMdar', 'dAnaM', 'dAMpaty',
+	'devAnAM', 'devIMDiyaka', 'dEnaM', 'dEyAM', 'dyAM', 'druhaMtara',
+	'D[Aa]naM', 'DiyaM', 'DarmaM', 'DuMDuM', 'DenuM', 'naraM', 'nikftiM',
+	'paRyaM', 'paraM', 'pAMkt', 'putraM', 'p[uO]raM', 'pfTivIM', 'prARaM',
+	'bAlaMBawwa', 'B[aA]gaM', 'makzuM', 'mahiM', 'mArtyuM', 'mitaM', 'mftyuM',
+	'sAyaM', 'yuDiM', 'rAtriM', 'rATaM', 'lakzmIM', 'lokaM', 'varzaM',
+	'v[iE]SvaM', 'vftaM', 'SataM', 'S[aA]truM', 'SayyaM', 'SarDaM', 'SAkaM',
+	'SunaM', 'SuBaM', 'SyEnaM', 'samaM', 'samitiM', 'sarvaM', 'sahasraM',
+	'sAkaM', 'sAtyaM', 'suKaM', 'sEr[ai]M', 'stanaM', 'sv[aA]yaM', 'svarRaM', 'hUM',
+]
+EXCLUSIONLIST61 = ['kf$', '^f$', '^[gjdnBnvsh]f$']
+EXCLUSIONLIST62 = [
+	'[GcjJPtvs]ar$', 'kzar$', 'antar$', 'punar$', 'prAtar', 'ahar$',
+	'kmar$', 'vaDar$', 'uzar$', '^UDar$', '^janar$',
+]
+
+
+def conventionviolation(word, dictionary, hw_set, violation41):
+	"""Check word against convention 41 and log violations."""
+	if dictionary in ("AP", "AP90", "SKD", "VCP") and re.search('[MH]$', word):
+		if word.startswith('a') and (word[1:] in hw_set or normanusvara(hw_set, word[1:])):
+			return
+		if word.startswith('an') and (word[2:] in hw_set or normanusvara(hw_set, word[2:])):
+			return
+		if word[:-1] not in hw_set and not normanusvara(hw_set, word[:-1]):
+			if len(word) >= 2 and word[-2] == "A" and (word[:-2] + "a" in hw_set or normanusvara(hw_set, word[:-2] + "a")):
+				return
+			if len(word) >= 2 and word[-2:] in ("AH", "aH") and (word[:-2] + "as" in hw_set or normanusvara(hw_set, word[:-2] + "as")):
+				return
+			if len(word) >= 2 and word[-2:] == "EH" and (word[:-2] + "Es" in hw_set or normanusvara(hw_set, word[:-2] + "Es")):
+				return
+			print('41', word, dictionary)
+			violation41.write(dictionary.lower() + ":" + word + ":" + word + ":n:\n")
+
+
+def norminflection(hw_set, word):
+	"""Return normalized inflection variants present in hw_set."""
+	output = []
+	word = re.sub('([aA])H$', r'\1', word)
+	word = re.sub('([aA])m$', r'\1', word)
+	if word in hw_set:
+		output.append(word)
+	return output
+
+
+def difflist(outputfile, list1, list2):
+	"""Write sorted set difference list1 - list2 to outputfile."""
+	diff = sorted(set(list1) - set(list2))
+	with open(outputfile, 'w', encoding='utf-8') as fout:
+		fout.write("\n".join(diff))
+
+
 def triming(lst):
-	output = []
-	for member in lst:
-		member = str(member)
-		output.append(member.strip())
-	return output
-def exam(test,control,step,outfile):
+	"""Strip whitespace from all items in lst."""
+	return [str(member).strip() for member in lst]
+
+
+def exam(test, control, step, outfile):
+	"""Write suspect entries for manual review at a given normalization step."""
 	examinableentries = []
-	fout = open(outfile,'w', encoding='utf-8')
 	ok = []
 	test = sorted(test)
-	print "Writing suspect entries to", outfile
-	test1 = list(set(test)-set(control))
-	test1 = sorted(test1)
-	if step == 4:
-		for member in test:
-			if member in test1 and member not in control:
-				if member+"H" in control:
-					fout.write(member+"H\n")
-				elif member+"m" in control:
-					fout.write(member+"m\n")
+	print("Writing suspect entries to", outfile)
+	control_set = set(control)
+	test1 = set(test) - control_set
+	with open(outfile, 'w', encoding='utf-8') as fout:
+		if step == 4:
+			for member in test:
+				if member in test1:
+					if member + "H" in control_set:
+						fout.write(member + "H\n")
+					elif member + "m" in control_set:
+						fout.write(member + "m\n")
+					else:
+						print("Something is wrong")
+						raise SystemExit(1)
+					examinableentries.append(member)
 				else:
-					print "Something is wrong"
-					exit(1)
-				examinableentries.append(member)
-			else:
-				ok.append(member)
-	fout.close()
-	ok = list(set(ok))
-	ok = sorted(ok)
-	examinableentries = list(set(examinableentries))
-	examinableentries = sorted(examinableentries)
-	return [ok,examinableentries]
+					ok.append(member)
+	return [sorted(set(ok)), sorted(set(examinableentries))]
 
-def countlen():
-	global sanhw1
-	global hw1
-	global headwithdicts
-	hw1file = open('normalization/hw1.txt','w', encoding='utf-8')
-	hw1 = sorted(hw1)
-	hw1file.write("\n".join(hw1))
-	hw1file.close()
-	print "Total entries without normalization are", len(hw1)
+
+def countlen(hw1_list):
+	"""Run staged normalization and write hw1.txt through hw5.txt."""
+	hw1_sorted = sorted(hw1_list)
+	with open('normalization/hw1.txt', 'w', encoding='utf-8') as hw1file:
+		hw1file.write("\n".join(hw1_sorted))
+	print("Total entries without normalization are", len(hw1_sorted))
+
 	output = []
-	for word in hw1:
-		word = re.sub('N([kKgG])','M\g<1>',word)
-		word = re.sub('Y([cCjJ])','M\g<1>',word)
-		word = re.sub('R([wWqQ])','M\g<1>',word)
-		word = re.sub('n([tTdD])','M\g<1>',word)
-		word = re.sub('m([pPbB])','M\g<1>',word)
-		word = re.sub('m([Szs])','M\g<1>',word)
-		word = re.sub('M$','m',word)
+	for word in hw1_sorted:
+		word = re.sub('N([kKgG])', r'M\g<1>', word)
+		word = re.sub('Y([cCjJ])', r'M\g<1>', word)
+		word = re.sub('R([wWqQ])', r'M\g<1>', word)
+		word = re.sub('n([tTdD])', r'M\g<1>', word)
+		word = re.sub('m([pPbB])', r'M\g<1>', word)
+		word = re.sub('m([Szs])', r'M\g<1>', word)
+		word = re.sub('M$', 'm', word)
 		output.append(word)
-	hw2 = list(set(output))
-	hw2 = sorted(hw2)
-	print "Total entries with anusvAra normalization are", len(hw2)
-	hw2file = open('normalization/hw2.txt','w', encoding='utf-8')
-	hw2file.write("\n".join(hw2))
-	hw2file.close()
-	# Do duplication normalization
+	hw2 = sorted(set(output))
+	print("Total entries with anusvAra normalization are", len(hw2))
+	with open('normalization/hw2.txt', 'w', encoding='utf-8') as hw2file:
+		hw2file.write("\n".join(hw2))
+
 	duplicates = duplicatedlist()
-	singles = ['r'+con for con in consonants]
+	singles = ['r' + con for con in CONSONANTS] + ['rK', 'rG', 'rC', 'rJ', 'rW', 'rQ', 'rT', 'rD', 'rP', 'rB']
 	output1 = []
-	for member in ['rK','rG','rC','rJ','rW','rQ','rT','rD','rP','rB']:
-		singles.append(member)
 	for word in hw2:
-		for i in xrange(len(duplicates)):
-			word = word.replace(duplicates[i],singles[i])
+		for i in range(len(duplicates)):
+			word = word.replace(duplicates[i], singles[i])
 		output1.append(word)
-	hw3 = list(set(output1))
-	hw3 = sorted(hw3)
-	print "Total entries with duplication normalization are", len(hw3)
-	hw3file = open('normalization/hw3.txt','w', encoding='utf-8')
-	hw3file.write("\n".join(hw3))
-	hw3file.close()
-	# Do 'ant$' normalization
-	output3 = []
-	for word in hw3:
-		if re.search('aMt$',word): # Because it was already converted from 'nt'->'Mt'
-			output3.append(re.sub('aMt$','at',word))
-		else:
-			output3.append(word)
-	hw4 = list(set(output3))
-	hw4 = sorted(hw4)
-	hw4file = open('normalization/hw4.txt','w', encoding='utf-8')
-	hw4file.write("\n".join(hw4))
-	hw4file.close()
-	print "Total entries with 'ant' normalization are", len(hw4)
-	# Do inflection normalization
+	hw3 = sorted(set(output1))
+	print("Total entries with duplication normalization are", len(hw3))
+	with open('normalization/hw3.txt', 'w', encoding='utf-8') as hw3file:
+		hw3file.write("\n".join(hw3))
+
+	output3 = [re.sub('aMt$', 'at', word) if re.search('aMt$', word) else word for word in hw3]
+	hw4 = sorted(set(output3))
+	with open('normalization/hw4.txt', 'w', encoding='utf-8') as hw4file:
+		hw4file.write("\n".join(hw4))
+	print("Total entries with 'ant' normalization are", len(hw4))
+
+	exclist = [
+		r'^aDi.*m$', 'pUrvam$', 'pUrvakam$', '^a[BD][iy].*m$', '^aMta[rH]',
+		'naMtaram$', '^anati', '^an[vu].*m$', 'tum$', '[aA]rTam$',
+		'^[ua]pa.*m$', '^at[yi].*m$', 'aSaH$', '^ni[rzH].*m$', '^par[i].*m',
+		'^pr[aA].*m$', '^up[aAo].*m', 'sa[nMm].*m$', '^u[td].*m$', '^v[iy].*m$',
+		'^y[aA]TA.*m$', '^zw.*m$', '^A.*am$', 'ataH$', 'AH$', 'agr[ae].*m$',
+		'ta[mr]am$', '^an[AiIU].*m$', '^ana[BD][iy].*m$', '^ana[vp][ae].*m$',
+		'^apra.*m$', '^av[aAio].*m$', '^ayaTA.*m$', '^bahi[rzH].*m$',
+		'^bahu.*m$', '^catu[rHz].*m$', 'dv[iy].*m$', 'SiraH$', 'AyAm$',
+		'^s[aA].*m$', '[DQ]um$', '^kiM', '^kiya[tc].*m', '^maDye.*m',
+		'^nAti.*m$', '^niSc.*m$', '^pAre.*m$', 'dyuH$', '^uccEH.*m$',
+		'^yAva[tcd].*m$', '^yaT[Aeo].*m$', '^yat.*m$',
+	]
 	output4 = []
-	exclist = ['$aDi.*\m','pUrvam$','pUrvakam$','^a[BD][iy].*m$','^aMta[rH]','naMtaram$','^anati','^an[vu].*m$','tum$','[aA]rTam$','^[ua]pa.*m$','^at[yi].*m$','aSaH$','^ni[rzH].*m$','^par[i].*m','^pr[aA].*m$','^up[aAo].*m','sa[nMm].*m$','^u[td].*m$','^v[iy].*m$','^y[aA]TA.*m$','^zw.*m$','^A.*am$','ataH$','AH$','agr[ae].*m$','ta[mr]am$','^an[AiIU].*m$','^ana[BD][iy].*m$','^ana[vp][ae].*m$','^apra.*m$','^av[aAio].*m$','^ayaTA.*m$','^bahi[rzH].*m$','^bahu.*m$','^catu[rHz].*m$','dv[iy].*m$','SiraH$','AyAm$','^s[aA].*m$','[DQ]um$','^kiM','^kiya[tc].*m','^maDye.*m','^nAti.*m$','^niSc.*m$','^pAre.*m$','dyuH$','^uccEH.*m$','^yAva[tcd].*m$','^yaT[Aeo].*m$','^yat.*m$']
-	for word in hw3:
-		if not notinarray(exclist,word) or len(word) < 5:
+	for word in hw4:
+		if not notinarray(exclist, word) or len(word) < 5:
 			output4.append(word)
 		else:
-			word1 = re.sub('([aAiIuU])H$','\g<1>',word)
-			word1 = re.sub('([aAiIuU])m$','\g<1>',word1)
+			word1 = re.sub('([aAiIuU])H$', r'\g<1>', word)
+			word1 = re.sub('([aAiIuU])m$', r'\g<1>', word1)
 			output4.append(word1)
-		
-	hw5 = list(set(output4))
-	hw5 = sorted(hw5)
-	hw5file = open('normalization/hw5.txt','w', encoding='utf-8')
-	hw5file.write("\n".join(hw5))
-	hw5file.close()
-	print "Total entries with inflection normalization are", len(hw5)
+	hw5 = sorted(set(output4))
+	with open('normalization/hw5.txt', 'w', encoding='utf-8') as hw5file:
+		hw5file.write("\n".join(hw5))
+	print("Total entries with inflection normalization are", len(hw5))
+
 
 def difflister():
-	hw1text = open('normalization/hw1.txt','r', encoding='utf-8')
-	hw2text = open('normalization/hw2.txt','r', encoding='utf-8')
-	hw3text = open('normalization/hw3.txt','r', encoding='utf-8')
-	hw4text = open('normalization/hw4.txt','r', encoding='utf-8')
-	hw5text = open('normalization/hw5.txt','r', encoding='utf-8')
-	hw1 = hw1text.readlines()
-	hw2 = hw2text.readlines()
-	hw3 = hw3text.readlines()
-	hw4 = hw4text.readlines()
-	hw5 = hw5text.readlines()
-	hw1 = triming(hw1)
-	hw2 = triming(hw2)
-	hw3 = triming(hw3)
-	hw4 = triming(hw4)
-	hw5 = triming(hw5)
-	difffiles = [('normalization/hw1minushw2.txt',hw1,hw2),('normalization/hw2minushw3.txt',hw2,hw3),('normalization/hw3minushw4.txt',hw3,hw4),('normalization/hw4minushw5.txt',hw4,hw5)]
-	for (file,list1,list2) in difffiles:
-		difflist(file,list1,list2)
-	hw1text.close()
-	hw2text.close()
-	hw3text.close()
-	hw4text.close()
-	hw5text.close()
+	"""Generate pairwise diff files for hw1.txt through hw5.txt."""
+	stages = []
+	for idx in range(1, 6):
+		with open(f'normalization/hw{idx}.txt', 'r', encoding='utf-8') as f:
+			stages.append(triming(f.readlines()))
+	difffiles = [
+		('normalization/hw1minushw2.txt', stages[0], stages[1]),
+		('normalization/hw2minushw3.txt', stages[1], stages[2]),
+		('normalization/hw3minushw4.txt', stages[2], stages[3]),
+		('normalization/hw4minushw5.txt', stages[3], stages[4]),
+	]
+	for outfile, list1, list2 in difffiles:
+		difflist(outfile, list1, list2)
 
-#countlen()
-#difflister()
+
+def main():
+	headwithdicts = load_sanhw1()
+	hw1_set = set(extract_hw1(headwithdicts))
+	with open("conv1/log.txt", "a", encoding="utf-8") as log:
+		log.write(str(timestamp()) + "\n")
+	with open('proberrors/41violation.txt', 'w', encoding='utf-8') as violation41:
+		for (word, dicts) in headwithdicts:
+			for dictionary in dicts:
+				conventionviolation(word, dictionary, hw1_set, violation41)
+
+
+if __name__ == "__main__":
+	main()

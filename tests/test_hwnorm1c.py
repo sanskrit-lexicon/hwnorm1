@@ -1,0 +1,63 @@
+import io
+import os
+import sys
+import unittest
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SANHW1_DIR = os.path.join(ROOT_DIR, "sanhw1")
+for path in (ROOT_DIR, SANHW1_DIR):
+    if path not in sys.path:
+        sys.path.insert(0, path)
+
+import hwnorm1  # noqa: E402
+import hwnorm1c  # noqa: E402
+import slp_cmp  # noqa: E402
+
+
+class TestHwnorm1c(unittest.TestCase):
+    def test_homorganic_nasal(self):
+        self.assertEqual(hwnorm1c.normalize_key("aMka"), "aNka")
+        self.assertEqual(hwnorm1c.normalize_key("aMca"), "aYca")
+        self.assertEqual(hwnorm1c.normalize_key("aMwa"), "aRwa")
+        self.assertEqual(hwnorm1c.normalize_key("aMta"), "anta")
+        self.assertEqual(hwnorm1c.normalize_key("aMpa"), "ampa")
+
+    def test_post_r_duplication_and_aspiration(self):
+        self.assertEqual(hwnorm1c.normalize_key("karmma"), "karma")
+        self.assertEqual(hwnorm1c.normalize_key("ardDa"), "arDa")
+        self.assertEqual(hwnorm1c.normalize_key("arkKa"), "arKa")
+
+    def test_endings_and_clusters(self):
+        self.assertEqual(hwnorm1c.normalize_key("rAmaM"), "rAma")
+        self.assertEqual(hwnorm1c.normalize_key("rAmaH"), "rAma")
+        self.assertEqual(hwnorm1c.normalize_key("guruH"), "guru")
+        self.assertEqual(hwnorm1c.normalize_key("kaviH"), "kavi")
+        self.assertEqual(hwnorm1c.normalize_key("puttra"), "putra")
+        self.assertEqual(hwnorm1c.normalize_key("gacCant"), "gacCat")
+
+    def test_c_ch_normalization(self):
+        self.assertEqual(hwnorm1c.normalize_key("aCa"), "acCa")
+        self.assertEqual(hwnorm1c.normalize_key("arcCa"), "arCa")
+
+
+class TestSlpCmp(unittest.TestCase):
+    def test_sanskrit_alphabetical_order(self):
+        words = ["ha", "ka", "a", "A", "Sa"]
+        self.assertEqual(slp_cmp.slp_sorted(words), ["a", "A", "ka", "Sa", "ha"])
+
+
+class TestHwnorm1Helpers(unittest.TestCase):
+    def test_norminflection_does_not_error(self):
+        hw_set = {"rAma", "sItA"}
+        self.assertEqual(hwnorm1.norminflection(hw_set, "rAmaH"), ["rAma"])
+        self.assertEqual(hwnorm1.norminflection(hw_set, "rAmam"), ["rAma"])
+        self.assertEqual(hwnorm1.norminflection(hw_set, "unknown"), [])
+
+    def test_conventionviolation_short_word_no_index_error(self):
+        buf = io.StringIO()
+        hwnorm1.conventionviolation("H", "AP", set(), buf)
+        self.assertIn("ap:H:H:n:", buf.getvalue())
+
+
+if __name__ == "__main__":
+    unittest.main()

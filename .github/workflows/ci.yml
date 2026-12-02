@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Syntax check Python files
+        run: |
+          python3 -m py_compile \
+            hwnorm1.py \
+            proberrors.py \
+            duplicationstats.py \
+            sanhw1/sanhw1.py \
+            sanhw1/sanhw2.py \
+            sanhw1/hwnorm1c.py \
+            sanhw1/make_hwnorm1c_sql_input.py \
+            sanhw1/slp_cmp.py \
+            dhaval/hwnorm1.py
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v

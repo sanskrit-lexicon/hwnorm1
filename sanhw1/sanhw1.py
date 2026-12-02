@@ -56,20 +56,6 @@ san_san_dicts = ["SKD","VCP","ARMH","ABCH","NMMB","ACPH","ACSJ"]
 san_spc_dicts = ["INM","VEI","PUI","ACC","KRM","IEG","SNP","PE","PGN","MCI","FRI"]
 sandicts = san_en_dicts + san_fr_dicts + san_de_dicts + san_lat_dicts +san_san_dicts + san_spc_dicts
 
-def unused_extracthw_mw(filein):
- try: 
-  f = open(filein, encoding="utf-8")
- except:
-  print("ERROR extracthw_mw file not found:",filein)
-  exit(1)
- hws = []
- for line in f:
-  line = line.rstrip('\r\n')
-  (hw,dummy,dummy) = re.split('\t',line)
-  hws.append(hw)
- f.close()
- return hws
-
 class HW2(object):
  def __init__(self,line,n):
   line = line.strip() # remove starting or ending whitespace

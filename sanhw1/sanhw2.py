@@ -26,6 +26,7 @@
 """
 from __future__ import print_function
 import sys,re
+from slp_cmp import translate_one
 
 
 # dictyear has all dictionary codes, with the 'year'.
@@ -144,15 +145,9 @@ def addhw(code,d):
   filein = dirbase + "pywork/" + hw2name
   hws = extracthw(filein)
  print("%s hws extracted from dict %s" %(len(hws),filein))
- # add these to 'd'
+  # add these to 'd'
  for (hw0,L) in hws:
-  # hw0 is a unicode string. Convert.
-  try:
-   hw = hw0.encode('ascii','replace')
-  except:
-   out = "HEADWORD ERROR: hw0=%s" %hw0
-   print(out.encode('utf-8'))
-   exit(1)
+  hw = hw0
   curval = '%s;%s' %(code,L)  # semi
   if not hw in d:
    d[hw] = [curval]
@@ -165,21 +160,6 @@ def addhw(code,d):
      found=True
    if not found:
     d[hw].append(curval)
-
-import string
-# Note 'L' and '|' and 'Z' and 'V' are not present
-# Not sure where they go
-tranfrom="aAiIuUfFxXeEoOMHkKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh"
-tranto = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvw"
-trantable = string.maketrans(tranfrom,tranto)
-
-def slp_cmp_pairs(a,b):
- return slp_cmp(a[1],b[1]) # normalized
-
-def slp_cmp(a,b):
- a1 = string.translate(a,trantable)
- b1 = string.translate(b,trantable)
- return cmp(a1,b1)
 
 slp1_cmp1_helper_data = {
  'k':'N','K':'N','g':'N','G':'N','N':'N',
@@ -198,12 +178,6 @@ def slp_cmp1_helper1(m):
 def slp_cmp1_helper(a):
  a = re.sub(r'(M)([kKgGNcCjJYwWqQRtTdDnpPbBm])',slp_cmp1_helper1,a)
  return a
-def slp_cmp1(a,b):
- a = slp_cmp1_helper(a)
- b = slp_cmp1_helper(b)
- a1 = string.translate(a,trantable)
- b1 = string.translate(b,trantable)
- return cmp(a1,b1)
 
 def sanhw1(fileout):
  # d is a dictionary
@@ -221,15 +195,9 @@ def sanhw1(fileout):
   addhw(code,d)
  # sort hws
  hws = d.keys()
- opt=2 # controls which way
- if opt==1:
-  # previous way
-  sortedhws = sorted(hws,cmp=slp_cmp1)
- else:
-  # new way
-  hwpairs = [(hw,slp_cmp1_helper(hw)) for hw in hws]
-  sorted_hwpairs = sorted(hwpairs,cmp=slp_cmp_pairs)
-  sortedhws = [hw for (hw,hwadj) in sorted_hwpairs]
+ hwpairs = [(hw,slp_cmp1_helper(hw)) for hw in hws]
+ sorted_hwpairs = sorted(hwpairs,key=lambda x: translate_one(x[1]))
+ sortedhws = [hw for (hw,hwadj) in sorted_hwpairs]
  # output 
  fout = open(fileout, "w", encoding="utf-8")
  for hw in sortedhws:

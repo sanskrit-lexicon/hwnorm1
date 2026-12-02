@@ -1,69 +1,109 @@
 <?php
-/* 
-php link.php inputtextfile outputhtmlfile Breifheader Issuenumber
+/*
+php link.php inputtextfile outputhtmlfile [Briefheader] [Issuenumber]
 
 e.g.
 
 php link.php abnorm.txt abnorm.html Suspect_word_ends 178
 */
 
-$header = '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+$header = '<!DOCTYPE html>
 <html>
 <head>
       <style>
          table, td {border:1px solid black; padding: 10px;}
       </style>
-<!--... Defining UTF-8 as our default character set, so that devanagari is displayed properly. -->
+<!-- Defining UTF-8 as our default character set, so that devanagari is displayed properly. -->
 <meta charset="UTF-8">
-</head> 
+</head>
 <body>
 <table>
 ';
 
-function pdflink($dict,$word)
+function h($value)
 {
-	return '<a href="http://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/servepdf.php?dict='.$dict.'&key='.$word.'" target="_blank">'.$dict."</a>";
+	return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
 }
-function Cologne_hrefyear($dict) {
-// This could be written using an associative array
-$dictionaryname=array("ACC","CAE","AE","AP90","AP","BEN","BHS","BOP","BOR","BUR","CCS","GRA","GST","IEG","INM","KRM","MCI","MD","MW72","MW","MWE","PD","PE","PGN","PUI","PWG","PW","SCH","SHS","SKD","SNP","STC","VCP","VEI","WIL","YAT");
-$hrefyear = array("2014","2014","2014","2014","2014","2014","2014","2014","2014","2013","2014","2014","2014","2014","2013","2014","2014","2014","2014","2014","2013","2014","2014","2014","2014","2013","2014","2014","2014","2013","2014","2013","2013","2014","2014","2014");
- $ans = '?';
- for($i=0;$i<count($dictionaryname);$i++) {
-  if ($dict == $dictionaryname[$i]){
-   $ans = $hrefyear[$i];
-   break;
-  }
- }
- return $ans;
-}
-function webpagelink($dict,$word)
+
+function pdflink($dict, $word)
 {
-	$y=Cologne_hrefyear($dict);
-	return '<a href="'."http://www.sanskrit-lexicon.uni-koeln.de/scans/".$dict."Scan/".$y."/web/webtc/indexcaller.php".'?key='.$word.'&input=slp1&output=SktDevaUnicode" target="_blank">'.$word."</a>"; 
+	$url = 'https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/servepdf.php?dict='
+		. rawurlencode($dict) . '&key=' . rawurlencode($word);
+	return '<a href="' . h($url) . '" target="_blank" rel="noopener noreferrer">' . h($dict) . '</a>';
 }
-function linking($fin,$fout,$issuedescription,$issuenumber) 
+
+function Cologne_hrefyear($dict)
+{
+	$years = array(
+		"ACC" => "2014", "AE" => "2014", "AP90" => "2014", "AP" => "2014",
+		"BEN" => "2014", "BHS" => "2014", "BOP" => "2014", "BOR" => "2014",
+		"BUR" => "2013", "CAE" => "2014", "CCS" => "2014", "GRA" => "2014",
+		"GST" => "2014", "IEG" => "2014", "INM" => "2013", "KRM" => "2014",
+		"MCI" => "2014", "MD" => "2014", "MW72" => "2014", "MW" => "2014",
+		"MWE" => "2013", "PD" => "2014", "PE" => "2014", "PGN" => "2014",
+		"PUI" => "2014", "PWG" => "2013", "PW" => "2014", "SCH" => "2014",
+		"SHS" => "2014", "SKD" => "2013", "SNP" => "2014", "STC" => "2013",
+		"VCP" => "2013", "VEI" => "2014", "WIL" => "2014", "YAT" => "2014",
+		"LAN" => "2020", "ARMH" => "2020", "LRV" => "2022", "ABCH" => "2023",
+		"ACPH" => "2023", "ACSJ" => "2023", "PWKVN" => "2020", "FRI" => "2025",
+		"NMMB" => "2026",
+	);
+	$key = strtoupper($dict);
+	return isset($years[$key]) ? $years[$key] : '?';
+}
+
+function webpagelink($dict, $word)
+{
+	$y = Cologne_hrefyear($dict);
+	$url = 'https://www.sanskrit-lexicon.uni-koeln.de/scans/' . rawurlencode($dict) . 'Scan/' . rawurlencode($y)
+		. '/web/webtc/indexcaller.php?key=' . rawurlencode($word) . '&input=slp1&output=SktDevaUnicode';
+	return '<a href="' . h($url) . '" target="_blank" rel="noopener noreferrer">' . h($word) . '</a>';
+}
+
+function linking($fin, $fout, $issuedescription = 'Violation list', $issuenumber = '')
 {
 	global $header;
 	$input = file($fin);
-	$input = array_map('trim',$input);
-	$outfile = fopen($fout,"w");
-	fputs($outfile,$header);
-	fputs($outfile,"<h1>$issuedescription (See ".'<a href="https://github.com/sanskrit-lexicon/hwnorm1/issues/'.$issuenumber.'">This issue</a>)</h1>');
+	if ($input === false) {
+		fwrite(STDERR, "Error: could not read $fin\n");
+		exit(1);
+	}
+	$input = array_map('trim', $input);
+	$outfile = fopen($fout, "w");
+	if ($outfile === false) {
+		fwrite(STDERR, "Error: could not open $fout for writing\n");
+		exit(1);
+	}
+	fputs($outfile, $header);
+	$heading = '<h1>' . h($issuedescription);
+	if ($issuenumber !== '') {
+		$issueUrl = 'https://github.com/sanskrit-lexicon/hwnorm1/issues/' . rawurlencode($issuenumber);
+		$heading .= ' (See <a href="' . h($issueUrl) . '">This issue</a>)';
+	}
+	$heading .= "</h1>\n";
+	fputs($outfile, $heading);
 	$counter = 1;
-	foreach ($input as $value)
-	{
-		$split = explode(':',$value);
+	foreach ($input as $value) {
+		if ($value === '' || strpos($value, ':') === false) {
+			continue;
+		}
+		$split = explode(':', $value);
 		$dict = $split[0];
 		$word = $split[1];
-		fputs($outfile,"<tr><td>".$counter."</td><td>".webpagelink($dict,$word)."</td><td>".pdflink($dict,$word)."</td></tr>\n");
+		fputs($outfile, "<tr><td>" . $counter . "</td><td>" . webpagelink($dict, $word) . "</td><td>" . pdflink($dict, $word) . "</td></tr>\n");
 		$counter++;
 	}
-	fputs($outfile,"</table></body></html>");
+	fputs($outfile, "</table></body></html>");
 	fclose($outfile);
 	echo "Check $fout for testing.\n";
 }
 
-linking($argv[1],$argv[2],$argv[3],$argv[4]);
+if ($argc < 3) {
+	fwrite(STDERR, "Usage: php link.php <inputfile> <outputfile> [description] [issuenumber]\n");
+	exit(1);
+}
 
+$desc = isset($argv[3]) ? $argv[3] : 'Violation list';
+$issue = isset($argv[4]) ? $argv[4] : '';
+linking($argv[1], $argv[2], $desc, $issue);
 ?>

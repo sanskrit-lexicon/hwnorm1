@@ -1,108 +1,45 @@
 # -*- coding: utf-8 -*-
-from __future__ import print_function
-""" duplicationstats.py
+"""duplicationstats.py
 
-To generate statistics from rxx.txt
-Documentation at https://github.com/sanskrit-lexicon/hwnorm1/issues/1
-  
+To generate statistics from conv2/rxx.txt and conv2/21violation.txt.
+Documentation at https://github.com/sanskrit-lexicon/hwnorm1/issues/1.
 """
-import sys, re
-
-import string
 import datetime
+import re
 
-# Function to return timestamp
+from hwnorm1 import CONSONANTS, duplicatedlist
+
+
 def timestamp():
+	"""Return the current local timestamp."""
 	return datetime.datetime.now()
 
-def sanhw1():
-	fin = open('../CORRECTIONS/sanhw1/sanhw1.txt', encoding='utf-8');
-	lines = fin.readlines()
-	output = []
-	for line in lines:
-		line = line.strip()
-		split = line.split(':')
-		word = split[0]
-		dicts = split[1].split(',')
-		output.append((split[0],dicts)) # Added a tuple of (word,dicts)
-	return output
 
-headwithdicts = sanhw1()
-print(len(headwithdicts))
+def _write_pattern_stats(patterns, input_path, output_path):
+	"""Count pattern occurrences per dictionary and write summary stats."""
+	dupdicts = ["SKD", "VCP", "SHS", "WIL", "YAT", "PD"]
+	with open(input_path, 'r', encoding='utf-8') as fin:
+		entries = [tuple(line.strip().split(':', 1)) for line in fin if ':' in line]
+	compiled = [(entry, re.compile(entry)) for entry in patterns]
+	with open(output_path, 'w', encoding='utf-8') as fout:
+		for entry, regex in compiled:
+			for dictionary in dupdicts:
+				counter = sum(1 for word, d in entries if d == dictionary and regex.search(word))
+				print(entry, "pattern in", dictionary, "dictionary is", counter, "/", len(entries))
+				fout.write(f"{entry} pattern in {dictionary} dictionary is {counter} / {len(entries)}\n")
 
-def hw1():
-	global headwithdicts
-	output = []
-	for (word,dicts) in headwithdicts:
-		output.append(word)
-	return output
-hw1 = hw1()
-alldicts = ["ACC","CAE","AP90","AP","BEN","BHS","BOP","BUR","CCS","GRA","GST","IEG","INM","KRM","MCI","MD","MW72","MW","PD","PE","PGN","PUI","PWG","PW","SCH","SHS","SKD","SNP","STC","VCP","VEI","WIL","YAT"]
-
-def notinarray(list,word):
-	for member in list:
-		if re.search(member,word):
-			return False
-			break
-		else:
-			continue
-	else:
-		return True
-consonants = ['k','K','g','G','N','c','C','j','J','Y','w','W','q','Q','R','t','T','d','D','n','p','P','b','B','m','y','r','l','v','S','z','s','h']
-def normduplication(list,word):
-	global consonants
-	for con in consonants:
-		word = word.replace('r'+con+con,'r'+con)
-	if word in list:
-		return True
-	else:
-		return False
-def duplicatedlist():
-	global consonants
-	output = []
-	for con in consonants:
-		output.append("r"+con+con)
-	for member in ['rkK','rgG','rcC','rjJ','rwW','rqQ','rtT','rdD','rpP','rbB']: # See https://github.com/sanskrit-lexicon/hwnorm1/issues/1#issuecomment-158735703
-		output.append(member)
-	return output
 
 def dictdupstats():
-	duplicatelist = duplicatedlist()
-	rxxstats = open('conv2/rxxstats.txt', 'w', encoding='utf-8')
-	fin = open('conv2/rxx.txt', 'r', encoding='utf-8')
-	data = fin.readlines()
-	fin.close()
-	dupdicts = ["SKD","VCP","SHS","WIL","YAT","PD"]
-	for entry in duplicatelist:
-		for dict in dupdicts:
-			counter = 0
-			for line in data:
-				line = line.strip()
-				word, dictionary = line.split(':')
-				if re.search(entry,word) and dict == dictionary:
-					counter += 1
-			print(entry, "pattern in", dict, "dictionary is", counter, "/", len(data))
-			rxxstats.write(entry+" pattern in "+dict+" dictionary is "+str(counter)+" / "+str(len(data))+"\n")
-	rxxstats.close()
-dictdupstats()	
+	"""Write post-r duplication statistics to conv2/rxxstats.txt."""
+	_write_pattern_stats(duplicatedlist(), 'conv2/rxx.txt', 'conv2/rxxstats.txt')
 
 
 def dictnodupstats():
-	rxstats = open('conv2/rxstats.txt', 'w', encoding='utf-8')
-	fin = open('conv2/21violation.txt', 'r', encoding='utf-8')
-	data = fin.readlines()
-	fin.close()
-	dupdicts = ["SKD","VCP","SHS","WIL","YAT","PD"]
-	rcon = ['r'+con for con in consonants]
-	for entry in rcon:
-		for dict in dupdicts:
-			counter = 0
-			for line in data:
-				line = line.strip()
-				word, dictionary = line.split(':')
-				if re.search(entry,word) and dict == dictionary:
-					counter += 1
-			print(entry, "pattern in", dict, "dictionary is", counter, "/", len(data))
-			rxstats.write(entry+" pattern in "+dict+" dictionary is "+str(counter)+" / "+str(len(data))+"\n")
-	rxstats.close()
-dictnodupstats()	
+	"""Write single-consonant after r statistics to conv2/rxstats.txt."""
+	rcon = ['r' + con for con in CONSONANTS]
+	_write_pattern_stats(rcon, 'conv2/21violation.txt', 'conv2/rxstats.txt')
+
+
+if __name__ == "__main__":
+	dictdupstats()
+	dictnodupstats()

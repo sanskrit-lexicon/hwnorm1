@@ -1,33 +1,41 @@
 # -*- coding: utf-8 -*-
-""" proberrors.py
-from __future__ import print_function
+"""proberrors.py
 
-To generate list of potential errors from output of hwnorm1.py
-  
+To generate list of potential errors from output of hwnorm1.py.
 """
-import sys, re
+import re
 
-import string
-import datetime
+ALLDICTS = [
+	"ACC", "CAE", "AP90", "AP", "BEN", "BHS", "BOP", "BUR", "CCS", "GRA",
+	"GST", "IEG", "INM", "KRM", "MCI", "MD", "MW72", "MW", "PD", "PE",
+	"PGN", "PUI", "PWG", "PW", "SCH", "SHS", "SKD", "SNP", "STC", "VCP",
+	"VEI", "WIL", "YAT",
+]
+ANULIST = ["paMqita", "annaMBa", "laMk", "aMkar"]
 
-alldicts = ["ACC","CAE","AP90","AP","BEN","BHS","BOP","BUR","CCS","GRA","GST","IEG","INM","KRM","MCI","MD","MW72","MW","PD","PE","PGN","PUI","PWG","PW","SCH","SHS","SKD","SNP","STC","VCP","VEI","WIL","YAT"]
-anulist = ["paMqita","annaMBa","laMk","aMkar"]
-	
-def proberrors(dict,convention):
-	if convention == 1:
-		fin_anun = open("conv1/"+dict+"_anunwords.txt", encoding="utf-8")
-		fout_anun = open("proberrors/anunwords.txt", "a", encoding="utf-8")
-		data = fin_anun.readlines()
-		counter1 = 0
-		for line in data:
-			if not re.search('[sS][aA]M[NYRnm]',line) and not re.search('Mmany[aA][H]*',line) and not re.search('k[Ei]M[NYRmn]',line) and not re.search('puM[NYRmn]',line) and not re.search('idaM[NYRmn]',line) and not re.search('AMniDi',line) and not re.search('ahaM[NYRmn]',line) and not re.search('sAyaM[NYRmn]',line) and not re.search('svayaM[NYRmn]',line) and not re.search('AnAM[NYRmn]',line) and not re.search('apAM[NYRmn]',line) and not re.search('[iE]raM[NYRmn]',line) and not re.search('alaM[NYRmn]',line) and not re.search('evaM[NYRmn]',line) and not re.search('MmAnin',line) and not re.search('AMnetf',line):
+_ANUN_EXCLUSION_RE = re.compile(
+	r'(?:[sS][aA]M[NYRnm]|Mmany[aA]H*|k[Ei]M[NYRmn]|puM[NYRmn]|idaM[NYRmn]'
+	r'|AMniDi|ahaM[NYRmn]|sAyaM[NYRmn]|svayaM[NYRmn]|AnAM[NYRmn]|apAM[NYRmn]'
+	r'|[iE]raM[NYRmn]|alaM[NYRmn]|evaM[NYRmn]|MmAnin|AMnetf)'
+)
+
+
+def proberrors(dictionary, convention):
+	"""Filter convention 1 anunwords for a dictionary into proberrors/anunwords.txt."""
+	if convention != 1:
+		return
+	counter1 = 0
+	with (
+		open("conv1/" + dictionary + "_anunwords.txt", encoding="utf-8") as fin_anun,
+		open("proberrors/anunwords.txt", "a", encoding="utf-8") as fout_anun,
+	):
+		for line in fin_anun:
+			if not _ANUN_EXCLUSION_RE.search(line):
 				fout_anun.write(line)
 				counter1 += 1
-		print(dict, counter1, "entries written to proberrors/anunwords.txt")
-		fin_anun.close()
+	print(dictionary, counter1, "entries written to proberrors/anunwords.txt")
 
-	
-"""	
-for dict in alldicts:
-	proberrors(dict,1)
-"""
+
+if __name__ == "__main__":
+	for dictionary in ALLDICTS:
+		proberrors(dictionary, 1)

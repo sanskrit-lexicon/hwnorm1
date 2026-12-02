@@ -19,16 +19,18 @@
 """
 from __future__ import print_function
 import re
-def unused_init(filename):
-    with open(filename, encoding='utf-8') as f:
-        ans = {}
-        for x in f:
-         x = x.rstrip('\r\n')
-         (normkey,key,dictstr) = re.split(r':',x)
-         if normkey not in ans:
-          ans[normkey]=[]
-         ans[normkey].append("%s:%s" %(key,dictstr))
-    return ans
+
+_RE_C_VOWEL = re.compile(r'([aAiIuUfFxXeEoO])C')
+_RE_C_CONS = re.compile(r'([kKgGNcCjJYwWqQRtTdDnpPbBmyrlvhzSsHM])cC')
+_RE_HOMORGANIC = re.compile(r'(M)([kKgGNcCjJYwWqQRtTdDnpPbBm])')
+_RE_RXX = re.compile(r'([r])(.)\2')
+_RE_RXX_ASP = re.compile(r'r(.)(.)')
+_RE_AM_END = re.compile(r'aM$')
+_RE_AH_END = re.compile(r'aH$')
+_RE_UH_END = re.compile(r'uH$')
+_RE_IH_END = re.compile(r'iH$')
+_RE_TTR = re.compile(r'ttr')
+_RE_ANT_END = re.compile(r'ant$')
 
 slp1_cmp1_helper_data = {
  'k':'N','K':'N','g':'N','G':'N','N':'N',
@@ -64,37 +66,37 @@ def normalize_key_C(a):
  if 'C' not in a:
   return a
  # X + C -> XcC  (X a vowel)
- a1 = re.sub(r'([aAiIuUfFxXeEoO])C',r'\1cC',a)
+ a1 = _RE_C_VOWEL.sub(r'\1cC',a)
  # X + cC -> XC  (X a consonant)
- a2 = re.sub(r'([kKgGNcCjJYwWqQRtTdDnpPbBmyrlvhzSsHM])cC',r'\1C',a1)
+ a2 = _RE_C_CONS.sub(r'\1C',a1)
  return a2
 
 def homorganic_nasal(a):
- return re.sub(r'(M)([kKgGNcCjJYwWqQRtTdDnpPbBm])',slp_cmp1_helper1,a)
+ return _RE_HOMORGANIC.sub(slp_cmp1_helper1,a)
 
 def rxx_rx(a):
- return re.sub(r'([r])(.)\2',r'\1\2',a)
+ return _RE_RXX.sub(r'\1\2',a)
 
 def rxX_rX(a):
- return re.sub(r'r(.)(.)',rxX_helper,a)
+ return _RE_RXX_ASP.sub(rxX_helper,a)
 
 def aM(a):
- return re.sub(r'aM$','a',a)
+ return _RE_AM_END.sub('a',a)
 
 def aH(a):
- return re.sub(r'aH$','a',a)
+ return _RE_AH_END.sub('a',a)
 
 def uH(a):
- return re.sub(r'uH$','u',a)
+ return _RE_UH_END.sub('u',a)
 
 def iH(a):
- return re.sub(r'iH$','i',a)
+ return _RE_IH_END.sub('i',a)
 
 def ttr_tr(a):
- return re.sub(r'ttr','tr',a)
+ return _RE_TTR.sub('tr',a)
 
 def ant_at(a):
- return re.sub(r'ant$','at',a)
+ return _RE_ANT_END.sub('at',a)
 
 def normalize_key(a):
  changes = []
@@ -122,7 +124,7 @@ def normalize_key(a):
 
 def query(sanhwd_norm):
  while True:
-    keyin = raw_input('Enter hw (empty to quit): ')
+    keyin = input('Enter hw (empty to quit): ')
     if keyin == '':
         print("bye")
         break
@@ -142,31 +144,28 @@ def main():
  import sys
  filein = sys.argv[1]
  fileout = sys.argv[2]
- f = open(filein, encoding='utf-8')
- fout = open(fileout, 'w', encoding='utf-8')
  n = 0
  dnorm={}
  recsout=[]
- for line in f:
-  n = n + 1
-  line = line.rstrip('\r\n')
-  (key,dictstr) = re.split(r':',line)
-  normkey = normalize_key(key)
-  if normkey in dnorm:
-   rec = dnorm[normkey]
-  else:
-   rec = Normkey(normkey)
-   recsout.append(rec)
-   dnorm[normkey]=rec
-  rec.lines.append(line)
+ with open(filein, encoding='utf-8') as f:
+  for line in f:
+   n = n + 1
+   line = line.rstrip('\r\n')
+   (key,dictstr) = line.split(':', 1)
+   normkey = normalize_key(key)
+   if normkey in dnorm:
+    rec = dnorm[normkey]
+   else:
+    rec = Normkey(normkey)
+    recsout.append(rec)
+    dnorm[normkey]=rec
+   rec.lines.append(line)
  # Loop through recsout, generating output
- for rec in recsout:
-  outline = ';'.join(rec.lines)
-  out = '%s:%s' %(rec.normkey,outline)
-  fout.write("%s\n" % out)
- #
- f.close()
- fout.close()
+ with open(fileout, 'w', encoding='utf-8') as fout:
+  for rec in recsout:
+   outline = ';'.join(rec.lines)
+   out = '%s:%s' %(rec.normkey,outline)
+   fout.write("%s\n" % out)
  print(n,"lines read from",filein)
  print(len(recsout),"lines written to",fileout)
  dups = [r for r in recsout if len(r.lines)>1]
