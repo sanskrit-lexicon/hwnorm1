@@ -23,7 +23,11 @@ import re
 _RE_C_VOWEL = re.compile(r'([aAiIuUfFxXeEoO])C')
 _RE_C_CONS = re.compile(r'([kKgGNcCjJYwWqQRtTdDnpPbBmyrlvhzSsHM])cC')
 _RE_HOMORGANIC = re.compile(r'(M)([kKgGNcCjJYwWqQRtTdDnpPbBm])')
-_RE_RXX = re.compile(r'([r])(.)\2')
+# post-r duplication: only a duplicated CONSONANT may collapse (karmma -> karma).
+# An unconstrained '.' here also swallowed duplicated non-consonants, e.g.
+# 'candraagra' -> 'candragra' and 'Aptor..' -> 'Aptor.', silently corrupting
+# the normalized key.  See BUGHUNT-FINDINGS-hwnorm1-05.12.2026.md finding H1.
+_RE_RXX = re.compile(r'([r])([kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh])\2')
 _RE_RXX_ASP = re.compile(r'r(.)(.)')
 _RE_AM_END = re.compile(r'aM$')
 _RE_AH_END = re.compile(r'aH$')
