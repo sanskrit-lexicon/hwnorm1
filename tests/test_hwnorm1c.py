@@ -40,6 +40,18 @@ class TestHwnorm1c(unittest.TestCase):
         self.assertEqual(hwnorm1c.normalize_key("arcCa"), "arCa")
 
 
+    def test_rxx_collapses_only_doubled_consonants(self):
+        # Duplicated consonants after r still collapse ...
+        self.assertEqual(hwnorm1c.normalize_key("karmma"), "karma")
+        self.assertEqual(hwnorm1c.normalize_key("arwwa"), "arwa")
+        # ... but duplicated VOWELS / punctuation must survive (regression H1,
+        # BUGHUNT-FINDINGS-hwnorm1-05.12.2026.md): these were silently dropped.
+        self.assertEqual(hwnorm1c.normalize_key("candraagra"), "candraagra")
+        self.assertEqual(hwnorm1c.normalize_key("vastraanta"), "vastraanta")
+        self.assertEqual(hwnorm1c.normalize_key("tariirE"), "tariirE")
+        self.assertEqual(hwnorm1c.normalize_key("Aptor.."), "Aptor..")
+
+
 class TestSlpCmp(unittest.TestCase):
     def test_sanskrit_alphabetical_order(self):
         words = ["ha", "ka", "a", "A", "Sa"]
