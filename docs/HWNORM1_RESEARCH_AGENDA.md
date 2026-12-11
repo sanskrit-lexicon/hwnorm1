@@ -1,0 +1,279 @@
+_Created: 02-12-2026 · Last updated: 03-12-2026_
+_Provenance: `/dh-memo hwnorm1` · Memo-only (no pipeline runs, no data mutations) · Model: Gemini 4 Hydrogen (Medium)_
+
+# `hwnorm1` ACL/DH Research-Agenda Memo
+
+> **Scope & Ground Truth.** This memo anchors the `hwnorm1` repository ([`sanskrit-lexicon/hwnorm1`](https://github.com/sanskrit-lexicon/hwnorm1)) to ACL Anthology and digital-humanities standards. All file counts and asset paths below were verified on disk (`sanhw1/sanhw1.txt`: 470,839 lines; `sanhw1/hwnorm1c.txt`: 407,035 lines; `normalization/hw1.txt`–`hw5.txt`: 434,830 → 389,841 lines; `proberrors/*violation.txt`; `conv2/rxstats.txt` & `rxxstats.txt`). Nearest existing org-level hypothesis IDs are cited from [`Uprava/QUESTIONS_LOG.md`](https://github.com/gasyoun/Uprava/blob/main/QUESTIONS_LOG.md).
+
+---
+
+## 1. Executive Summary
+
+1. **[P0 — Evaluation & Harm Gate]** Replace raw merge counts with a frozen 400-pair human-adjudicated gold set (Cohen's $\kappa$, $P/R/F_{0.5}$, harm rate) to separate true cross-dictionary spelling variants from false lemma collapses (`HWN-H1`, `HWN-H2`).
+2. **[P0 — Orthographic Stratigraphy]** Mine the committed-but-unsurfaced `normalization/hw1.txt`–`hw5.txt` funnel and `conv2/rxxstats.txt` by dictionary publication year (`dictyear`) to test whether post-`r` consonant gemination and *anusvāra* conventions track 19th-century European vs. Indian print houses (`HWN-H3`, `V1`, `V2`).
+3. **[P1 — Morphologically Scoped Rules]** Condition Issue #7 (`ar$ -> f`), Issue #10 (`yaro dve`), and Issue #12 (`am$ -> a`) on stem-class/morpheme-boundary filters and Brill–Moore noisy-channel weights rather than unconditioned regexes that currently incur 12.5%–96.1% harm rates (`HWN-H4`, `HWN-H5`).
+4. **[P1 — Non-Cologne & Cross-Repo Reuse]** Join `hwnorm1c.txt` (key: SLP1 `normkey`) with `csl-atlas` phylogeny/DCS layers and `kosha` cross-dictionary concordances to quantify how much of the 63,804-entry collapse gap is genuine orthographic variation vs. unattested ghost stems (`HWN-H6`, `HWN-H7`).
+5. **[P2 — Corpus-Grounded Fuzzy Lookup]** Pair `hwnorm1c.py` with Oflazer error-tolerant finite-state traversal and Bender & Friedman data statements so `csl-apidev` simple-search exposes graded confidence rather than binary key equality.
+
+---
+
+## 2. New Testable Hypotheses
+
+Nearest existing org-level hypotheses in [`Uprava/QUESTIONS_LOG.md`](https://github.com/gasyoun/Uprava/blob/main/QUESTIONS_LOG.md):
+- `T2607-02` (*SLP1 alphabet/normalization can be unified across repos via `sanskrit-util`*, confirmed on 432,988/432,989 headwords).
+- `Q2607-166` (*How do different Sanskrit dictionaries mark compound words with the circle diacritic*).
+- `T2606-01` (*DCS `<L>` lemma-ids drifted 2014→2026; join only recoverable via stable headword key*).
+- `T2607-01` (*Body/reverse headword-mining would materially improve broad-headword coverage*, refuted at 38.6% precision).
+
+Every hypothesis below is genuinely new relative to those IDs.
+
+### `HWN-H1` — Same-dictionary collision rate is a high-precision proxy for over-normalization harm
+- **Claim:** Across candidate normalization rules (`norm_prototypes.py`), merge groups where a single dictionary attests $\ge 2$ distinct base normkeys (`same_dict_collision_groups`) predict human-judged false merges with precision $\ge 0.85$.
+- **Committed dataset(s) & join key:** [`sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt) and [`sanhw1/hwnorm1c.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.txt); join key = SLP1 `normkey`.
+- **Method:** Draw a frozen stratified sample of 400 new merge pairs (200 same-dict-collision, 200 cross-dict-only across Issues #7, #10, #12); two annotators independently label `true_variant` vs `false_merge`; report Cohen's $\kappa$ (target $\ge 0.80$), $P$, $R$, $F_1$, and $F_{0.5}$.
+- **Expected output:** Confusion matrix + calibrated threshold for promoting rules from `norm_prototypes.py` to `hwnorm1c.py`.
+- **Research read:** Establishes a zero-annotation silver-standard harm gate for rule-based historical dictionary normalization, comparable to GEC harm-rate evaluation.
+- **Learner read:** Prevents students searching a Sanskrit word (e.g., `evam` vs `eva`, `antar` vs `antf`) from receiving unrelated dictionary entries under the same lookup key.
+- **Nearest existing ID + delta:** `T2607-02` verified *syntactic* SLP1 parity (`sanskrit-util` vs `normalize_lemma`); `HWN-H1` tests *semantic* lemma-identity preservation under candidate normalization rules.
+- **Data-readiness:** Ready for sampling (`sanhw1.txt` committed; requires 400-row human annotation).
+
+### `HWN-H2` — Staged `hw1`→`hw5` reduction exhibits non-monotonic precision loss at Stage 5 (`[aA][mH]$ -> [aA]$`)
+- **Claim:** Stage 5 (`hw4minushw5.txt`, 33,591 entries) accounts for $>75\%$ of all false-merge collisions introduced across the five-stage `hwnorm1.py` pipeline, whereas Stages 2–3 (`hw1minushw2.txt`, `hw2minushw3.txt`) remain $>95\%$ precision.
+- **Committed dataset(s) & join key:** [`normalization/hw1minushw2.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/hw1minushw2.txt), [`normalization/hw2minushw3.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/hw2minushw3.txt), [`normalization/hw3minushw4.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/hw3minushw4.txt), [`normalization/hw4minushw5.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/hw4minushw5.txt), [`sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt); join key = SLP1 headword.
+- **Method:** Compute per-stage same-dict collision rate + stratified 100-row-per-stage human audit (400 rows total, Cohen's $\kappa$, $P/R/F_{0.5}$).
+- **Expected output:** Per-stage precision/harm curve across Stages 2–5.
+- **Research read:** Quantifies the precision–compression trade-off in cascaded rule-based normalization (Bollmann 2019).
+- **Learner read:** Explains to learners why `rAmaH` and `rAma` safely unify, whereas stripping `-am` conflates neuter nominatives with distinct indeclinables (`param`/`para`, `evam`/`eva`).
+- **Nearest existing ID + delta:** `T2607-01` measured precision of *headword mining* (38.6%); `HWN-H2` measures per-stage precision of *headword collapse* inside the committed `hw1`–`hw5` funnel.
+- **Data-readiness:** Ready (all diff files committed in `normalization/`).
+
+### `HWN-H3` — Post-`r` consonant gemination (`rCC -> rC`) exhibits a pre/post-1900 regime shift and Indian vs. European tradition split
+- **Claim:** Post-`r` gemination rate (`rCC / (rCC + rC)`) drops sharply after 1900 (measured: **10.42%** for $\le 1900$ vs **0.37%** for $> 1900$; linear Pearson $r = -0.2928$) and is higher in Indian-tradition lexica (**14.94%**) than European editions (**5.93%**).
+- **Committed dataset(s) & join key:** [`sanhw1/diachronic_rxx.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/diachronic_rxx.py), [`sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt), and [`docs/viz/convention_timeline.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/convention_timeline.html); join key = dictionary siglum.
+- **Method:** Regime-split comparison ($\le 1900$ vs $> 1900$, European vs Indian) + $\chi^2$ / Mann–Whitney test across all 25 dated dictionaries.
+- **Expected output:** Timeline scatter ([`V2`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/convention_timeline.html)) and regime-shift summary.
+- **Research read:** Turns orthographic normalization logs into quantitative book-history / print-convention evidence for Sanskrit lexicography.
+- **Learner read:** Teaches students why older dictionaries write *karmma* / *arddha* while post-1900 editions write *karma* / *ardha*, removing confusion when reading classical apparatus.
+- **Nearest existing ID + delta:** `Q2607-166` examines *compound-circle* conventions across dictionaries; `HWN-H3` tests *orthographic gemination* conventions diachronically.
+- **Data-readiness:** Measured in [`sanhw1/diachronic_rxx.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/diachronic_rxx.py).
+
+### `HWN-H4` — Morphological/stem filtering (`-(t|k|h|d)ar` minus indeclinables) reduces Issue #7 (`ar$ -> f`) harm rate while retaining `-kṛ` compounds
+- **Claim:** Filtering `OPT_6_1_DICTS` `-ar` candidates to `-(t|k|h|d)ar` agentive/kinship stems while excluding indeclinables (`antar`, `punar`, `prAtar`, `svar`, `ahar`) reduces `ar$ -> f` unattested harm rate (`0.1252 -> 0.1181`) and preserves `-kṛ` compounds (`aMSIkar -> aMSIkf`), outperforming a `-tar`-only filter (`recall 0.4203` vs `0.3372`, $F_{0.5}$ `0.7231` vs `0.6696`).
+- **Committed dataset(s) & join key:** [`sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt), [`sanhw1/norm_prototypes.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/norm_prototypes.py); join key = SLP1 headword.
+- **Method:** Extend indeclinable/non-`-f` stoplist (`-bhar`, `-sar`, etc.) + frozen 218-item audit (Cohen's $\kappa$, $P/R/F_{0.5}$).
+- **Expected output:** Before/after precision, harm rate, and $F_{0.5}$ table for conditioned vs unconditioned `ar$ -> f`.
+- **Research read:** Demonstrates that Pāṇinian morphological constraints outperform blind string-rewrite rules in Sanskrit historical normalization.
+- **Learner read:** Unifies *kartar* and *-kar* compounds with *-kṛ* in search without falsely turning *antar* ("between") into a non-existent *antṛ*.
+- **Nearest existing ID + delta:** `T2607-02` covers SLP1 character-level normalization; `HWN-H4` introduces *morphological-class-conditioned* stem normalization.
+- **Data-readiness:** Baseline measured in [`sanhw1/norm_prototypes.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/norm_prototypes.py).
+
+### `HWN-H5` — Sandhi/compound-boundary segmentation (`yaro dve`) is required beyond nasal/stop guards to cut Issue #10 collisions below 10%
+- **Claim:** Guarding nasals and `d/D/j/J` alone only reduces Issue #10 same-dict collisions from `70` to `46` (`harm_rate 0.3763 -> 0.3594`); separating true orthographic doublets (`sattva`/`satva`) from compound-boundary geminates (`tt`, `cc`, `kk`) requires sandhi/compound segmentation.
+- **Committed dataset(s) & join key:** [`sanhw1/sanhw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.txt), [`sanhw1/norm_prototypes.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/norm_prototypes.py); join key = SLP1 `normkey`.
+- **Method:** Audit all 186 Issue #10 merge groups (70 colliding + 116 cross-dict-only) with two annotators ($\kappa$, $P/R/F_{0.5}$) and test sandhi-boundary segmentation.
+- **Expected output:** Error breakdown of the 46 remaining colliding groups (sandhi boundary vs lexical contrast vs true variant).
+- **Research read:** Isolates the exact failure mode of Pāṇini 8.4.47 (*anaci ca*) when applied naively without sandhi/morpheme segmentation.
+- **Learner read:** Clarifies the difference between optional orthographic doubling (*tattva*/*tatva*) and meaningful sandhi doubling (*akarmasannyāsin* from *sam-nyāsin*).
+- **Nearest existing ID + delta:** `T2607-02` unified character-level SLP1 normalization; `HWN-H5` tests *phonotactic-vs-morphemic* geminate disambiguation.
+- **Data-readiness:** Ready (all 186 merge groups are small enough for exhaustive audit).
+
+### `HWN-H6` — Cross-dictionary variant density (`n_variants / n_headwords`) predicts `csl-atlas` phylogenetic distance residuals
+- **Claim:** Dictionary pairs that share fewer normalized variants in `hwnorm1c.txt` than expected from their raw `sanhw1.txt` Jaccard overlap (`csl-atlas/data/sanhw1_jaccard.csv`) exhibit systematic convention divergence (e.g., *anusvāra* vs homorganic nasal, `-at` vs `-ant`).
+- **Committed dataset(s) & join key:** [`sanhw1/hwnorm1c.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.txt) + [`csl-atlas/data/sanhw1_jaccard.csv`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/sanhw1_jaccard.csv) & [`sanhw1_distance_matrix.csv`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/sanhw1_distance_matrix.csv); join key = dictionary siglum $\times$ SLP1 `normkey`.
+- **Method:** Compute pre- vs post-`hwnorm1c` pairwise Jaccard gain ($\Delta J_{ij}$) across all dictionary pairs; correlate with `sanhw1_distance_matrix.csv` residuals (Spearman $\rho$).
+- **Expected output:** Heatmap of $\Delta J_{ij}$ showing which dictionary pairs benefit most from `hwnorm1` normalization.
+- **Research read:** Quantifies how much apparent "lexical divergence" between Sanskrit dictionaries is purely orthographic convention noise.
+- **Learner read:** Shows learners which dictionaries agree closely in vocabulary once spelling conventions are normalized.
+- **Nearest existing ID + delta:** `T2606-01` diagnosed cross-repo lemma-id drift; `HWN-H6` measures *cross-dictionary orthographic vs lexical distance* using `csl-atlas` matrices.
+- **Data-readiness:** Ready (both `hwnorm1c.txt` and `csl-atlas/data/sanhw1_jaccard.csv` exist on disk).
+
+### `HWN-H7` — Corpus-unattested `examine4.txt` headwords (2,456 items) are 5.5× less attested in DCS-2021 than length-matched `hw4.txt` controls
+- **Claim:** Headwords in [`normalization/examine4.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/examine4.txt) have a **2.93%** (`72/2,456`) DCS-2021 attestation rate vs **16.27%** (`399/2,453`) in length-matched `hw4.txt` controls, while edit-distance-1 neighbor density in `hwnorm1c.txt` is comparable (`48.09%` vs `46.43%`).
+- **Committed dataset(s) & join key:** [`normalization/examine4.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/examine4.txt), [`sanhw1/hwnorm1c.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.txt), and [`csl-atlas/data/dcs/dcs_lemma_summary.json`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/dcs/dcs_lemma_summary.json); join key = SLP1 lemma.
+- **Method:** Automated DCS + edit-1 audit ([`sanhw1/examine4_dcs_audit.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/examine4_dcs_audit.py)) plus 200-row human audit ($\kappa$, $P/R/F_1$) to separate digitization typos from rare/hapax Sanskrit stems.
+- **Expected output:** Proportion of `examine4.txt` attributable to digitization typos vs rare/hapax Sanskrit stems.
+- **Research read:** Connects `hwnorm1`'s orphaned `examine4.txt` heuristic to corpus-grounded OCR post-correction (Oflazer 1995).
+- **Learner read:** Flags suspicious single-letter-off headwords so learners do not memorize digitization artifacts as real Sanskrit words.
+- **Nearest existing ID + delta:** `T2606-05` separated OBS-T error location vs edit-type; `HWN-H7` tests whether `hwnorm1`'s structural anomaly list (`examine4.txt`) predicts real OCR/corpus errors.
+- **Data-readiness:** Measured in [`sanhw1/examine4_dcs_audit.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/examine4_dcs_audit.py); 200-row human error-type audit pending.
+
+### `HWN-H8` — Two-tier soft lookup (Stages 2–4 exact, Stage 5 fallback) improves MRR over binary `hwnorm1c` collapse
+- **Claim:** Separating low-harm `Stages 2–4` (`<3%` collision harm) as Tier 1 exact lookup from `Stage 5` (`12.61%` collision harm, 93.6% of all `hwnorm1c` collisions) as Tier 2 ranked fallback improves extrinsic retrieval MRR@5 on inflected queries without degrading exact-lemma precision.
+- **Committed dataset(s) & join key:** [`sanhw1/stage_funnel.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/stage_funnel.py), [`sanhw1/hwnorm1c.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.py), [`csl-atlas/data/dcs/dcs_lemma_summary.json`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/dcs/dcs_lemma_summary.json); join key = SLP1 `normkey`.
+- **Method:** Build an extrinsic IR testbed of 1,000 inflected/orthographic query pairs and compare binary `hwnorm1c` vs two-tier ranked retrieval (Recall@1, Recall@5, MRR).
+- **Expected output:** Extrinsic IR table complementing intrinsic key-level $F_{0.5}$ / harm metrics.
+- **Research read:** Bridges intrinsic historical-normalization metrics with downstream lexicographical search utility.
+- **Learner read:** Ensures exact headword searches rank exact matches first while still surfacing `-aH`/`-aM` citation variants below.
+- **Nearest existing ID + delta:** `T2607-01` evaluated precision of *mining* headwords; `HWN-H8` evaluates extrinsic *retrieval ranking* of normalized headwords.
+- **Data-readiness:** Needs 1,000-query IR benchmark derivation.
+
+### `HWN-H9` — Semantic homograph collisions account for a measurable share of cross-dictionary-only merges
+- **Claim:** Joining `cross_dict_only` merge groups from `norm_prototypes.py` against `kosha` / `csl-atlas/data/mw_vs_pw/` gloss-similarity scores reveals accidental cross-dictionary homograph collapses missed by the `same_dict_collision` proxy.
+- **Committed dataset(s) & join key:** [`docs/gold_400_sample.csv`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/gold_400_sample.csv), `kosha` concordances; join key = dictionary siglum $\times$ SLP1 `normkey`.
+- **Method:** Compute gloss-overlap / ISCLS-2024 alignment score (Patel & Kulkarni 2024) on the 200 `cross_dict_only` rows of `gold_400_sample.csv`, paired with blind cross-family LLM pre-screening (honest `model×human` channel labels).
+- **Expected output:** Homograph collision rate among `cross_dict_only` merges.
+- **Research read:** Closes the blind spot of surface-only collision proxies by incorporating lexical semantics.
+- **Learner read:** Prevents unrelated homographs from different dictionaries from being silently merged under one search key.
+- **Nearest existing ID + delta:** `HWN-H1` tests *same-dictionary* collision as a harm proxy; `HWN-H9` tests *cross-dictionary semantic* divergence.
+- **Data-readiness:** Needs `kosha` gloss-join ETL.
+
+---
+
+## 3. Visualisation Proposals
+
+`hwnorm1` currently has only static HTML tables generated by [`link.php`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/link.php) for `proberrors/`. Proposals below use static self-contained HTML/SVG or Chart.js/Observable-style JSON-backed views matching sibling CDSL static reports.
+
+### `V1` — Staged Reduction Funnel & Harm Waterfall (`hw1` → `hw5`)
+- **Path:** New [`docs/viz/normalization_funnel.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/normalization_funnel.html) (or Markdown + SVG in `docs/`).
+- **Dataset + loader:** [`normalization/hw1.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/hw1.txt)–[`hw5.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/hw5.txt) + diff files (`hw1minushw2.txt`–`hw4minushw5.txt`).
+- **Chart type:** Horizontal Sankey / stacked waterfall bar chart (total keys vs safe collapses vs same-dict collisions per stage).
+- **Mockup:**
+  ```
+  hw1 (434,830) ──[-88,611 anusvara]──> hw2 (424,502) [harm: low]
+  hw2 (424,502) ──[-5,886 post-r dup]─> hw3 (420,585) [harm: low]
+  hw3 (420,585) ──[-2,675 -ant/-at]───> hw4 (418,301) [harm: med]
+  hw4 (418,301) ──[-33,591 -m/-H]─────> hw5 (389,841) [harm: high]
+  ```
+- **Research read:** Visualizes where compression occurs vs where lemma-collapsing harm concentrates across the 5-stage cascade.
+- **Learner read:** Shows beginners at a glance which spelling differences are harmlessly normalized (anusvāra, *visarga*) and which change word identity.
+- **Effort:** S.
+
+### `V2` — Diachronic Orthographic Convention Timeline (`dictyear` × Convention Violation Rate)
+- **Path:** New [`docs/viz/convention_timeline.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/convention_timeline.html).
+- **Dataset + loader:** [`conv2/rxstats.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/conv2/rxstats.txt), [`conv2/rxxstats.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/conv2/rxxstats.txt), [`proberrors/11violation.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/proberrors/11violation.txt)–[`62violation.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/proberrors/62violation.txt), joined with `dictyear` from [`sanhw1/sanhw1.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sanhw1.py).
+- **Chart type:** Multi-series scatter/timeline (x = `dictyear` 1819–2014, y = convention rate %, point size = headword count).
+- **Mockup:**
+  ```
+  rCC % |  * WIL(1832)   * BOP(1847)
+        |        * PWG(1855)      * MW(1899)
+        |                            * AP(1957)   * SKD
+        +------------------------------------------------> dictyear
+         1820      1860       1900       1940      2000
+  ```
+- **Research read:** Tests `HWN-H3` visually, exposing editorial shifts in Sanskrit print orthography over two centuries.
+- **Learner read:** Helps students pick dictionaries whose spelling matches modern textbooks vs. 19th-century editions.
+- **Effort:** M.
+
+### `V3` — Prototype Rule Precision–Harm Pareto Frontier (`norm_prototypes.py`)
+- **Path:** New [`docs/viz/prototype_pareto.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/prototype_pareto.html).
+- **Dataset + loader:** JSON output of `python3 sanhw1/norm_prototypes.py sanhw1/sanhw1.txt --json`.
+- **Chart type:** Scatter / Pareto quadrant plot (x = harm rate, y = silver precision / $F_{0.5}$, bubble area = `new_merges_count`), with the promotion gate threshold line (`harm <= 0.05`).
+- **Mockup:**
+  ```
+  Precision |  [ar$->f: 0.875]  |
+            |                   |  [yaro dve: 0.624]  [am$->a: 0.639]
+            |                   |                     [A$->f: 0.039]
+            +-------------------+-------------------------------------> Harm
+                               0.05 (gate)            0.38           0.96
+  ```
+- **Research read:** Replaces ad-hoc merge counts with a standard precision–harm decision surface for rule promotion.
+- **Learner read:** Explains why certain search normalizations are enabled in Cologne simple-search while riskier ones are withheld.
+- **Effort:** S.
+
+### `V4` — Upgrade `proberrors/` Violation Browser (`link.php` → Filterable Convention Explorer)
+- **Path:** Upgrade [`link.php`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/link.php) output templates under [`proberrors/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/proberrors).
+- **Dataset + loader:** [`proberrors/*violation.txt`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/proberrors) + `sanhw1/sanhw1.txt`.
+- **Chart type:** Interactive filterable table + per-dictionary bar summary (replacing raw static `<a>` lists).
+- **Mockup:**
+  ```
+  [Filter: Dict=MW v] [Convention=21violation (rCC) v] [Search: ____]
+  Dict | Headword | Normalized | Other Dicts | Status
+  MW   | karmma   | karma      | PW, AP, ... | [collapsed]
+  ```
+- **Research read:** Surfacing `proberrors/` with dictionary facets turns an orphaned QA dump into a browsable orthographic-variation corpus.
+- **Learner read:** Lets learners look up any non-standard spelling and immediately see its canonical form and which dictionaries use it.
+- **Effort:** M.
+
+### `V5` — Cross-Dictionary Pairwise Collapse Heatmap (`hwnorm1c.txt` × `csl-atlas` Jaccard)
+- **Path:** New [`docs/viz/collapse_heatmap.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/collapse_heatmap.html).
+- **Dataset + loader:** [`sanhw1/hwnorm1c.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.txt) + [`csl-atlas/data/sanhw1_jaccard.csv`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/sanhw1_jaccard.csv).
+- **Chart type:** Triangular 30×30 dictionary heatmap of $\Delta J_{ij}$ (post-`hwnorm1c` Jaccard minus raw `sanhw1` Jaccard).
+- **Mockup:**
+  ```
+       MW   PW   PWG  AP   SKD
+  MW   -   +2%  +3%  +4%  +5%
+  PW       -    +1%  +3%  +4%
+  ```
+- **Research read:** Directly visualizes `HWN-H6`, separating true vocabulary overlap from orthographic convention drift.
+- **Learner read:** Shows which pairs of dictionaries become mutually searchable once normalization is applied.
+- **Effort:** M.
+
+---
+
+## 4. ACL-Anthology Method Crosswalk
+
+All citations below are live-verified against `aclanthology.org`:
+
+| ACL / NLP Method | Linked ACL Paper | Committed Dataset in `hwnorm1` | Enables | Nearest Thing `hwnorm1` Already Does (Gap Delta) | Readiness |
+|---|---|---|---|---|---|
+| Rule-based vs neural historical text normalization benchmark | Bollmann (2019), *A Large-Scale Comparison of Historical Text Normalization Systems*, NAACL 2019 ([N19-1389](https://aclanthology.org/N19-1389/)) | `sanhw1/sanhw1.txt`, `sanhw1/hwnorm1c.txt`, `normalization/hw1`–`hw5` | `HWN-H2`, `V1`, `V3` | `hwnorm1c.py` + `norm_prototypes.py` run rule cascades, but had no word-accuracy / over-normalization benchmark framing | **Applies now** |
+| Precision-weighted $F_{0.5}$ & harm-rate evaluation | Ng et al. (2014), *The CoNLL-2014 Shared Task on Grammatical Error Correction*, CoNLL 2014 ([W14-1701](https://aclanthology.org/W14-1701/)) | `sanhw1/sanhw1.txt`, `sanhw1/norm_prototypes.py` | `HWN-H1`, `HWN-H4`, `HWN-H5` | `norm_prototypes.py` now computes $F_{0.5}$ and `harm_rate` via silver proxies; still lacks a frozen 400-pair human gold set ($\kappa$) | **Applies now** (gold sample needs annotation) |
+| Cross-lexica word-sense & lemma alignment | Patel & Kulkarni (2024), *Word Sense Alignment of Sanskrit Lexica*, ISCLS 2024 ([2024.iscls-1.1](https://aclanthology.org/2024.iscls-1.1/)) | `sanhw1/hwnorm1c.txt` + `kosha` / `csl-atlas` | `HWN-H6` | `hwnorm1c.txt` collapses surface keys without sense-level disambiguation; needs `kosha` join to distinguish homograph collisions | **Needs cross-repo join** |
+| Error-tolerant finite-state recognition (edit-distance $\le k$ lookup) | Oflazer (1995), *Error-tolerant Finite State Recognition*, IWPT 1995 ([1995.iwpt-1.24](https://aclanthology.org/1995.iwpt-1.24/)) | `normalization/examine4.txt`, `sanhw1/hwnorm1c.txt` | `HWN-H7` | `hwnorm1c.py` only performs exact `normkey` equality; `examine4.txt` flags `word[:-1]` anomalies without edit-distance ranking | **Needs net-new derivation** |
+| Noisy-channel character-edit error model | Brill & Moore (2000), *An Improved Error Model for Noisy Channel Spelling Correction*, ACL 2000 ([P00-1037](https://aclanthology.org/P00-1037/)) | `sanhw1/hwnorm1c.txt` multi-dict variant pairs | `HWN-H4`, `HWN-H5` | `hwnorm1c.py` uses unweighted regex rules; `hwnorm1c.txt` already contains 63,804 aligned variant pairs from which edit-string weights could be learned | **Applies now** (training pairs committed) |
+| Data Statements for NLP datasets | Bender & Friedman (2018), *Data Statements for Natural Language Processing*, TACL 6 ([Q18-1041](https://aclanthology.org/Q18-1041/)) | `sanhw1/sanhw1.txt`, `sanhw1/hwnorm1c.txt`, `README.md` | Section 5 Data Statement | `README.md` and `normalization/readme.md` document rules informally; no formal curation rationale, dialect/era scope, or known-bias statement | **Applies now** |
+
+**What to adopt first and why:** Adopt **CoNLL-2014 $F_{0.5}$ + harm-rate over a frozen 400-pair gold set** (`HWN-H1`) and **Bender & Friedman Data Statements** first. Both apply directly to committed data (`sanhw1.txt`, `hwnorm1c.txt`) with zero new ETL, immediately calibrate the silver-standard collision proxy in `norm_prototypes.py`, and unblock safe promotion of conditioned rules (`HWN-H4`, `HWN-H5`).
+
+---
+
+## 5. New Sections Mining Additional Layers
+
+1. **Staged Reduction & Anomaly Layer (`normalization/hw1`–`hw5`, `examine4.txt`)**
+   - *Surfaces:* Exact per-stage token attrition (434,830 $\rightarrow$ 389,841) and 2,456 unattested truncation candidates (`examine4.txt`).
+   - *Reuse asset & join key:* `hwnorm1` internal + `csl-atlas/data/dcs/` (non-Cologne DCS corpus); join key = SLP1 lemma.
+   - *Chain:* `Claim` (`HWN-H2`, `HWN-H7`) $\rightarrow$ `Evidence` (per-stage collision rates & DCS attestation) $\rightarrow$ `Source` (`normalization/hw*minushw*.txt`, `examine4.txt`).
+   - *ETL & boundary:* `hwnorm1` owns stage-diff metrics; `csl-atlas` / `VisualDCS` owns DCS attestation export.
+   - *Research read:* Turns legacy `hw1`–`hw5` intermediate files into a benchmark for rule-cascade ablation.
+   - *Learner read:* Shows which headwords in dictionaries are likely OCR/print artifacts vs genuine rare words.
+
+2. **Per-Convention Violation & Gemination Layer (`proberrors/*violation.txt`, `conv2/rxstats.txt`, `rxxstats.txt`)**
+   - *Surfaces:* 13,055 `21violation` records, 11,776 `rxx` records, and per-dictionary frequency tables (`rxstats.txt`, `rxxstats.txt`).
+   - *Reuse asset & join key:* `sanhw1/sanhw1.py` (`dictyear`); join key = dictionary siglum.
+   - *Chain:* `Claim` (`HWN-H3`) $\rightarrow$ `Evidence` ($\chi^2$ / logistic regression of `rCC/(rC+rCC)` vs `dictyear`) $\rightarrow$ `Source` (`conv2/rxstats.txt`, `conv2/rxxstats.txt`).
+   - *ETL & boundary:* Self-contained inside `hwnorm1`.
+   - *Research read:* Quantitative diachronic profile of Sanskrit print-orthography conventions (1819–2014).
+   - *Learner read:* Interactive reference (`V4`) explaining why a headword appears under different spellings across dictionaries.
+
+3. **Cross-Dictionary Collapse & Phylogeny Layer (`sanhw1/hwnorm1c.txt` $\times$ `csl-atlas` / `kosha`)**
+   - *Surfaces:* The 63,804 collapsed variant entries (`470,839 - 407,035`) grouped by dictionary pair and phylogenetic distance.
+   - *Reuse asset & join key:* [`csl-atlas/data/sanhw1_jaccard.csv`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/sanhw1_jaccard.csv) and `kosha` concordance tables; join key = dictionary siglum $\times$ SLP1 `normkey`.
+   - *Chain:* `Claim` (`HWN-H6`) $\rightarrow$ `Evidence` ($\Delta J_{ij}$ matrix & Spearman $\rho$) $\rightarrow$ `Source` (`hwnorm1c.txt`, `csl-atlas/data/sanhw1_jaccard.csv`).
+   - *ETL & boundary:* `hwnorm1` exports per-dict `normkey` sets; `csl-atlas` owns phylogenetic/Jaccard visualizations.
+   - *Research read:* Separates editorial-convention distance from true lexical coverage distance.
+   - *Learner read:* Clarifies which dictionaries are closest in actual vocabulary.
+
+4. **Shared Transcoding Parity Layer (`sanskrit-util`)**
+   - *Surfaces:* Verification that `hwnorm1c.py` SLP1 normalization rules stay bit-compatible with `sanskrit-util` (`T2607-02`).
+   - *Reuse asset & join key:* [`sanskrit-util/vectors/`](https://github.com/sanskrit-lexicon/sanskrit-util/tree/main/vectors); join key = SLP1 string.
+   - *Chain:* `Claim` (parity across CDSL tooling) $\rightarrow$ `Evidence` (vector round-trip tests) $\rightarrow$ `Source` (`sanskrit-util/vectors/`).
+   - *ETL & boundary:* `sanskrit-util` owns canonical SLP1 vectors; `hwnorm1` consumes them in CI tests.
+   - *Research read:* Guarantees reproducible transliteration across downstream ACL/DH experiments.
+   - *Learner read:* Ensures consistent search behavior across CDSL web and offline tools.
+
+---
+
+## 6. Prioritised Build Backlog
+
+| Rank | Leverage | Effort | Dependencies | Owning Repo | Model Tier | Starter Line (Future Build Handoff) |
+|---:|---|---|---|---|---|---|
+| 1 | High | S | None | `hwnorm1` | Fable 5 (`claude-fable-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Fable_hwnorm1_gold-400-annotation-protocol_DD.MM.YY.md and execute it.` |
+| 2 | High | S | `sanhw1.txt`, `conv2/` | `hwnorm1` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_diachronic-rxx-stats-and-v2_DD.MM.YY.md and execute it.` |
+| 3 | High | M | Rank 1 | `hwnorm1` | Opus 4.8 (`claude-opus-4-8`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Opus_hwnorm1_conditioned-rules-issues-7-10_DD.MM.YY.md and execute it.` |
+| 4 | Medium | S | `normalization/` | `hwnorm1` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_stage-funnel-harm-v1_DD.MM.YY.md and execute it.` |
+| 5 | Medium | M | `csl-atlas` CSV | `hwnorm1` + `csl-atlas` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_jaccard-collapse-delta-v5_DD.MM.YY.md and execute it.` |
+| 6 | Medium | M | `proberrors/` | `hwnorm1` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_upgrade-proberrors-browser-v4_DD.MM.YY.md and execute it.` |
+| 7 | Medium | M | `csl-atlas/data/dcs/` | `hwnorm1` + `VisualDCS` | Fable 5 (`claude-fable-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Fable_hwnorm1_examine4-dcs-ocr-audit_DD.MM.YY.md and execute it.` |
+| 8 | Low | S | `README.md` | `hwnorm1` | Fable 5 (`claude-fable-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Fable_hwnorm1_data-statement-bender-friedman_DD.MM.YY.md and execute it.` |
+
+---
+
+## 7. Deferred / Out-of-Scope Appendix
+
+- **TEI Lex-0 / OntoLex-Lemon serialization of `hwnorm1c.txt`:** Boundary-routed to `csl-standards`; `hwnorm1` remains a lightweight TSV/SQLite key-mapping tool.
+- **Full corpus DCS attestation & OCR correction pipelines:** Boundary-routed to `VisualDCS` and `csl-observatory`; `hwnorm1` only consumes exported SLP1 lemma frequencies.
+- **Word-sense disambiguation across homographs collapsed into one `normkey`:** Boundary-routed to `kosha` (ISCLS 2024 sense-alignment lane).
+- **Brill–Moore / Oflazer live fuzzy search in `csl-apidev`:** Deferred until `HWN-H1`–`HWN-H5` establish the precision-gated rule baseline; `csl-apidev` owns any runtime SQLite/API query changes.
+- **Unverified external assets:** Any non-Cologne Sanskrit dictionary datasets not present in `kosha/`, `csl-atlas/`, or `VisualDCS/` on disk are excluded from actionable backlog items until verified.
+
+_Dr. Mārcis Gasūns_

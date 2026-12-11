@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>V1 — Staged Normalization Funnel &amp; Harm Waterfall (hwnorm1)</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 980px; margin: 2rem auto; padding: 0 1rem; color: #111827; }
+  .meta { color: #4b5563; font-size: 0.9rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; font-size: 0.88rem; }
+  th, td { border: 1px solid #e5e7eb; padding: 0.45rem 0.65rem; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #f3f4f6; }
+</style>
+</head>
+<body>
+<h1>V1: Staged Normalization Funnel &amp; Same-Dict Collision Harm</h1>
+<p class="meta">HWN-H2 · Live stages from <code>sanhw1/hwnorm1c.py</code> over <code>sanhw1/sanhw1.txt</code> + legacy <code>normalization/hw1..hw5</code> attrition</p>
+<svg viewBox="0 0 980 330" width="100%" style="border:1px solid #e5e7eb;border-radius:8px;background:#fff">
+  <text x="10" y="46" font-size="12" fill="#111827">Stage 1: Raw sanhw1</text><rect x="300" y="30" width="520.0" height="24" rx="4" fill="#16a34a" fill-opacity="0.82"/><text x="828.0" y="46" font-size="11" fill="#374151">470,839 keys · harm 0.0% (0/0)</text><text x="10" y="104" font-size="12" fill="#111827">Stage 2: Homorganic nasal (M -> N/Y/R/n/m)</text><rect x="300" y="88" width="507.4" height="24" rx="4" fill="#16a34a" fill-opacity="0.82"/><text x="815.4" y="104" font-size="11" fill="#374151">459,396 keys · harm 1.5% (166/11401)</text><text x="10" y="162" font-size="12" fill="#111827">Stage 3: Post-r dup & ttr (rxx/rxX/ttr)</text><rect x="300" y="146" width="501.7" height="24" rx="4" fill="#16a34a" fill-opacity="0.82"/><text x="809.7" y="162" font-size="11" fill="#374151">454,293 keys · harm 2.6% (131/5075)</text><text x="10" y="220" font-size="12" fill="#111827">Stage 4: Terminal -ant -> -at</text><rect x="300" y="204" width="499.1" height="24" rx="4" fill="#16a34a" fill-opacity="0.82"/><text x="807.1" y="220" font-size="11" fill="#374151">451,944 keys · harm 3.0% (70/2349)</text><text x="10" y="278" font-size="12" fill="#111827">Stage 5: Terminal -aM/-aH/-uH/-iH & cC</text><rect x="300" y="262" width="449.5" height="24" rx="4" fill="#d97706" fill-opacity="0.82"/><text x="757.5" y="278" font-size="11" fill="#374151">407,035 keys · harm 12.6% (5361/42504)</text>
+</svg>
+<h2>Live <code>hwnorm1c</code> Stage Metrics</h2>
+<table>
+  <thead><tr><th>Stage</th><th>Unique Keys</th><th>Changed</th><th>New Merges</th><th>Same-Dict Collisions</th><th>Harm Rate</th></tr></thead>
+  <tbody><tr><td>Stage 1: Raw sanhw1</td><td>470,839</td><td>0</td><td>0</td><td>0</td><td>0.00%</td></tr>
+<tr><td>Stage 2: Homorganic nasal (M -> N/Y/R/n/m)</td><td>459,396</td><td>21,903</td><td>11,401</td><td>166</td><td>1.46%</td></tr>
+<tr><td>Stage 3: Post-r dup & ttr (rxx/rxX/ttr)</td><td>454,293</td><td>7,321</td><td>5,075</td><td>131</td><td>2.58%</td></tr>
+<tr><td>Stage 4: Terminal -ant -> -at</td><td>451,944</td><td>2,738</td><td>2,349</td><td>70</td><td>2.98%</td></tr>
+<tr><td>Stage 5: Terminal -aM/-aH/-uH/-iH & cC</td><td>407,035</td><td>49,677</td><td>42,504</td><td>5,361</td><td>12.61%</td></tr></tbody>
+</table>
+<h2>Committed Legacy <code>normalization/hw1</code>–<code>hw5</code> Funnel</h2>
+<table>
+  <thead><tr><th>Stage File</th><th>Lines</th><th>Diff File</th><th>Diff Lines</th></tr></thead>
+  <tbody><tr><td>hw1.txt</td><td>434,831</td><td>hw1minushw2.txt</td><td>88,612</td></tr>
+<tr><td>hw2.txt</td><td>424,503</td><td>hw2minushw3.txt</td><td>5,887</td></tr>
+<tr><td>hw3.txt</td><td>420,586</td><td>hw3minushw4.txt</td><td>2,676</td></tr>
+<tr><td>hw4.txt</td><td>418,302</td><td>hw4minushw5.txt</td><td>33,592</td></tr>
+<tr><td>hw5.txt</td><td>389,842</td><td>-</td><td>0</td></tr></tbody>
+</table>
+</body>
+</html>
