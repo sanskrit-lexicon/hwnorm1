@@ -47,6 +47,33 @@ def normalize_yaro_dve(key):
     return out
 
 
+_YARO_DVE_GUARDED_CONS = "kKgGcCwWqQtTpPbByrlvSzs"
+_RE_YARO_DVE_GUARDED_DUP = re.compile(
+    rf"([{_VOWELS}])([{_YARO_DVE_GUARDED_CONS}])\2(?=[{_ALL_CONSONANTS}])"
+)
+_RE_YARO_DVE_GUARDED_ASP = re.compile(
+    rf"([{_VOWELS}])([{_YARO_DVE_GUARDED_CONS}])([{_YARO_DVE_GUARDED_CONS}])(?=[{_ALL_CONSONANTS}])"
+)
+
+
+def normalize_yaro_dve_guarded(key):
+    """Issue #10 conditioned (HWN-H5): exclude nasals (n/m/N/Y/R) and d/D/j/J sandhi boundaries."""
+    out = _RE_YARO_DVE_GUARDED_DUP.sub(r"\1\2", key)
+    out = _RE_YARO_DVE_GUARDED_ASP.sub(_yaro_dve_asp_sub, out)
+    return out
+
+
+_AR_INDECLINABLE_SUFFIXES = ("antar", "punar", "prAtar", "svar", "ahar")
+_AR_AGENT_SUFFIXES = ("tar", "kar", "har", "dar")
+
+
+def is_conditioned_ar_stem(hw):
+    """Issue #7 conditioned (HWN-H4): restrict ar$ -> f to -tar/-kar/-har/-dar stems, excluding indeclinables."""
+    if not hw.endswith(_AR_AGENT_SUFFIXES):
+        return False
+    return not hw.endswith(_AR_INDECLINABLE_SUFFIXES)
+
+
 def normalize_am_to_a(key):
     """Issue #12 prototype: normalize trailing 'am' to 'a'."""
     return _RE_AM_END.sub("a", key)
@@ -65,90 +92,184 @@ def load_sanhw1_entries(path):
     return entries
 
 
+def compute_f_beta(precision, recall, beta=0.5):
+    """Compute F_beta score; returns 0.0 when precision and recall are both 0."""
+    if precision <= 0.0 and recall <= 0.0:
+        return 0.0
+    b2 = beta * beta
+    denom = b2 * precision + recall
+    if denom == 0.0:
+        return 0.0
+    return (1.0 + b2) * precision * recall / denom
+
+
 def evaluate_issue_7(entries):
-    """Evaluate Issue #7 (ar$ -> f and A$ -> f) using dictionary-group attestation."""
+    """Evaluate Issue #7 (ar$ -> f and A$ -> f) with precision, harm rate, and F0.5.
+
+    Silver-standard proxy:
+    - Attested (TP proxy): candidate -f form appears in OPT_6_2_DICTS.
+    - Unattested (FP / harm proxy): candidate -f form does NOT appear in OPT_6_2_DICTS
+      (e.g., indeclinables like 'antar' -> 'antf', 'punar' -> 'punf', or feminine '-A' stems).
+    - Same-dict collision: candidate -f form already exists in the same dictionary as the source.
+    """
     opt62_f_words = {
         hw for hw, dicts in entries
         if hw.endswith("f") and (dicts & OPT_6_2_DICTS)
     }
+    hw_to_dicts = {hw: dicts for hw, dicts in entries}
 
-    ar_attested = []
-    ar_unattested = []
-    for hw, dicts in entries:
-        if hw.endswith("ar") and (dicts & OPT_6_1_DICTS):
-            cand = _RE_AR_END.sub("f", hw)
-            if cand in opt62_f_words:
-                ar_attested.append((hw, cand))
-            else:
-                ar_unattested.append((hw, cand))
+    def _eval_suffix(source_dicts, suffix_re, suffix_str, predicate=None):
+        attested = []
+        unattested = []
+        same_dict_collisions = []
+        for hw, dicts in entries:
+            if hw.endswith(suffix_str) and (dicts & source_dicts):
+                if predicate is not None and not predicate(hw):
+                    continue
+                cand = suffix_re.sub("f", hw)
+                if cand in opt62_f_words:
+                    attested.append((hw, cand))
+                else:
+                    unattested.append((hw, cand))
+                cand_dicts = hw_to_dicts.get(cand)
+                if cand_dicts and (dicts & source_dicts & cand_dicts):
+                    same_dict_collisions.append((hw, cand, sorted(dicts & source_dicts & cand_dicts)))
+        total = len(attested) + len(unattested)
+        precision = len(attested) / total if total else 0.0
+        harm_rate = len(unattested) / total if total else 0.0
+        recall_proxy = len({cand for _, cand in attested}) / len(opt62_f_words) if opt62_f_words else 0.0
+        f05 = compute_f_beta(precision, recall_proxy, beta=0.5)
+        return {
+            "attested": attested,
+            "unattested": unattested,
+            "same_dict_collisions": same_dict_collisions,
+            "total_candidates": total,
+            "precision": round(precision, 4),
+            "harm_rate": round(harm_rate, 4),
+            "recall_vs_opt62_f": round(recall_proxy, 4),
+            "f05": round(f05, 4),
+        }
 
-    aa_attested = []
-    aa_unattested = []
-    for hw, dicts in entries:
-        if hw.endswith("A") and (dicts & OPT_6_3_DICTS):
-            cand = _RE_AA_END.sub("f", hw)
-            if cand in opt62_f_words:
-                aa_attested.append((hw, cand))
-            else:
-                aa_unattested.append((hw, cand))
+    ar_res = _eval_suffix(OPT_6_1_DICTS, _RE_AR_END, "ar")
+    ar_cond_res = _eval_suffix(OPT_6_1_DICTS, _RE_AR_END, "ar", predicate=is_conditioned_ar_stem)
+    aa_res = _eval_suffix(OPT_6_3_DICTS, _RE_AA_END, "A")
 
     return {
         "opt62_f_count": len(opt62_f_words),
-        "ar_attested": ar_attested,
-        "ar_unattested": ar_unattested,
-        "aa_attested": aa_attested,
-        "aa_unattested": aa_unattested,
+        "ar_attested": ar_res["attested"],
+        "ar_unattested": ar_res["unattested"],
+        "ar_metrics": {k: v for k, v in ar_res.items() if k not in ("attested", "unattested")},
+        "ar_conditioned_metrics": {k: v for k, v in ar_cond_res.items() if k not in ("attested", "unattested")},
+        "aa_attested": aa_res["attested"],
+        "aa_unattested": aa_res["unattested"],
+        "aa_metrics": {k: v for k, v in aa_res.items() if k not in ("attested", "unattested")},
     }
 
 
 def evaluate_key_rule(entries, rule_fn):
-    """Measure new normkey collapses added on top of hwnorm1c.normalize_key()."""
+    """Measure normkey collapses and same-dictionary collision harm on top of hwnorm1c.normalize_key().
+
+    Silver-standard harm proxy:
+    - A new merge group collapses >=2 distinct base normkeys into one proto normkey.
+    - If any single dictionary D attests headwords from >=2 distinct base normkeys in that
+      merged group, it is counted as a same-dictionary collision (harm / over-normalization proxy).
+    """
     base_groups = defaultdict(list)
-    proto_groups = defaultdict(list)
+    # proto_key -> base_key -> list of (hw, dicts)
+    proto_buckets = defaultdict(lambda: defaultdict(list))
     changed_examples = []
 
-    for hw, _dicts in entries:
+    for hw, dicts in entries:
         base_key = normalize_key(hw)
         proto_key = rule_fn(base_key)
         base_groups[base_key].append(hw)
-        proto_groups[proto_key].append(hw)
+        proto_buckets[proto_key][base_key].append((hw, dicts))
         if proto_key != base_key:
             changed_examples.append((hw, base_key, proto_key))
 
-    new_merges = [
-        (pk, hws) for pk, hws in proto_groups.items()
-        if len({normalize_key(hw) for hw in hws}) > 1
-    ]
+    new_merges = []
+    same_dict_collision_groups = []
+    for pk, by_base in proto_buckets.items():
+        if len(by_base) <= 1:
+            continue
+        hws = [hw for items in by_base.values() for hw, _ in items]
+        new_merges.append((pk, hws))
+
+        # Check if any single dictionary appears in >=2 distinct base_key buckets
+        dict_to_base_keys = defaultdict(set)
+        for bk, items in by_base.items():
+            for _hw, dicts in items:
+                for d in dicts:
+                    dict_to_base_keys[d].add(bk)
+        colliding_dicts = sorted(d for d, bks in dict_to_base_keys.items() if len(bks) > 1)
+        if colliding_dicts:
+            same_dict_collision_groups.append((pk, sorted(by_base.keys()), colliding_dicts[:5]))
+
+    total_headwords = len(entries)
+    new_merges_count = len(new_merges)
+    collision_count = len(same_dict_collision_groups)
+    cross_dict_only = new_merges_count - collision_count
+    silver_precision = cross_dict_only / new_merges_count if new_merges_count else 0.0
+    harm_rate = collision_count / new_merges_count if new_merges_count else 0.0
+
     return {
+        "total_headwords": total_headwords,
         "base_normkeys": len(base_groups),
-        "proto_normkeys": len(proto_groups),
+        "proto_normkeys": len(proto_buckets),
         "keys_changed": len(changed_examples),
-        "new_merges_count": len(new_merges),
-        "new_merges_sample": new_merges[:15],
-        "changed_sample": changed_examples[:15],
+        "change_rate": round(len(changed_examples) / total_headwords, 6) if total_headwords else 0.0,
+        "new_merges_count": new_merges_count,
+        "cross_dict_only_merges": cross_dict_only,
+        "same_dict_collision_groups": collision_count,
+        "silver_precision": round(silver_precision, 4),
+        "harm_rate": round(harm_rate, 4),
+        "new_merges_sample": new_merges[:10],
+        "same_dict_collision_sample": same_dict_collision_groups[:10],
+        "changed_sample": changed_examples[:10],
     }
 
 
 if __name__ == "__main__":
+    import json
     import sys
 
-    sanhw1_path = sys.argv[1] if len(sys.argv) > 1 else "sanhw1/sanhw1.txt"
+    args = sys.argv[1:]
+    as_json = "--json" in args
+    pos_args = [a for a in args if a != "--json"]
+    sanhw1_path = pos_args[0] if pos_args else "sanhw1/sanhw1.txt"
     all_entries = load_sanhw1_entries(sanhw1_path)
-    print(f"Loaded {len(all_entries)} headwords from {sanhw1_path}")
 
     res7 = evaluate_issue_7(all_entries)
-    print("\n=== Issue #7 (rkArAnta: ar$/A$ -> f) ===")
-    print(f"Option 6.2 -f headwords: {res7['opt62_f_count']}")
-    print(f"Option 6.1 -ar attested in 6.2: {len(res7['ar_attested'])}, unattested: {len(res7['ar_unattested'])}")
-    print("  ar attested sample:", res7["ar_attested"][:10])
-    print("  ar unattested sample:", res7["ar_unattested"][:10])
-    print(f"Option 6.3 -A attested in 6.2: {len(res7['aa_attested'])}, unattested: {len(res7['aa_unattested'])}")
-    print("  A attested sample:", res7["aa_attested"][:10])
-
     res10 = evaluate_key_rule(all_entries, normalize_yaro_dve)
-    print("\n=== Issue #10 (yaro dve) ===")
-    print(res10)
-
+    res10_guarded = evaluate_key_rule(all_entries, normalize_yaro_dve_guarded)
     res12 = evaluate_key_rule(all_entries, normalize_am_to_a)
-    print("\n=== Issue #12 (am$ -> a) ===")
-    print(res12)
+
+    if as_json:
+        summary = {
+            "total_headwords": len(all_entries),
+            "issue_7": {
+                "opt62_f_count": res7["opt62_f_count"],
+                "ar_metrics": {k: v for k, v in res7["ar_metrics"].items() if k != "same_dict_collisions"},
+                "ar_conditioned_metrics": {k: v for k, v in res7["ar_conditioned_metrics"].items() if k != "same_dict_collisions"},
+                "aa_metrics": {k: v for k, v in res7["aa_metrics"].items() if k != "same_dict_collisions"},
+            },
+            "issue_10_yaro_dve": {k: v for k, v in res10.items() if not k.endswith("_sample")},
+            "issue_10_yaro_dve_guarded": {k: v for k, v in res10_guarded.items() if not k.endswith("_sample")},
+            "issue_12_am_to_a": {k: v for k, v in res12.items() if not k.endswith("_sample")},
+        }
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
+    else:
+        print(f"Loaded {len(all_entries)} headwords from {sanhw1_path}")
+        print("\n=== Issue #7 (rkArAnta: ar$/A$ -> f) ===")
+        print(f"Option 6.2 -f headwords: {res7['opt62_f_count']}")
+        print("  ar metrics:", {k: v for k, v in res7["ar_metrics"].items() if k != "same_dict_collisions"})
+        print("  ar attested sample:", res7["ar_attested"][:10])
+        print("  ar unattested sample:", res7["ar_unattested"][:10])
+        print("  A metrics:", {k: v for k, v in res7["aa_metrics"].items() if k != "same_dict_collisions"})
+        print("  A attested sample:", res7["aa_attested"][:10])
+
+        print("\n=== Issue #10 (yaro dve) ===")
+        print({k: v for k, v in res10.items() if k != "changed_sample"})
+
+        print("\n=== Issue #12 (am$ -> a) ===")
+        print({k: v for k, v in res12.items() if k != "changed_sample"})
