@@ -206,9 +206,11 @@ worktree off `origin/main`.
   (35 rows) from freshly regenerated `conv1/`.
 - **M4 closed (case):** live-probed 14-12-2026 — `scans/SKDScan/…` → 301→200,
   `scans/skdScan/…` → 404. `link.php` now upper-cases the dictionary code; no generated
-  HTML contains a lower-case code. Residual: `servepdf.php` 404s in **both** cases
-  (endpoint dead independently of case) — filed for the Cologne apidev owners at the
-  H8972 close.
+  HTML contains a lower-case code. Residual at that point: `servepdf.php` 404s in
+  **both** cases — chased down under GTD `ZIX` (see the ZIX addendum in
+  `docs/HWNORM1_ZIS_DRIFT_REPORT_14-12-2026.md`): not a dead endpoint but a missing
+  `input=slp1` parameter (server defaults to hk decoding) plus an SKD-side key-lookup
+  failure filed as sanskrit-lexicon/csl-apidev#229.
 
 Full drift tables + execution verification: [`docs/HWNORM1_ZIS_DRIFT_REPORT_14-12-2026.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWNORM1_ZIS_DRIFT_REPORT_14-12-2026.md).
 

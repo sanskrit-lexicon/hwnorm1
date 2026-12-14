@@ -27,8 +27,11 @@ function h($value)
 
 function pdflink($dict, $word)
 {
+	// servepdf contract (csl-apidev doc/servepdf.md): dict + key + input.
+	// Without input= the server defaults to hk (parm.php filterin0='hk'),
+	// so SLP1 keys are mis-decoded (GTD ZIX, probed live 14-12-2026).
 	$url = 'https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/servepdf.php?dict='
-		. rawurlencode($dict) . '&key=' . rawurlencode($word);
+		. rawurlencode($dict) . '&key=' . rawurlencode($word) . '&input=slp1';
 	return '<a href="' . h($url) . '" target="_blank" rel="noopener noreferrer">' . h($dict) . '</a>';
 }
 
