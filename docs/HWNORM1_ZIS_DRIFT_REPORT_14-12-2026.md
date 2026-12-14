@@ -114,4 +114,28 @@ Executed exactly as planned above. Verified after regeneration:
 - `servepdf.php` 404ing in both cases remains a residual for the Cologne apidev owners
   (filed at the H8972 close); the `link.php` case fix itself is live-verified above.
 
+## ZIX addendum (14-12-2026, GTD `ZIX` execution)
+
+The servepdf residual was chased to ground via the csl-apidev contract
+(`doc/servepdf.md`, `servepdfClass.php`, `parm.php` in sanskrit-lexicon/csl-apidev):
+
+- The endpoint is **not dead**: it answers `servepdf ERROR: page 0000 not found in SKD`
+  when its key lookup finds no page. Contract: `dict` + `page`, or `dict` + `key` +
+  `input`. Without `input`, the server decodes the key as **hk** (`parm.php`:
+  `filterin0` defaults to `'hk'`), so SLP1 keys are mis-decoded — keys whose letters
+  coincide in hk/slp1 (e.g. `rAma`) happen to resolve anyway, which masked the bug.
+- Live probes (pre-throttle window): `dict=MW&key=rAma` → 200 with and without
+  `input=slp1`; `dict=mw&page=1234` → 200. `dict=SKD&key=aMsraM` and
+  `dict=SKD&key=rAma` → 404 `page 0000 not found in SKD` **even with** `input=slp1` —
+  the SKD getword key lookup itself finds no page server-side (csl-apidev side).
+- Fix in `link.php` `pdflink()`: send the documented `dict + key + input=slp1` form;
+  all 9 proberrors HTML files re-rendered (27,160 servepdf URLs, every one now carrying
+  `input=slp1`; row parity unchanged). The server then rate-limited this box (429) during
+  follow-up probes, so the with/without-input pair on an SLP1-specific key (`aMSIkf`)
+  is recorded as static-contract evidence (hk default) rather than a live pair.
+- Residual split: SKD servepdf key lookup returning page-0000 is filed as
+  [sanskrit-lexicon/csl-apidev#229](https://github.com/sanskrit-lexicon/csl-apidev/issues/229)
+  with the probe table; it cannot be fixed from hwnorm1 (the lookup runs against
+  server-side dictionary indexes).
+
 _Dr. Mārcis Gasūns_

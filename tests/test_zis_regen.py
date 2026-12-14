@@ -78,6 +78,9 @@ class TestLinkPhpUppercase(unittest.TestCase):
                 html = f.read()
             self.assertIn("scans/SKDScan/2013/", html)
             self.assertIn("dict=SKD", html)
+            # servepdf contract: key must carry input=slp1, else the server
+            # decodes it as hk (its default filterin0) — GTD ZIX.
+            self.assertIn("&amp;input=slp1", html)  # &amp; = href-encoded &
             self.assertNotIn("skdScan", html)
             self.assertNotIn("dict=skd", html)
 
