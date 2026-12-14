@@ -110,7 +110,7 @@ avirAwsaMpanna:SCH
 asaMkalpanIya:SCH
 asaMkIrRa:SCH
 asaMkucita:SCH
-asaMkLpta:SCH
+asaMkxpta:SCH
 asaMkrAnta:SCH
 asaMKya:SCH
 asaMKyaka:SCH
@@ -194,7 +194,6 @@ IzatsaMjYa:SCH
 ucitopAyasaMgraha:SCH
 utkaMDara:SCH
 utkaMDarIBU:SCH
-utkaMpitA:SCH
 uttAnasaMpuwa:SCH
 utsaMKya:SCH
 udaraMBara:SCH
@@ -210,7 +209,7 @@ ekasaMbanDin:SCH
 ekendriyasaMjYA:SCH
 evaMsaMjYin:SCH
 evaMkarman:SCH
-evaMkLpta:SCH
+evaMkxpta:SCH
 evaMkramaka:SCH
 evaMgotra:SCH
 evaMcirasTitika:SCH
@@ -284,7 +283,6 @@ caturvargasaMgraha:SCH
 caturvedatattvArTasArasaMgraha:SCH
 carakasaMdeSa:SCH
 cyutisaMkrama:SCH
-jagaJaMpaRa:SCH
 janaMgama:SCH
 jarAsaMDavErin:SCH
 jIvaMjIva:SCH
@@ -303,7 +301,6 @@ tantusaMtati:SCH
 tamIBujaMga:SCH
 taraMgiman:SCH
 taraMgeha:SCH
-tAwaMkati:SCH
 timiMgilagila:SCH
 timitimiMgala:SCH
 tilaMtuda:SCH

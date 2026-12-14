@@ -49,13 +49,13 @@ aNkArTasaMniveSa:PD
 aNkuSasaMniBa:PD
 aNgadasaMnadDa:PD
 aNganasaMniBa:PD
-aNgasaMNga:PD
 aNgasaMniveSa:PD
 aNgasaMnihita:PD
 aNgasaMmata:PD
 aNgasaMmarda:PD
 aNgasaMmardana:PD
 aNgArasaMniBa:PD
+aNgirasAMnivezwa:PD
 aNgulasaMmita:PD
 aNgulasaMmiti:PD
 aNgulisaMniveSa:PD
@@ -163,7 +163,6 @@ anavamaharAgamasaMmada:PD
 anAkANkzitAyogyapadasaMnikarza:PD
 anAkulAvasarasaMmilita:PD
 anAdikAlasaMmUrCita:PD
-anAdisaMnAnarUpa:PD
 anABogasaMmuKIBAva:PD
 anASyasaMmata:PD
 anityasaMniDi:PD
@@ -290,5 +289,4 @@ anyonyasaMmuKa:PD
 anyonyasaMmuKatalatva:PD
 anyonyasaMmuKAkAra:PD
 anyonyasaMmuKIBUta:PD
-anvarTanAMmaBft:PD
 anvarDasaMmita:PD

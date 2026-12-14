@@ -116,6 +116,7 @@ anyavIjotpanna:GST
 anyUnonnati:GST
 anyotpanna:GST
 apannagfha:GST
+aparANmuKa:GST
 aparicCanna:GST
 aparicCinna:GST
 apAnnapAt:GST

@@ -440,6 +440,7 @@ aGasaMtati:PD
 aGasaMbanDa:PD
 aGozasaMjYa:PD
 aGOGasaMkzaya:PD
+aNasaMjYaka:PD
 aNkasaMkramitApriya:PD
 aNkasaMKya:PD
 aNkasaMgraha:PD
@@ -482,6 +483,7 @@ aNgasaMkoca:PD
 aNgasaMkocana:PD
 aNgasaMkzepa:PD
 aNgasaMKya:PD
+aNgasaMga:PD
 aNgasaMgraha:PD
 aNgasaMcaya:PD
 aNgasaMcAra:PD
@@ -535,7 +537,9 @@ aNgArTasaMgraha:PD
 aNgAvayavasaMBavA:PD
 aNgAsaMBava:PD
 aNgitvasaMBava:PD
-aNgirasAM saMkroSa:PD
+aNgirasAMsaMkroSa:PD
+aNgirasAMkalpa:PD
+aNgirasAMdvirAtra:PD
 aNgisaMbanDa:PD
 aNgIkftanavasaMgItaka:PD
 aNgIkftasaMgrAmadIkza:PD
@@ -581,7 +585,6 @@ aNguzWANgulisaMdaMSa:PD
 aNgopasaMgraha:PD
 aNgyananusaMDAna:PD
 aNGrisaMDi:PD
-aNsaMjYaka:PD
 acaRqasaMcAra:PD
 acalasaMkASa:PD
 acalasaMcalanAharaRa:PD
@@ -704,7 +707,6 @@ aYjalisaMKyA:PD
 aYjalisaMKyeya:PD
 awavIsaMBavA:PD
 awavIsuKasaMgata:PD
-awwayantravivajiMtA:PD
 aqihanaMbi:PD
 aRAdisaMjYA:PD
 aRusaMGavikAra:PD
@@ -941,7 +943,7 @@ atyantasaMkzepa:PD
 atyantasaMgavilaya:PD
 atyantasaMtuzwa:PD
 atyantasaMtoza:PD
-atyantasaMdihyamAmAnatA:PD
+atyantasaMdihyamAnatA:PD
 atyantasaMduzwa:PD
 atyantasaMpanna:PD
 atyantasaMparka:PD
@@ -1323,6 +1325,7 @@ aDvaraDUmasaMcaya:PD
 aDvaraparaMparA:PD
 aDvaryukartfkatvAsaMBava:PD
 aDvaryutvAsaMBava:PD
+aDvaryusaMcara:PD
 aDvaryusaMjYA:PD
 aDvaryusaMpradAnaka:PD
 aDvaryusaMpradAnatva:PD
@@ -1463,7 +1466,6 @@ anantAdityasaMkASa:PD
 anantAnantasaMkalpa:PD
 anantAnandasaMBogA:PD
 anantAnarTasaMprApti:PD
-anantAMtmaja:PD
 anantAvaBAsasaMBeda:PD
 anantAsanasaMjYA:PD
 anantESvaryasaMpanna:PD
@@ -1512,7 +1514,7 @@ anaBisaMDipUrvaka:PD
 anaBisaMDipUrvakam:PD
 anaBisaMDipUrvam:PD
 anaBisaMDipraRayin:PD
-anaBisaMDimant:PD
+anaBisaMDimat:PD
 anaBisaMDIyamAna:PD
 anaBisaMpratyaya:PD
 anaBisaMbadDa:PD
@@ -1675,7 +1677,7 @@ anAkalitaBedasaMbanDa:PD
 anAkANkzitadevatAsaMbanDa:PD
 anAkANkzitasaMbanDasAmAnya:PD
 anAkzepasaMBava:PD
-anAgatavyaktiptaMbanDitA:PD
+anAgatavyaktisaMbanDitA:PD
 anAgatasaMtatyantara:PD
 anAgatAdisaMprayogaja:PD
 anAgatAdisaMbanDa:PD
@@ -1702,7 +1704,6 @@ anATasaMgraha:PD
 anAdaraRasaMBava:PD
 anAdarasaMdAnita:PD
 anAdarasaMBAvanA:PD
-anAdarApiMtamanomugDam:PD
 anAdikarmaparaMparA:PD
 anAdikarmasaMGAta:PD
 anAdikarmasaMbanDa:PD
@@ -1753,6 +1754,7 @@ anAdisaMtAna:PD
 anAdisaMtAnapravartamAnatA:PD
 anAdisaMtAnapravftta:PD
 anAdisaMtAnapravftti:PD
+anAdisaMtAnarUpa:PD
 anAdisaMtAnavAhin:PD
 anAdisaMpradAya:PD
 anAdisaMpradAyatas:PD
@@ -1856,7 +1858,6 @@ aniBftAhaMkAra:PD
 animittasaMjYA:PD
 animittasaMpAta:PD
 animittABogasaMjYA:PD
-animizaMGa:PD
 animizavizayasaMBUzRu:PD
 aniyatadiksaMpraBava:PD
 aniyatasaMKya:PD
@@ -1884,6 +1885,7 @@ anirAkartfsaMpradAnatA:PD
 anirAkftatApasaMpad:PD
 anirudDAMSasaMBUta:PD
 anirUpitarUpasaMpad:PD
+anirUpitasaMbanDamAtrASrayaRa:PD
 aniroDasaMBava:PD
 anirjYAtasaMbanDa:PD
 anirRItaprayojanasaMbanDa:PD
@@ -2085,7 +2087,7 @@ anuBUtaviSezaRadvayasaMbanDa:PD
 anuBUtasaMbanDa:PD
 anuBUtAsaMpramoza:PD
 anuBUtitvasaMBava:PD
-anuBUtitvasmftitvaBaMkara:PD
+anuBUtitvasmftitvasaMkara:PD
 anuBUtiparaMparA:PD
 anuBUtisaMbanDa:PD
 anuBUtismaraRasaMkara:PD
@@ -2125,7 +2127,6 @@ anumeyatvAsaMBava:PD
 anumeyasaMcitaparispanda:PD
 anumeyasaMbanDa:PD
 anumeyasaMbanDABAva:PD
-anuMpAkarman:PD
 anuyAjasaMbanDa:PD
 anuyAjasaMbanDaparyudAsa:PD
 anuyogitAsaMbanDa:PD
@@ -2190,7 +2191,7 @@ anuzWAtftvAsaMBava:PD
 anuzWAtfsaMbanDin:PD
 anuzWAnanirvfttyavaSyaMBAva:PD
 anuzWAnaparyavasAnasaMBava:PD
-anuzWAnaBodAsAMkarya:PD
+anuzWAnaBedAsAMkarya:PD
 anuzWAnaviSezasaMBava:PD
 anuzWAnasaMkalpa:PD
 anuzWAnasaMpatti:PD
@@ -2469,6 +2470,7 @@ anUcAnatvasaMBAvanA:PD
 anUnasaMpad:PD
 anUpasaMpUrRa:PD
 anUpasaMBava:PD
+anUrDvaMBAvuka:PD
 anftavAditvasaMBava:PD
 anftasaMkara:PD
 anftasaMgara:PD
@@ -2842,6 +2844,7 @@ antasvaritAsaMgati:PD
 antAdisaMdaMSa:PD
 antikasaMgata:PD
 antikasasyasaMpad:PD
+antimatIrTaMkara:PD
 antimavAcanikANgasaMbanDa:PD
 antevAsisaMbanDa:PD
 antevAsyasaMbanDa:PD
@@ -2860,7 +2863,7 @@ antyasaMjYita:PD
 antyasaMtAnin:PD
 antyasvaritasaMjYita:PD
 antyAvasAyisaMjYa:PD
-antraMTami:PD
+antraMDami:PD
 antraSEvAlasaMkIrRA:PD
 antrasaMprApti:PD
 anDakasaMBava:PD
@@ -2876,7 +2879,6 @@ anDakArAtikaMDarA:PD
 anDaMkaraRa:PD
 anDaMkaraRakiraRa:PD
 anDaMkaraRaguRatas:PD
-anDaMkaraROzaDra:PD
 anDaMtamas:PD
 anDaMtamomaya:PD
 anDaparaMparA:PD
@@ -3340,4 +3342,3 @@ apagatasaMdehaviBAgavizaya:PD
 apagatasaMdehA:PD
 apagamasaMBava:PD
 apaNkajAsanasaMBavAnvaya:PD
-azwadfPalasaMBava:PD

@@ -1,4 +1,3 @@
-aMuYciyaM:BHS
 akaRwaka:BHS
 akampitasAgara:BHS
 akampiya:BHS
@@ -58,6 +57,7 @@ acCamBita:BHS
 acCamBin:BHS
 acCindati:BHS
 ajapadakadaRqa:BHS
+ajitakeSakambala:BHS
 ajitavatiganDa:BHS
 aYja:BHS
 aYjati:BHS
@@ -97,6 +97,7 @@ anantaCattra:BHS
 anantajYAnottara:BHS
 anantanirdeSapratizWAna:BHS
 anantanemi:BHS
+anantaparikarasAgarameGavyUhatejomaRqalaCattrAkArarAja:BHS
 anantapIlu:BHS
 anantapratiBAna:BHS
 anantapraBa:BHS
@@ -108,6 +109,7 @@ anantamAyA:BHS
 anantamuKadevAsuranetrAsura:BHS
 anantamuKanirhAraDAraRI:BHS
 anantayaSas:BHS
+anantaraSmiDarmaDAtusamalaMkftaDarmarAja:BHS
 anantarAyika:BHS
 anantariya:BHS
 anantarya:BHS
@@ -132,6 +134,7 @@ anATapiRqika:BHS
 anAmantraRaka:BHS
 anAlamBa:BHS
 anAlayamaRqala:BHS
+anAvaraRasvaramaRqalamaDuranirGozagarBa:BHS
 anicCantikatA:BHS
 aniYja:BHS
 aniYjana:BHS
@@ -305,6 +308,8 @@ amaNkuBUta:BHS
 amantra:BHS
 amitaskanDa:BHS
 amitAyurjYAnaviniScayarAjendra:BHS
+amitAyuviniScayarAjendra:BHS
+amuYciyaM:BHS
 amftakuRqalI:BHS
 amftavindu:BHS
 amoGacaRqa:BHS
@@ -563,7 +568,7 @@ upaSramBayati:BHS
 upAnantarIya:BHS
 upAnta:BHS
 upAramBa:BHS
-upAligaNgapAlAnAM:BHS
+upAligaNgapAlAnAMjAtakaM:BHS
 upAhiRqate:BHS
 upendra:BHS
 uBayavyaYjana:BHS
@@ -686,7 +691,7 @@ kAcilindika:BHS
 kAYcana:BHS
 kAYcanacakra:BHS
 kAYcanaparvata:BHS
-kAYcanamayI:BHS
+kAYcanamayIBUmi:BHS
 kAYcanamAlA:BHS
 kAYcanavarRa:BHS
 kAYcu:BHS
@@ -836,7 +841,7 @@ gaganakAntarAja:BHS
 gaganagaYja:BHS
 gaganagaYjasUtra:BHS
 gaNga:BHS
-gaNgadevI:BHS
+gaNgadevIBaginI:BHS
 gaNgapAla:BHS
 gaNgapAlaka:BHS
 gaNgarasTA:BHS
@@ -922,7 +927,7 @@ golANgulaparivartana:BHS
 govinda:BHS
 govindasUtra:BHS
 govindiya:BHS
-govindIyaM:BHS
+govindIyaMsUtraM:BHS
 goSfNgavratin:BHS
 goSfNgI:BHS
 gOvindIya:BHS
@@ -1195,7 +1200,7 @@ trEkuntaka:BHS
 trEdaRqika:BHS
 tryambuka:BHS
 TaRqila:BHS
-dakziRAviBaNga:BHS
+dakziRAviBaNgasUtra:BHS
 daRqaka:BHS
 daRqakamaRqalu:BHS
 daRqaki:BHS
@@ -1255,11 +1260,13 @@ Darananda:BHS
 DarmakANkziRI:BHS
 DarmagaganakAntasiMhapraBa:BHS
 DarmacakracandrodgataSrI:BHS
+DarmacakranirmARasamantapratiBAsanirGoza:BHS
 DarmacandrapraBurAja:BHS
 DarmacandrasamantajYAnAvaBAsarAja:BHS
 Darmacinti:BHS
 Darmacintika:BHS
 DarmajAlavibudDaSrIcandra:BHS
+DarmajYAnasaMBavasamantapratiBAsagarBa:BHS
 DarmaDanaSiKarABaskanDa:BHS
 DarmaDAtupraRiDisunirmitacandrarAja:BHS
 DarmaDAtuvizayamaticandra:BHS
@@ -1358,6 +1365,7 @@ nirAramBa:BHS
 nirAlambya:BHS
 niriNgita:BHS
 nirgranTa:BHS
+nirgranTajYAtiputra:BHS
 nirgranTi:BHS
 nirGaRwa:BHS
 nirDAnta:BHS
@@ -1520,8 +1528,8 @@ piRqita:BHS
 piRqI:BHS
 piRqoddAna:BHS
 piRqopaDAna:BHS
-piRqola:BHS
 piRqolakapila:BHS
+piRqolaBaradvAja:BHS
 pitAnandin:BHS
 pilindavatsa:BHS
 pItaNgalya:BHS
@@ -1549,7 +1557,7 @@ pUrvapraRiDinirmARacandra:BHS
 pUrvabudDAnusmftyasaNgAjYAnA:BHS
 pUrvAnta:BHS
 pUrvAntika:BHS
-pUrvAparAntaka:BHS
+pUrvAparAntakasUtra:BHS
 pfNga:BHS
 pfzWakaRwaka:BHS
 pfzWIkaRwaka:BHS
@@ -1830,7 +1838,7 @@ mahAkfzRameGavAtamaRqalI:BHS
 mahAkrandanA:BHS
 mahAganDarAjanirBAsa:BHS
 mahAgovinda:BHS
-mahAgovindIya:BHS
+mahAgovindIyasUtra:BHS
 mahAcandra:BHS
 mahAcunda:BHS
 mahAqimPika:BHS
@@ -1946,6 +1954,7 @@ ratilamBA:BHS
 ratnakaraRqaka:BHS
 ratnakaraRqaketu:BHS
 ratnakaraRqasUtra:BHS
+ratnakusumaguRasAgaravEqUryakanakagirisuvarRakAYcanapraBAsaSrI:BHS
 ratnacaNkrama:BHS
 ratnacandra:BHS
 ratnacandraDvaja:BHS
@@ -1960,6 +1969,7 @@ ratnAkaraSAnti:BHS
 ratnANkarA:BHS
 ratnendra:BHS
 ramBaka:BHS
+raSmicandrapratimaRqitavidyuttejaGozeSvararAja:BHS
 raSmicandrorRameGa:BHS
 raSminetrapratiBApraBacandra:BHS
 raSmimaRqalaSiKararAja:BHS
@@ -2313,9 +2323,11 @@ samantajYAnapraBarAja:BHS
 samantajYAnapraBAsa:BHS
 samantajYAnaBadramaRqala:BHS
 samantajYAnamaRqalapratiBAsanirGoza:BHS
+samantajYAnaratnArciHpadmaBadrABirAmanetraSrIcandrA:BHS
 samantajYAnaratnArciSrIguRaketurAja:BHS
 samantajYAnABapravara:BHS
 samantajYAnArcipadma:BHS
+samantajYAnArciSrIguRaketuDvaja:BHS
 samantajYAnAlokavikramasiMha:BHS
 samantajyotiganDAvaBAsaSriya:BHS
 samantataBadra:BHS
@@ -2416,6 +2428,7 @@ sarvacaRqAla:BHS
 sarvajagadduHKapraSAntyASvAsanaGoza:BHS
 sarvajagadDitapraRiDAnacandra:BHS
 sarvajYajYAnaviSezABizekavant:BHS
+sarvataTAgatapraBAmaRqalapramuYcanamaRiratnanigarjitacUqa:BHS
 sarvataTAgatapraBAmaRqalavErocanA:BHS
 sarvadaRqa:BHS
 sarvaDarmanirnAdaCattramaRqalanirGoza:BHS
@@ -2430,6 +2443,7 @@ sarvaratnavarRasamantapraBAsaSrI:BHS
 sarvaratnavicitravarRamaRikuRqala:BHS
 sarvarAjendrA:BHS
 sarvalakzaRapratimaRqitaviSudDiSrIgarBa:BHS
+sarvalokaBayacCamBitatvaviDvaMsanakara:BHS
 sarvavajraDaramantra:BHS
 sarvasanta:BHS
 sarvasuKaduHKaniraBinandin:BHS

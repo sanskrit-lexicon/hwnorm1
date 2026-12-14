@@ -1,7 +1,13 @@
+asaMmAna:BEN
 upasaMnyAsa:BEN
 kiMnara:BEN
+kulasaMniDi:BEN
 jYaMmanya:BEN
 DanyaMmanya:BEN
+nirahaMmati:BEN
+puMnAmaDeya:BEN
+BUmisaMniveSa:BEN
+visaMnAha:BEN
 saMnati:BEN
 saMnaya:BEN
 saMnahana:BEN
@@ -22,6 +28,7 @@ saMnyasana:BEN
 saMnyAsa:BEN
 saMnyAsika:BEN
 saMnyAsin:BEN
+samAjasaMniveSa:BEN
 saMmati:BEN
 saMmada:BEN
 saMmarda:BEN
@@ -33,8 +40,11 @@ saMmiSra:BEN
 saMmiSla:BEN
 saMmuKIna:BEN
 saMmUrCana:BEN
+saMmUrCanodBava:BEN
 saMmelana:BEN
 saMmoda:BEN
 saMmoha:BEN
+sarvasaMnahana:BEN
+sarvasaMnAha:BEN
 sADuMmanya:BEN
 sundaraMmanya:BEN

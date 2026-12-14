@@ -3,6 +3,7 @@
 
 To generate list of potential errors from output of hwnorm1.py.
 """
+import os
 import re
 
 ALLDICTS = [
@@ -29,9 +30,13 @@ def proberrors(dictionary, convention, mode="a"):
 	"""
 	if convention != 1:
 		return
+	input_path = "conv1/" + dictionary + "_anunwords.txt"
+	if not os.path.exists(input_path):
+		print(dictionary, "skipped: no", input_path)
+		return
 	counter1 = 0
 	with (
-		open("conv1/" + dictionary + "_anunwords.txt", encoding="utf-8") as fin_anun,
+		open(input_path, encoding="utf-8") as fin_anun,
 		open("proberrors/anunwords.txt", mode, encoding="utf-8") as fout_anun,
 	):
 		for line in fin_anun:

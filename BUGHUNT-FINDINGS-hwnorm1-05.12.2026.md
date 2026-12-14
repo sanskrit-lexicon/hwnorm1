@@ -192,6 +192,26 @@ Verification: `python3 -m unittest discover -s tests` → 28/28 OK
 (18 pre-existing + 10 new), each LOW reproduced red before the fix in a throwaway
 worktree off `origin/main`.
 
+## Closure addendum — 14-12-2026 (M2/M3/M4, GTD `ZIS`, H8972)
+
+- **M2 closed:** `main()` again calls `countlen()` + `difflister()` (and `anu()`, see M3);
+  `normalization/hw1.txt`…`hw5.txt` + all four `hw*minushw*` diffs regenerated from the
+  current corpus (hw1: 434,831 → 470,843 rows; 43,278 new / 7,267 ghost headwords).
+  `examine4.txt` left untouched — `exam()` has no call site in any maintained code.
+- **M3 closed:** `proberrors/41violation.txt` regenerated (1,020 → 1,851 rows, 660 common);
+  all `proberrors/*.html` re-rendered with row parity vs their TXT lists; the typo-named
+  `41vilolation.txt.html` duplicate and the 0-row `14violation.txt.html` orphan removed.
+  Non-41 violation TXT contents remain legacy `dhaval/hwnorm1.py`-era lists (their only
+  writer); only their HTML rendering was refreshed. `proberrors/anunwords.txt` created
+  (35 rows) from freshly regenerated `conv1/`.
+- **M4 closed (case):** live-probed 14-12-2026 — `scans/SKDScan/…` → 301→200,
+  `scans/skdScan/…` → 404. `link.php` now upper-cases the dictionary code; no generated
+  HTML contains a lower-case code. Residual: `servepdf.php` 404s in **both** cases
+  (endpoint dead independently of case) — filed for the Cologne apidev owners at the
+  H8972 close.
+
+Full drift tables + execution verification: [`docs/HWNORM1_ZIS_DRIFT_REPORT_14-12-2026.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWNORM1_ZIS_DRIFT_REPORT_14-12-2026.md).
+
 ## What verified green
 
 - `python3 -m unittest discover -s tests -v` → **11/11 OK** (10 pre-existing + 1 new regression test).

@@ -355,6 +355,15 @@ def main(argv=None):
 		for (word, dicts) in headwithdicts:
 			for dictionary in dicts:
 				conventionviolation(word, dictionary, hw1_set, violation41)
+	# Documented staged pipeline (normalization/readme.md, hwnorm1.sh):
+	# anu() feeds conv1/*_anunwords.txt for proberrors.py, countlen() writes
+	# normalization/hw1.txt..hw5.txt and difflister() the hw*minushw* diffs.
+	# These calls were commented out in the pre-port main(), which is why the
+	# committed artifacts froze in 2015 (BUGHUNT M2/M3, GTD ZIS).
+	for dictionary in ALLDICTS:
+		anu(headwithdicts, dictionary, 1)
+	countlen(extract_hw1(headwithdicts))
+	difflister()
 
 
 if __name__ == "__main__":

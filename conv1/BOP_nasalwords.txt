@@ -24,6 +24,7 @@ aNguli:BOP
 aNgulI:BOP
 aNgulIyaka:BOP
 aNG:BOP
+aNGri:BOP
 ajAtavyaYjanAkfti:BOP
 aYc:BOP
 aYcala:BOP
@@ -118,7 +119,7 @@ asambadDa:BOP
 ahaNkAra:BOP
 ahaNkfta:BOP
 ahikAnta:BOP
-AkANGA:BOP
+AkANkzA:BOP
 Agantu:BOP
 Agantuka:BOP
 Aqambara:BOP
@@ -207,9 +208,9 @@ kaNkawaka:BOP
 kaNkaRa:BOP
 kaNkaRI:BOP
 kaNkata:BOP
+kaNkatikA:BOP
 kaNkatI:BOP
 kaNkAla:BOP
-kaNkitikA:BOP
 kaYc:BOP
 kaYcuka:BOP
 kaYcukin:BOP
@@ -257,8 +258,8 @@ kalaNka:BOP
 kalaviNka:BOP
 kaliNga:BOP
 kANkz:BOP
-kANGA:BOP
-kANGin:BOP
+kANkzA:BOP
+kANkzin:BOP
 kAYc:BOP
 kAYcana:BOP
 kAYcI:BOP
@@ -574,7 +575,7 @@ nObanDana:BOP
 nyaNku:BOP
 paNka:BOP
 paNkaja:BOP
-paNkta:BOP
+paNkti:BOP
 paYc:BOP
 paYcatva:BOP
 paYcan:BOP
@@ -848,7 +849,7 @@ SArNgin:BOP
 SiKaRqa:BOP
 SiKaRqaka:BOP
 SiKaRqin:BOP
-SiNGa:BOP
+SiNG:BOP
 SiYj:BOP
 SiYja:BOP
 SiYjita:BOP
@@ -887,6 +888,9 @@ saNkula:BOP
 saNketa:BOP
 saNketaka:BOP
 saNkoca:BOP
+saNkzaya:BOP
+saNkzepa:BOP
+saNkzepatas:BOP
 saNKya:BOP
 saNKyA:BOP
 saNKyAna:BOP
@@ -902,11 +906,8 @@ saNgrahaRa:BOP
 saNgrAm:BOP
 saNgrAma:BOP
 saNGa:BOP
-saNGaya:BOP
 saNGaSas:BOP
 saNGAta:BOP
-saNGepa:BOP
-saNGepatas:BOP
 saNGoBa:BOP
 saYc:BOP
 saYcaya:BOP

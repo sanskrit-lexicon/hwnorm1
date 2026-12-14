@@ -23,9 +23,11 @@ purusaMBfta:GRA
 BImasaMdfS:GRA
 makzuMgama:GRA
 maDyaMdina:GRA
+mADyaMdina:GRA
 yataMkara:GRA
-raMvasaMdfS:GRA
+raRvasaMdfS:GRA
 raTaMtara:GRA
+raTasaMga:GRA
 vanaMkaraRa:GRA
 vinaMgfsa:GRA
 vftaMcaya:GRA
@@ -63,6 +65,7 @@ saMdfzwi:GRA
 saMDi:GRA
 sAkaMja:GRA
 sAMtapana:GRA
+suaraMkfta:GRA
 sudfSIkasaMdfS:GRA
 susaMkASa:GRA
 susaMdfS:GRA

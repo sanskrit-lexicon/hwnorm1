@@ -10,6 +10,7 @@ fnPa:KRM
 kuwumba:KRM
 kunca:KRM
 kunTa:KRM
+kranda:KRM
 krunca:KRM
 ganDa:KRM
 gunPa:KRM

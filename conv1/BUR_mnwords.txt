@@ -2,7 +2,7 @@ aDijajanmi:BUR
 anna:BUR
 aparaNmuKa:BUR
 apahanmi:BUR
-apratyAnnAye:BUR
+apratyAmnAye:BUR
 aprasanna:BUR
 aBisaMhanmi:BUR
 aBihanmi:BUR
@@ -94,6 +94,7 @@ nihanmi:BUR
 panna:BUR
 pannaga:BUR
 pannadDA:BUR
+parANmuKa:BUR
 parAnna:BUR
 parAhanmi:BUR
 pariCanna:BUR

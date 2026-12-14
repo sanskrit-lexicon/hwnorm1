@@ -11,7 +11,7 @@ drumakiMnararAjaparipfcCA:BHS
 DanasaMmata:BHS
 pratisaMmodate:BHS
 pratisaMmodana:BHS
-mahAsaMnipAta:BHS
+mahAsaMnipAtasUtra:BHS
 mahAsaMmata:BHS
 ratnasaMmata:BHS
 valikAsaMnAha:BHS

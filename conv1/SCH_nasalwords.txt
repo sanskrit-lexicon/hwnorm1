@@ -302,6 +302,7 @@ atyAnanda:SCH
 atyAsaNga:SCH
 atyutkampin:SCH
 atyullaNGin:SCH
+aTarvaRacandrakAlitantra:SCH
 adaRqa:SCH
 adaRqakara:SCH
 adaRqana:SCH
@@ -731,7 +732,7 @@ abAnDava:SCH
 abAnDavakfta:SCH
 abilavant:SCH
 abjabanDu:SCH
-abliRga:SCH
+abliNga:SCH
 aBaNga:SCH
 aBaNgaSleza:SCH
 aBayadiRqima:SCH
@@ -913,7 +914,7 @@ arkavant:SCH
 arcicayizyant:SCH
 arcizmant:SCH
 arTapaYcaka:SCH
-arDakuRqalakafzin:SCH
+arDakuRqalakarzin:SCH
 arDacandra:SCH
 arDacandraka:SCH
 arDacandracUqa:SCH
@@ -986,7 +987,6 @@ avalambita:SCH
 avalambitaka:SCH
 avalambya:SCH
 avalepavant:SCH
-avaSyakavandanAniryukti:SCH
 avaSyendriya:SCH
 avazwamBa:SCH
 avazwamBanatA:SCH
@@ -1272,6 +1272,7 @@ Alindaka:SCH
 Alokavant:SCH
 Avantaka:SCH
 AvanDyatA:SCH
+AvaSyakavandanAniryukti:SCH
 AvirmaRqala:SCH
 Avegavant:SCH
 ASaNkanIya:SCH
@@ -1401,6 +1402,7 @@ inDanAy:SCH
 inDanIBU:SCH
 inDanvant:SCH
 iBavant:SCH
+izavant:SCH
 izIkAYji:SCH
 izunibanDana:SCH
 izupuNKA:SCH
@@ -1438,6 +1440,7 @@ utkaRWa:SCH
 utkaRWatA:SCH
 utkaRWitacittI:SCH
 utkampikA:SCH
+utkampitA:SCH
 utkarzavant:SCH
 utkrAnti:SCH
 uttamaSlokacandrikA:SCH
@@ -1502,7 +1505,7 @@ upakuraNga:SCH
 upakftimant:SCH
 upagaNgam:SCH
 upaganDin:SCH
-upatApant:SCH
+upatapant:SCH
 upaDAnaliNga:SCH
 upanibanDa:SCH
 upamanTana:SCH
@@ -1558,7 +1561,7 @@ ekAntAkftya:SCH
 ekAntI:SCH
 ekendriyasaMjYA:SCH
 ekEkavant:SCH
-ekonapaYcASaDA:SCH
+ekonapaYcASadDA:SCH
 eRANka:SCH
 eRANkana:SCH
 eRANkaSiKa:SCH
@@ -1784,7 +1787,7 @@ kalaNkaSfNgAra:SCH
 kalaNkeSa:SCH
 kalandakanivApa:SCH
 kalandikA:SCH
-kalaBhAmburASi:SCH
+kalaBAmburASi:SCH
 kalaviNka:SCH
 kalaviNkadfS:SCH
 kalaSAmBas:SCH
@@ -2524,6 +2527,7 @@ CAndya:SCH
 CAyAvant:SCH
 CimpikA:SCH
 ColaNga:SCH
+jagaJampaRa:SCH
 jagadAnanda:SCH
 jaNgama:SCH
 jaNgala:SCH
@@ -2662,7 +2666,7 @@ taTAgatacintyaguhyanirdeSa:SCH
 tanumant:SCH
 tantIyajYa:SCH
 tantu:SCH
-tantukafaRa:SCH
+tantukaraRa:SCH
 tantukriyA:SCH
 tantumant:SCH
 tantusaMtati:SCH
@@ -2688,6 +2692,7 @@ tavargabanDa:SCH
 tavasvant:SCH
 tAjaBaNga:SCH
 tAwaNka:SCH
+tAwaNkati:SCH
 tARqavacaRqISa:SCH
 tARqavana:SCH
 tARqavay:SCH
@@ -2990,7 +2995,7 @@ nAgaraNga:SCH
 nAgANganA:SCH
 nAgAYcanA:SCH
 nAgendramuKa:SCH
-nAqIjaNgHa:SCH
+nAqIjaNGa:SCH
 nAtiprasIdant:SCH
 nAtimudAvant:SCH
 nAtilampawa:SCH
@@ -3629,7 +3634,7 @@ BfNga:SCH
 BfNgaka:SCH
 BfNgarAja:SCH
 BfNgarola:SCH
-BfNgAksI:SCH
+BfNgAkzI:SCH
 BfNgAragrAhin:SCH
 BfNgiriwi:SCH
 BeruRqa:SCH
@@ -4218,6 +4223,7 @@ visPuliNgA:SCH
 visPowavant:SCH
 visraganDi:SCH
 visramBaRIyatA:SCH
+vihaNgikA:SCH
 vihuRqana:SCH
 vIcimant:SCH
 vIRApaRavatURavant:SCH
@@ -4233,7 +4239,7 @@ vfndAdevI:SCH
 vfndArikAvana:SCH
 vfScikabanDa:SCH
 vfzaBabanDa:SCH
-vfsIdaRqa:SCH
+vfzIdaRqa:SCH
 vegadaRqa:SCH
 veqambara:SCH
 veRibanDa:SCH

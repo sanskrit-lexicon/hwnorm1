@@ -14,6 +14,7 @@ ukzAnna:GRA
 ftadyumna:GRA
 kimmaya:GRA
 kunamnama:GRA
+Gftaanna:GRA
 GftAnna:GRA
 carmamnA:GRA
 cikitvinmanas:GRA
@@ -34,6 +35,7 @@ dyumnasAti:GRA
 dyumnahUti:GRA
 dyumnAsah:GRA
 dyumnin:GRA
+druanna:GRA
 drvanna:GRA
 dvijanman:GRA
 Dfzanmanas:GRA
@@ -69,13 +71,14 @@ satyamanman:GRA
 sammAtf:GRA
 sammiSla:GRA
 sarpiranna:GRA
+suaBizwisumna:GRA
 sujanman:GRA
 sudyumna:GRA
 sumanman:GRA
 sumna:GRA
 sumnaApi:GRA
 sumnay:GRA
-sumnaya:GRA
+sumnayA:GRA
 sumnayu:GRA
 sumnAy:GRA
 sumnAyu:GRA

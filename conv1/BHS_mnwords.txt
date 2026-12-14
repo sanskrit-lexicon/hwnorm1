@@ -10,6 +10,10 @@ adinna:BHS
 adinnAdAna:BHS
 anApanna:BHS
 anutsanna:BHS
+anunnaqa:BHS
+anunnata:BHS
+anunnamana:BHS
+anunnahanatA:BHS
 anupacCinna:BHS
 anupacCinnAlamBa:BHS
 anupasaMpanna:BHS

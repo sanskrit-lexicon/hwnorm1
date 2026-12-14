@@ -202,6 +202,7 @@ avasaMqIna:MW
 aSamaraTaMBAvuka:MW
 aSitaMgavIna:MW
 aSiTilaMBAva:MW
+aSvamaRiMda:MW
 aSvasaMKya:MW
 asaMkara:MW
 asaMkalpa:MW
@@ -346,6 +347,7 @@ ahiMkAra:MW
 ahiMkfti:MW
 AkiMcanya:MW
 AkiMcanyAyatana:MW
+AkiMcanyAyatanopaga:MW
 AkIwapataMgapipIlakam:MW
 AgamatattvasaMgraha:MW
 AMkfti:MW
@@ -488,6 +490,7 @@ oMkAratIrTa:MW
 oMkArapIWa:MW
 oMkAraBawwa:MW
 oMkArA:MW
+oMkArIya:MW
 oMkfta:MW
 OcityAlaMkAra:MW
 OdgAtrasArasaMgraha:MW
@@ -612,6 +615,7 @@ kiMcanaka:MW
 kiMcanatA:MW
 kiMcanya:MW
 kiMciccIritapattrikA:MW
+kiMcicCeza:MW
 kiMcijjYa:MW
 kiMcitka:MW
 kiMcitkara:MW
@@ -620,7 +624,6 @@ kiMcitpare:MW
 kiMcitpARi:MW
 kiMcitprARa:MW
 kiMcid:MW
-kiMcidCeza:MW
 kiMcinmAtra:MW
 kiMCandas:MW
 kiMja:MW
@@ -760,7 +763,7 @@ candrasaMjYa:MW
 carmataraMga:MW
 calasaMDi:MW
 cArusaMkASin:MW
-cittaDArAbudDisaMku:MW
+cittaDArAbudDisaMkusumitAByudgata:MW
 cittasaMKya:MW
 cintyasaMgraha:MW
 ciraMjIva:MW
@@ -1065,7 +1068,7 @@ DarmasaMjYatA:MW
 DarmasaMjYatva:MW
 DarmasaMtAnasU:MW
 DarmasAMkaTya:MW
-DAtutaraMginI:MW
+DAtutaraMgiRI:MW
 DAtusaMgraha:MW
 DAnaMjayya:MW
 DAnyasaMgraha:MW
@@ -1254,7 +1257,6 @@ padasaMDi:MW
 padAtijanasaMkula:MW
 padArTaDarmasaMgraha:MW
 padArTasaMgraha:MW
-padopasaMgrahaRa:MW
 padmasaMkASa:MW
 padmAlaMkArA:MW
 padyasaMgraha:MW
@@ -1290,9 +1292,11 @@ parisaMKyAta:MW
 parisaMKyAna:MW
 parisaMGuzwa:MW
 parisaMcakz:MW
+parisaMcakzya:MW
 parisaMcara:MW
 parisaMcita:MW
 parisaMtap:MW
+parisaMtapta:MW
 parisaMtAna:MW
 parvasaMgraha:MW
 parvasaMDi:MW
@@ -1315,6 +1319,7 @@ pAtaMga:MW
 pAtaMgi:MW
 pAtrasaMcAra:MW
 pAdaprakaraRasaMgati:MW
+pAdopasaMgrahaRa:MW
 pApasaMkalpa:MW
 pAyalisaMGa:MW
 pAretaraMgiRi:MW
@@ -1513,6 +1518,7 @@ bahusaMKyAka:MW
 bahusaMtati:MW
 bahvfcasaMDyABAzya:MW
 bARasaMDAna:MW
+bAlaboDasaMgraha:MW
 bAlasaMjIvana:MW
 bAlasaMDyA:MW
 bAlasaMDyABa:MW
@@ -1833,6 +1839,7 @@ muhUrtAlaMkAra:MW
 mUtrasaMkzaya:MW
 mUrtisaMcara:MW
 mUrtisaMcAra:MW
+mftasaMjIvaka:MW
 mftasaMjIvana:MW
 mftasaMjIvanI:MW
 mftasaMjIvin:MW
@@ -1939,7 +1946,6 @@ rajanipuraMDrI:MW
 rajanIdvaMdva:MW
 rajanIBujaMga:MW
 rajjusaMdAna:MW
-raRaMgaha:MW
 raRaMjaya:MW
 raRasaMkula:MW
 raRAlaMkaraRa:MW
@@ -2023,7 +2029,7 @@ rePasaMDi:MW
 rogasaMGAta:MW
 lakzaRasaMgraha:MW
 lakzmIMdadA:MW
-laGucitrAlaMkara:MW
+laGucitrAlaMkAra:MW
 laGusaMgraha:MW
 laGusaMgrahaRIsUtra:MW
 laGusaMtApa:MW
@@ -2185,7 +2191,6 @@ vftiMkara:MW
 vfttataraMgiRI:MW
 vfttasaMketa:MW
 vfttisaMgraha:MW
-vftrahaMtama:MW
 vfTAsaMkarajAta:MW
 vfdDayogataraMgiRI:MW
 vfdDasaMGa:MW
@@ -2473,7 +2478,6 @@ SrutisaMkziptavarRana:MW
 SrutisaMgraha:MW
 SrOtakarmapadArTasaMgraha:MW
 SrOtapariBAzAsaMgrahavftti:MW
-SrOtAMqabilA:MW
 SlaTasaMDi:MW
 SlaTasaMDitA:MW
 SlezArTapadasaMgraha:MW
@@ -2928,7 +2932,7 @@ saMgItakalpadruma:MW
 saMgItakOmudI:MW
 saMgItacintAmaRi:MW
 saMgItatAla:MW
-saMgItadarpana:MW
+saMgItadarpaRa:MW
 saMgItadAmodara:MW
 saMgItanArAyaRa:MW
 saMgItanfttaratnAkara:MW
@@ -3058,9 +3062,9 @@ saMgrAmin:MW
 saMgrAmya:MW
 saMgrAha:MW
 saMgrAhaka:MW
-saMgrAhagrAhya:MW
 saMgrAhita:MW
 saMgrAhin:MW
+saMgrAhya:MW
 saMGa:MW
 saMGaka:MW
 saMGagupta:MW
@@ -3223,6 +3227,7 @@ saMcodayitavya:MW
 saMcodita:MW
 saMcyu:MW
 saMCad:MW
+saMCand:MW
 saMCanna:MW
 saMCardana:MW
 saMCAdanI:MW
@@ -3279,6 +3284,7 @@ saMjIvanI:MW
 saMjIvArma:MW
 saMjIvita:MW
 saMjIvin:MW
+saMjIvinI:MW
 saMjuGukzA:MW
 saMjuGukzu:MW
 saMjuzwa:MW
@@ -3288,7 +3294,6 @@ saMjF:MW
 saMjYa:MW
 saMjYaka:MW
 saMjYatA:MW
-saMjYananA:MW
 saMjYapana:MW
 saMjYapita:MW
 saMjYapta:MW
@@ -3306,6 +3311,7 @@ saMjYAtf:MW
 saMjYAtva:MW
 saMjYADikAra:MW
 saMjYAna:MW
+saMjYAnanA:MW
 saMjYAnI:MW
 saMjYApana:MW
 saMjYApariBAzA:MW
@@ -3621,6 +3627,7 @@ saMdeSagir:MW
 saMdeSapada:MW
 saMdeSavAc:MW
 saMdeSahara:MW
+saMdeSaharA:MW
 saMdeSahAra:MW
 saMdeSahAraka:MW
 saMdeSahArin:MW
@@ -3648,6 +3655,7 @@ saMdehAlaMkAra:MW
 saMdehAlaMkfti:MW
 saMdehin:MW
 saMdehya:MW
+saMdo:MW
 saMdola:MW
 saMdoha:MW
 saMdohana:MW
@@ -4127,6 +4135,7 @@ sukawaMkara:MW
 sukarasaMDi:MW
 suKaMkara:MW
 suKaMkarI:MW
+suKaMGuRa:MW
 suKasaMcAra:MW
 suKasaMcAratA:MW
 suKasaMcAratva:MW

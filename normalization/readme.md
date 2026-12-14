@@ -1,8 +1,11 @@
-_Created: 01-12-2015 · Last updated: 05-09-2026_
+_Created: 01-12-2015 · Last updated: 14-12-2026_
 
 Right now the output is placed in normalization subdirectory.
 
-Responsible code is function countlen() in hwnorm1.py.
+Responsible code is function countlen() in hwnorm1.py, called (with
+difflister()) from main() — restored 14-12-2026 (GTD ZIS): the calls had been
+commented out in the pre-port main(), so these files froze in 2015 until the
+regeneration recorded in docs/HWNORM1_ZIS_DRIFT_REPORT_14-12-2026.md.
 
 Let me document the steps.
 

@@ -28,7 +28,7 @@ documents the staged reduction (responsible code: `countlen()` in
 4. `hw4.txt` — terminal `ant` normalized (`aMt$ → at`).
 5. `hw5.txt` — terminal `m`/`H` dropped (`[aA][mH]$ → [aA]$`).
 
-Difference files (`hw1minushw2.txt` … `hw3minushw4.txt`) and an `examine`
+Difference files (`hw1minushw2.txt` … `hw4minushw5.txt`) and an `examine`
 file capture entries changed or needing manual review at each stage.
 
 ## Normalization conventions
@@ -46,7 +46,7 @@ assignments and examples, in
 |---|---|
 | [`hwnorm1.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/hwnorm1.py) | Main normalizer; reads `../CORRECTIONS/sanhw1/sanhw1.txt`, emits the staged `hw*.txt` and violation logs |
 | [`hwnorm1.sh`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/hwnorm1.sh) | Driver: runs the normalizer + `proberrors.py`, then `link.php` over the probe output |
-| [`proberrors.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/proberrors.py) | Emits the per-convention `*violation.txt` files under [`proberrors/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/proberrors) |
+| [`proberrors.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/proberrors.py) | Filters `conv1/*_anunwords.txt` into `proberrors/anunwords.txt` (`41violation.txt` is emitted by `hwnorm1.py` main) |
 | [`duplicationstats.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/duplicationstats.py) | Statistics on the post-`r` duplication convention |
 | [`link.php`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/link.php) | Renders violation lists to browsable HTML |
 | [`sanhw1/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/sanhw1) | Rebuilds `sanhw1.txt` + `hwnorm1c.txt` + `hwnorm1c.sqlite` (see its [`readme.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/readme.txt)) |

@@ -2,12 +2,12 @@ akftAnna:CAE
 agrajanman:CAE
 acCinna:CAE
 atijIvanmftaka:CAE
+atinirviRRa:CAE
 atiprasanna:CAE
 atyunnati:CAE
 aDivinnA:CAE
 ananyajanman:CAE
 anavacCinna:CAE
-anAramma:CAE
 anirviRRacetas:CAE
 anizpanna:CAE
 anupapanna:CAE
@@ -35,7 +35,7 @@ annAdyaja:CAE
 annArTa:CAE
 anyajanman:CAE
 anyotpanna:CAE
-aparANmUKa:CAE
+aparANmuKa:CAE
 aparicCinna:CAE
 aprasanna:CAE
 aBinna:CAE
@@ -48,8 +48,8 @@ avacCanna:CAE
 avacCinna:CAE
 avapanna:CAE
 avasanna:CAE
+avANmanasagocara:CAE
 avANmuKa:CAE
-avAnmanasagocara:CAE
 avyucCinna:CAE
 aSmanmaya:CAE
 asfzwAnna:CAE
@@ -95,7 +95,7 @@ unmAdin:CAE
 unmArga:CAE
 unmArgagAmin:CAE
 unmArgavartin:CAE
-unmiSa:CAE
+unmiSra:CAE
 unmizita:CAE
 unmIlana:CAE
 unmIlita:CAE
@@ -113,7 +113,7 @@ upasanna:CAE
 upasaMpanna:CAE
 Urujanman:CAE
 ftadyumna:CAE
-ekAnnadin:CAE
+ekAnnAdin:CAE
 etannAmaka:CAE
 etannimittam:CAE
 etanmaya:CAE
@@ -123,6 +123,7 @@ OnmuKya:CAE
 kakunmant:CAE
 kaRAnna:CAE
 kArukAnna:CAE
+kASmIrajanman:CAE
 kimmaya:CAE
 kiyanmAtra:CAE
 kftAnna:CAE
@@ -145,9 +146,9 @@ Canna:CAE
 Cinna:CAE
 CinnadvEDa:CAE
 CinnanAsya:CAE
-Cinnapaca:CAE
+Cinnapakza:CAE
 CinnamUla:CAE
-CinnasaSaya:CAE
+CinnasaMSaya:CAE
 CinnABra:CAE
 jagannATa:CAE
 jagannivAsa:CAE
@@ -190,7 +191,9 @@ tuvinfmRa:CAE
 tvanmaya:CAE
 tvezadyumna:CAE
 tvezanfmRa:CAE
-daSadinmuKa:CAE
+daSadiNmuKa:CAE
+diNnAga:CAE
+diNnATa:CAE
 diNmaRqala:CAE
 diNmAtra:CAE
 diNmuKa:CAE
@@ -209,10 +212,10 @@ navAnna:CAE
 nAtiBinna:CAE
 nimna:CAE
 nimnagA:CAE
-nimnocana:CAE
 nimnonnata:CAE
 nirantarodBinna:CAE
 nirBinna:CAE
+nirviRRa:CAE
 nizpanna:CAE
 nfmRa:CAE
 pakvAnna:CAE
@@ -336,10 +339,13 @@ vinna:CAE
 vipanna:CAE
 vipratipanna:CAE
 viBinna:CAE
+vizaRRa:CAE
+vizaRRarUpa:CAE
+vizaRRavadana:CAE
 vizayaparANmuKa:CAE
 vizAnna:CAE
-visaMnnAha:CAE
-vfttasapanna:CAE
+vizyaRRa:CAE
+vfttasaMpanna:CAE
 vfTotpanna:CAE
 vfzAnna:CAE
 vyutpanna:CAE
@@ -356,6 +362,7 @@ SUdrajanman:CAE
 SUdrAnna:CAE
 Srutavfttopapanna:CAE
 SrutaSIlasaMpanna:CAE
+zaRRavati:CAE
 zaRmAsa:CAE
 zaRmAsanicaya:CAE
 zaRmAsika:CAE
@@ -373,7 +380,6 @@ sanna:CAE
 sannamusale:CAE
 sanni:CAE
 sannIkf:CAE
-saMnnimitta:CAE
 sanmaNgala:CAE
 sanmaRi:CAE
 sanmantra:CAE

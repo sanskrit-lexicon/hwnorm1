@@ -8,6 +8,7 @@ akiYcitkara:VCP
 akuRWa:VCP
 akrAntA:VCP
 akzaracaYcu:VCP
+akzaracuYcu:VCP
 akzaracCandas:VCP
 akzarANga:VCP
 akzaSORqa:VCP
@@ -65,6 +66,7 @@ aNkuSI:VCP
 aNkUra:VCP
 aNkUza:VCP
 aNkowa:VCP
+aNkoWa:VCP
 aNkolasAra:VCP
 aNkolikA:VCP
 aNkollikA:VCP
@@ -78,6 +80,7 @@ aNgaRa:VCP
 aNgati:VCP
 aNgada:VCP
 aNgadanirvyUha:VCP
+aNgana:VCP
 aNganA:VCP
 aNganApriya:VCP
 aNganyAsa:VCP
@@ -145,6 +148,7 @@ aNgIkAra:VCP
 aNgIkfta:VCP
 aNgu:VCP
 aNguri:VCP
+aNgurI:VCP
 aNgurIya:VCP
 aNgurIyaka:VCP
 aNgula:VCP
@@ -208,12 +212,14 @@ aYjasa:VCP
 aYjasA:VCP
 aYji:VCP
 aYjizWa:VCP
+aYjizRu:VCP
 aYjI:VCP
 aYjIra:VCP
 aRImARqavya:VCP
 aRqa:VCP
 aRqakawAha:VCP
 aRqakowarapuzpI:VCP
+aRqakoSa:VCP
 aRqakoza:VCP
 aRqaja:VCP
 aRqAlu:VCP
@@ -336,6 +342,7 @@ anekAntavAdin:VCP
 anEkAnta:VCP
 anEkAntika:VCP
 anoNkfta:VCP
+anka:VCP
 anca:VCP
 ancu:VCP
 anja:VCP
@@ -389,6 +396,7 @@ antaradfS:VCP
 antaradeSa:VCP
 antarapuruza:VCP
 antarapUjA:VCP
+antarapUruza:VCP
 antarapraBava:VCP
 antaraya:VCP
 antaraSAyin:VCP
@@ -401,6 +409,7 @@ antarArAma:VCP
 antarAla:VCP
 antarAladik:VCP
 antarAvedi:VCP
+antarAvedI:VCP
 antarikza:VCP
 antarikzaprA:VCP
 antarikzaprut:VCP
@@ -490,6 +499,7 @@ antima:VCP
 antivAma:VCP
 antevasat:VCP
 antevAsin:VCP
+antesTA:VCP
 antodAtta:VCP
 antya:VCP
 antyakamman:VCP
@@ -629,6 +639,8 @@ aBisampatti:VCP
 aBisampad:VCP
 aBisampAta:VCP
 aBisambanDa:VCP
+aBisyanda:VCP
+aBisyandin:VCP
 aBIzaNga:VCP
 aByaNga:VCP
 aByaYjana:VCP
@@ -640,6 +652,7 @@ aByAkANkzita:VCP
 aByAnta:VCP
 aByAramBa:VCP
 aBraNkaza:VCP
+aBramAtaNga:VCP
 aBrAnta:VCP
 aBrAnti:VCP
 amaNgala:VCP
@@ -658,6 +671,7 @@ amftAsaNga:VCP
 amba:VCP
 ambaka:VCP
 ambara:VCP
+ambariza:VCP
 ambarIza:VCP
 ambarOkas:VCP
 ambazWa:VCP
@@ -721,8 +735,11 @@ amBaHsAra:VCP
 amBaHsU:VCP
 amBas:VCP
 amBasAMniDi:VCP
+amBassAra:VCP
+amBassU:VCP
 amBfRa:VCP
 amBoja:VCP
+amBojaKaRqa:VCP
 amBojajanman:VCP
 amBojayoni:VCP
 amBojazaRqa:VCP
@@ -750,6 +767,7 @@ araNgama:VCP
 araRyakARqa:VCP
 araRyakusumBa:VCP
 araRyacandrikA:VCP
+araRyAnAmpati:VCP
 arantuka:VCP
 aranDana:VCP
 aranDra:VCP
@@ -831,6 +849,8 @@ avaguRWita:VCP
 avagumPita:VCP
 avaqaNka:VCP
 avanti:VCP
+avantibrahma:VCP
+avantisoma:VCP
 avantIpura:VCP
 avantIbrahma:VCP
 avantIsoma:VCP
@@ -1025,6 +1045,7 @@ ANgika:VCP
 ANgirasa:VCP
 ANgiraseSvara:VCP
 ANgurika:VCP
+ANgulika:VCP
 ANgUza:VCP
 ANgya:VCP
 AcAnta:VCP
@@ -1078,7 +1099,7 @@ AnandapraBava:VCP
 AnandaBuj:VCP
 AnandaBErava:VCP
 Anandamaya:VCP
-AnandamayakIza:VCP
+Anandamayakoza:VCP
 AnandasamBava:VCP
 AnandA:VCP
 AnandArRRava:VCP
@@ -1096,6 +1117,7 @@ AntaraprapaYca:VCP
 AntarAgArika:VCP
 AntarAla:VCP
 Antarikza:VCP
+AntarIkza:VCP
 AntarIpaka:VCP
 AntargaRika:VCP
 Antargehika:VCP
@@ -1129,6 +1151,7 @@ AmaraRAntika:VCP
 AmbarIzapuvaka:VCP
 AmbazWa:VCP
 Ambikaya:VCP
+Ambikeya:VCP
 AmBasika:VCP
 AmBi:VCP
 AmraganDaka:VCP
@@ -1202,6 +1225,7 @@ ikzudaRqa:VCP
 ikzuyantra:VCP
 iNga:VCP
 iNgana:VCP
+iNgiqa:VCP
 iNgita:VCP
 iNgila:VCP
 iNgu:VCP
@@ -1223,6 +1247,7 @@ indirA:VCP
 indirAmandira:VCP
 indirAlaya:VCP
 indivara:VCP
+indI:VCP
 indIvariRI:VCP
 indIvarI:VCP
 indIvAra:VCP
@@ -1422,6 +1447,7 @@ uttuNga:VCP
 utTitANguli:VCP
 utpalaganDika:VCP
 utpiYjara:VCP
+utpiYjala:VCP
 utsaNga:VCP
 utsaNgAdi:VCP
 utsaNgita:VCP
@@ -1459,9 +1485,11 @@ udbanDaka:VCP
 udbanDana:VCP
 udBrAnta:VCP
 udraNka:VCP
+udraNga:VCP
 udvAnta:VCP
 unda:VCP
 undura:VCP
+unduru:VCP
 undUru:VCP
 unmaRqala:VCP
 unmaRqalakarRa:VCP
@@ -1496,7 +1524,11 @@ upavindu:VCP
 upaSAnti:VCP
 upaSiNgana:VCP
 upazwamBa:VCP
+upasaNkramaRe:VCP
 upasaNKyAna:VCP
+upasaNgraha:VCP
+upasaNgrahaRa:VCP
+upasaNgrAhya:VCP
 upasampatti:VCP
 upasampanna:VCP
 upasamBAzA:VCP
@@ -1514,14 +1546,17 @@ upAlamBa:VCP
 upAsaNga:VCP
 upendra:VCP
 upendravajrA:VCP
+uBayatodanta:VCP
 uBayAdanti:VCP
 umbara:VCP
 umbI:VCP
 umbura:VCP
+umBa:VCP
 umBi:VCP
 uraNga:VCP
 uraNgama:VCP
 uruRqa:VCP
+ulanda:VCP
 ulandra:VCP
 ulinda:VCP
 ullaNGana:VCP
@@ -1533,6 +1568,8 @@ uzRaNkaraRa:VCP
 uzRIgaNga:VCP
 UQakaNkawa:VCP
 UrustamBa:VCP
+UrdDakaRWa:VCP
+UrdDamanTin:VCP
 UrdDvakaRWa:VCP
 UrdDvandama:VCP
 UrdDvapuRqra:VCP
@@ -1549,6 +1586,7 @@ ftiNkara:VCP
 ftuliNga:VCP
 ftusanDi:VCP
 fnPa:VCP
+fmPa:VCP
 fzijANgalikI:VCP
 fzipaYcamI:VCP
 fzibanDu:VCP
@@ -1601,11 +1639,13 @@ OtsaNgika:VCP
 OdaYcana:VCP
 OdaYcavi:VCP
 OdaYci:VCP
+Odumbara:VCP
 Odumbaraka:VCP
 OdumbarAyaRa:VCP
 OddaRqaka:VCP
 OpacanDani:VCP
 OpacCandasika:VCP
+OpajanDani:VCP
 Opavindavi:VCP
 OzaRaSORqI:VCP
 kakanda:VCP
@@ -1644,6 +1684,7 @@ kaNgu:VCP
 kaNgunI:VCP
 kaNgunIpatrA:VCP
 kaNgula:VCP
+kaNguzWa:VCP
 kacaNgana:VCP
 kacaNgala:VCP
 kaYcawa:VCP
@@ -1932,6 +1973,7 @@ karkanDa:VCP
 karkarANga:VCP
 karkarAnDuka:VCP
 karRAnda:VCP
+karRAndU:VCP
 karRRakaRqU:VCP
 karRRadunduBi:VCP
 karRRaparamparA:VCP
@@ -1960,7 +2002,9 @@ kalambikA:VCP
 kalambI:VCP
 kalambu:VCP
 kalambuwa:VCP
+kalambU:VCP
 kalaviNka:VCP
+kalaviNga:VCP
 kalaSIkaRWa:VCP
 kalahAntaritA:VCP
 kalANkura:VCP
@@ -1989,6 +2033,7 @@ kAkatuRqikA:VCP
 kAkatuRqI:VCP
 kAkadantagavezaRa:VCP
 kAkandi:VCP
+kAkandI:VCP
 kAkabanDyA:VCP
 kAkaBARqI:VCP
 kAkANgI:VCP
@@ -1997,6 +2042,7 @@ kAkARqa:VCP
 kAkARqolA:VCP
 kAkendu:VCP
 kAkoqumbara:VCP
+kAkodumbara:VCP
 kANkzA:VCP
 kANkzin:VCP
 kANgA:VCP
@@ -2017,6 +2063,8 @@ kAYcanIyA:VCP
 kAYci:VCP
 kAYcika:VCP
 kAYcipada:VCP
+kAYcI:VCP
+kAYcIpada:VCP
 kAYjika:VCP
 kAYjikavawaka:VCP
 kAYjikA:VCP
@@ -2166,6 +2214,7 @@ kAzWoqumbarikA:VCP
 kAsakanda:VCP
 kAsandIvawikA:VCP
 kiMvadanti:VCP
+kiMvadantI:VCP
 kiNkaRI:VCP
 kiNkara:VCP
 kiNkala:VCP
@@ -2201,14 +2250,17 @@ kimpAka:VCP
 kimpunA:VCP
 kimpuruza:VCP
 kimpuruzeSvara:VCP
+kimpUruza:VCP
 kimBarA:VCP
 kiyAmbu:VCP
 kilakiYcita:VCP
 kiliYja:VCP
 kizkinDa:VCP
 kizkinDAkARqa:VCP
+kizkinDADipa:VCP
 kizkinDI:VCP
 kizkinDya:VCP
+kizkinDyAkARqa:VCP
 kizkinDyADipa:VCP
 kIlasamparSa:VCP
 kukundara:VCP
@@ -2251,7 +2303,7 @@ kuwumbavyApfta:VCP
 kuwumbika:VCP
 kuwumbinI:VCP
 kuwwAparAnta:VCP
-kuWAwaNkf:VCP
+kuWAwaNga:VCP
 kuqihuYcI:VCP
 kuRaYja:VCP
 kuRaYjara:VCP
@@ -2339,6 +2391,7 @@ kumBadAsI:VCP
 kumBanABa:VCP
 kumBapadyAdi:VCP
 kumBapAda:VCP
+kumBabala:VCP
 kumBabila:VCP
 kumBamaRqUka:VCP
 kumBamudrA:VCP
@@ -2361,6 +2414,7 @@ kumBila:VCP
 kumBI:VCP
 kumBIka:VCP
 kumBIDAnya:VCP
+kumBIDAnyaka:VCP
 kumBInasa:VCP
 kumBInasi:VCP
 kumBIpAka:VCP
@@ -2377,6 +2431,7 @@ kuraNganABi:VCP
 kuraNgama:VCP
 kuraNgikA:VCP
 kuraRwa:VCP
+kuraRwaka:VCP
 kuraRqa:VCP
 kuraRqaka:VCP
 kurarANGri:VCP
@@ -2394,6 +2449,7 @@ kulatTAYjana:VCP
 kulanDara:VCP
 kulampuna:VCP
 kulamBara:VCP
+kulamBala:VCP
 kulasamBavaH:VCP
 kulahuRqaka:VCP
 kulANgAra:VCP
@@ -2413,6 +2469,7 @@ kuSakaRqikA:VCP
 kuSavindu:VCP
 kuSAmba:VCP
 kuSimbi:VCP
+kuSimbI:VCP
 kuSumBa:VCP
 kuzumBaka:VCP
 kuzWaganDi:VCP
@@ -2436,8 +2493,10 @@ kuhUkaRWa:VCP
 kUwayantra:VCP
 kUwasaMkrAnti:VCP
 kUpANka:VCP
+kUpANga:VCP
 kUlaNkaza:VCP
 kUlanDaya:VCP
+kUlahaRqaka:VCP
 kUlahuRqaka:VCP
 kUzmARqa:VCP
 kUzmARqavawikA:VCP
@@ -2507,6 +2566,8 @@ kolaSimbi:VCP
 kolAYca:VCP
 koSacaYcu:VCP
 koSANga:VCP
+kozacaYcu:VCP
+kozANga:VCP
 kOkuntaka:VCP
 kOkkuwikandala:VCP
 kONka:VCP
@@ -2532,12 +2593,14 @@ kOntAyani:VCP
 kOntika:VCP
 kOntI:VCP
 kOnteya:VCP
+kOndrAyaRa:VCP
 kOmBakAri:VCP
 kOmBAyana:VCP
 kOmBAyani:VCP
 kOmBeyaka:VCP
 kOmBya:VCP
 kOrujaNgala:VCP
+kOrujANgala:VCP
 kOrupAYcAla:VCP
 kOSAmba:VCP
 kOSAmbeya:VCP
@@ -2708,6 +2771,7 @@ Kamba:VCP
 KaraganDaniBA:VCP
 KaraganDA:VCP
 KaradaRqa:VCP
+KaramaYjari:VCP
 KaramaYjarI:VCP
 Karasonda:VCP
 KaraskanDa:VCP
@@ -2727,6 +2791,7 @@ KArinDama:VCP
 KArimpaca:VCP
 KiNkira:VCP
 KuNgAha:VCP
+KuYjAka:VCP
 KewANga:VCP
 KoNkAha:VCP
 gaganasinDa:VCP
@@ -2800,6 +2865,7 @@ gaRqi:VCP
 gaRqika:VCP
 gaRqIra:VCP
 gaRqu:VCP
+gaRqU:VCP
 gaRqUpada:VCP
 gaRqUpadaBava:VCP
 gaRqUza:VCP
@@ -2827,6 +2893,9 @@ ganDakusumA:VCP
 ganDakelikA:VCP
 ganDakokilA:VCP
 ganDaKeqa:VCP
+ganDaKeqaka:VCP
+ganDaKela:VCP
+ganDaKelaka:VCP
 ganDacelikA:VCP
 ganDajawilA:VCP
 ganDajala:VCP
@@ -2944,6 +3013,8 @@ ganDoda:VCP
 ganDopajIvin:VCP
 ganDoli:VCP
 ganDolI:VCP
+ganDOtu:VCP
+ganba:VCP
 gamba:VCP
 gamBan:VCP
 gamBara:VCP
@@ -2961,6 +3032,7 @@ garBalamBana:VCP
 garBANka:VCP
 garBAvakrAnti:VCP
 garBAspandana:VCP
+garBeNka:VCP
 galakambala:VCP
 galagaRqa:VCP
 galantikA:VCP
@@ -2981,6 +3053,8 @@ gANgya:VCP
 gARqa:VCP
 gARqavya:VCP
 gARqiva:VCP
+gARqI:VCP
+gARqIva:VCP
 gARqIvaDanvan:VCP
 gARqIvin:VCP
 gAtraBaNgA:VCP
@@ -3002,6 +3076,7 @@ gAnDArI:VCP
 gAnDArItanaya:VCP
 gAnDAreya:VCP
 gAnDika:VCP
+gAnDinIsuta:VCP
 gAnDI:VCP
 gAmBIryya:VCP
 gindaka:VCP
@@ -3036,6 +3111,9 @@ guRqAsinI:VCP
 guRqika:VCP
 guRqicA:VCP
 guRqita:VCP
+gutsakaraYja:VCP
+gutsadantikA:VCP
+gutsAhvakanda:VCP
 gudastamBa:VCP
 gudANkura:VCP
 gundala:VCP
@@ -3058,6 +3136,7 @@ gfYjana:VCP
 gfYjima:VCP
 gfRqIva:VCP
 gfhayantra:VCP
+geRquka:VCP
 genduka:VCP
 gokaRwa:VCP
 gokaRwaka:VCP
@@ -3128,6 +3207,7 @@ granTimat:VCP
 granTimatPala:VCP
 granTimUla:VCP
 granTila:VCP
+granTivarhin:VCP
 granTihara:VCP
 granTIka:VCP
 grahakuzmARqa:VCP
@@ -3224,6 +3304,7 @@ caRqamuRqA:VCP
 caRqamuRqI:VCP
 caRqarudriMkA:VCP
 caRqavfzwipratApa:VCP
+caRqavfzwiprayAta:VCP
 caRqaSakti:VCP
 caRqA:VCP
 caRqAMSu:VCP
@@ -3241,6 +3322,7 @@ caRqI:VCP
 caRqIkusuma:VCP
 caRqISa:VCP
 caRqu:VCP
+caRqeSa:VCP
 caRqeSvara:VCP
 caRqograSUlapARi:VCP
 catuHpaYca:VCP
@@ -3330,6 +3412,7 @@ candraSilA:VCP
 candraSUra:VCP
 candraSeKara:VCP
 candrasamBava:VCP
+candrasUra:VCP
 candrasena:VCP
 candrahan:VCP
 candrahanu:VCP
@@ -3461,10 +3544,12 @@ cInavaNga:VCP
 cuYcu:VCP
 cuYcurI:VCP
 cuYcula:VCP
+cuYculI:VCP
 cuRqA:VCP
 cumba:VCP
 cumbaka:VCP
 cumbana:VCP
+culunpa:VCP
 culumpa:VCP
 culumpin:VCP
 cUrRakuntala:VCP
@@ -3475,8 +3560,10 @@ cEntita:VCP
 colaRquka:VCP
 coloRquka:VCP
 cORWya:VCP
+cORqya:VCP
 CagalaRqa:VCP
 CagalANGri:VCP
+CagalAntrI:VCP
 CattraBaNga:VCP
 Canda:VCP
 CandaHparRRa:VCP
@@ -3561,6 +3648,11 @@ jambukeSvara:VCP
 jambuKaRqa:VCP
 jambuKaRqavinirmmARa:VCP
 jambudvIpa:VCP
+jambuvanaja:VCP
+jambU:VCP
+jambUKaRqa:VCP
+jambUKaRqavinirmmARa:VCP
+jambUdvIpa:VCP
 jambUnadI:VCP
 jambUmArga:VCP
 jambUla:VCP
@@ -3613,6 +3705,7 @@ jalaraNka:VCP
 jalaraNku:VCP
 jalaraYja:VCP
 jalaraRqa:VCP
+jalaruRqa:VCP
 jalavaraRwa:VCP
 jalavindujA:VCP
 jalasanDa:VCP
@@ -3644,6 +3737,7 @@ jAmbavat:VCP
 jAmbavI:VCP
 jAmbavOzWa:VCP
 jAmbIra:VCP
+jAmbIla:VCP
 jAmbuvat:VCP
 jAmbUnada:VCP
 jAmbUnadeSvarI:VCP
@@ -3718,6 +3812,7 @@ waNkakapati:VCP
 waNkakaSAlA:VCP
 waNkawIka:VCP
 waNkaRa:VCP
+waNkana:VCP
 waNkavat:VCP
 waNkA:VCP
 waNkAnaka:VCP
@@ -3775,7 +3870,7 @@ taRqulotya:VCP
 taRqulOGa:VCP
 tadanyabADitArTaprasaNga:VCP
 tadAditadantanyAya:VCP
-tadryaYca:VCP
+tadryaYc:VCP
 tanusaYcAriRI:VCP
 tanca:VCP
 tanja:VCP
@@ -3792,6 +3887,7 @@ tantunABa:VCP
 tantuniryyAsa:VCP
 tantuparvan:VCP
 tantuBa:VCP
+tantura:VCP
 tantula:VCP
 tantuvardDana:VCP
 tantuvApa:VCP
@@ -3807,6 +3903,7 @@ tantrakAzWa:VCP
 tantratA:VCP
 tantraDAraka:VCP
 tantrayukti:VCP
+tantravApa:VCP
 tantravAya:VCP
 tantrahoma:VCP
 tantrA:VCP
@@ -3836,6 +3933,7 @@ taptasurAkuRqa:VCP
 tamaskARqa:VCP
 tampA:VCP
 tamba:VCP
+tambA:VCP
 tambikA:VCP
 tambIra:VCP
 taraNga:VCP
@@ -3850,9 +3948,11 @@ tarantuka:VCP
 tarambuja:VCP
 tarAnDu:VCP
 taruKaRqa:VCP
+taruzaRqa:VCP
 tarkagranTa:VCP
 tarkupiRqa:VCP
 tAwaNka:VCP
+tAqaNka:VCP
 tARqa:VCP
 tARqava:VCP
 tARqavatAlika:VCP
@@ -3866,6 +3966,7 @@ tAntavya:VCP
 tAntuvAyi:VCP
 tAntrika:VCP
 tAndura:VCP
+tApiYja:VCP
 tAmbalI:VCP
 tAmbUla:VCP
 tAmbUlakaraNka:VCP
@@ -3901,6 +4002,7 @@ tintiqikA:VCP
 tintiqI:VCP
 tintiqIka:VCP
 tintiqIdyUta:VCP
+tintilikA:VCP
 tindiSa:VCP
 tindu:VCP
 tinduki:VCP
@@ -3945,11 +4047,14 @@ tuNgISa:VCP
 tuYja:VCP
 tuRqa:VCP
 tuRqakerI:VCP
+tuRqakeSI:VCP
 tuRqadeva:VCP
 tuRqi:VCP
 tuRqikA:VCP
+tuRqikerI:VCP
 tuRqikeSI:VCP
 tuRqiBa:VCP
+tuRqila:VCP
 tuRqela:VCP
 tutTAYjana:VCP
 tunda:VCP
@@ -3960,6 +4065,7 @@ tundAdi:VCP
 tundika:VCP
 tundikara:VCP
 tundin:VCP
+tundila:VCP
 tundilaPalA:VCP
 tunpa:VCP
 tunPa:VCP
@@ -3971,6 +4077,7 @@ tumbavana:VCP
 tumbi:VCP
 tumbinI:VCP
 tumbipuzpa:VCP
+tumbI:VCP
 tumbuka:VCP
 tumbura:VCP
 tumburI:VCP
@@ -4007,6 +4114,8 @@ tfRAYjana:VCP
 tfRendra:VCP
 tfnpa:VCP
 tfnPa:VCP
+tfmpa:VCP
+tfmPa:VCP
 tfmPAdi:VCP
 tejomanTa:VCP
 tejovindu:VCP
@@ -4062,14 +4171,18 @@ trisuganDi:VCP
 triskanDa:VCP
 trunpa:VCP
 trunPa:VCP
+trumpa:VCP
+trumPa:VCP
 trEyambaka:VCP
 trEliNga:VCP
 trESaNkava:VCP
 tryaNkawa:VCP
 tryaNga:VCP
+tryaNgawa:VCP
 tryaNgala:VCP
 tryaYjana:VCP
 tryaYjala:VCP
+tryaYjali:VCP
 tryambaka:VCP
 tryambakasaKa:VCP
 tvakkaRqura:VCP
@@ -4114,9 +4227,10 @@ daRqabAlaDi:VCP
 daRqabAhu:VCP
 daRqaBft:VCP
 daRqamatsya:VCP
+daRqamARava:VCP
 daRqamAtaNga:VCP
 daRqamATa:VCP
-daRqamAMnava:VCP
+daRqamAnava:VCP
 daRqamudrA:VCP
 daRqayAtrA:VCP
 daRqayAma:VCP
@@ -4147,6 +4261,7 @@ daRqotpala:VCP
 daRqya:VCP
 daDimaRqa:VCP
 daDimaRqoda:VCP
+daDimaRqodaka:VCP
 daDiskanda:VCP
 daDyanc:VCP
 danta:VCP
@@ -4186,6 +4301,7 @@ dantavalka:VCP
 dantavastra:VCP
 dantavAsas:VCP
 dantavIja:VCP
+dantavIjaka:VCP
 dantavezwa:VCP
 dantavEdarBa:VCP
 dantaSaNku:VCP
@@ -4251,6 +4367,7 @@ dARqapAtA:VCP
 dARqAjinika:VCP
 dARqAyana:VCP
 dARqika:VCP
+dARqiki:VCP
 dARqin:VCP
 dARqinAyana:VCP
 dAnaSORqa:VCP
@@ -4307,6 +4424,7 @@ dIrGatantu:VCP
 dIrGatuRqA:VCP
 dIrGadaRqa:VCP
 dIrGavfnta:VCP
+dIrGavfntaka:VCP
 dIrGaSimbikA:VCP
 dIrGaskanDa:VCP
 duHzanDi:VCP
@@ -4329,6 +4447,7 @@ dumbaka:VCP
 duranta:VCP
 durAQyaNkara:VCP
 durAQyamBava:VCP
+durAlamBA:VCP
 durganDa:VCP
 durganDANga:VCP
 durganDin:VCP
@@ -4343,6 +4462,8 @@ durmantrin:VCP
 durvAnta:VCP
 duzparihantu:VCP
 duzmanta:VCP
+duzyanta:VCP
+duzzanDi:VCP
 dUraNgama:VCP
 dfglambana:VCP
 dfNmaRqala:VCP
@@ -4393,6 +4514,7 @@ dorgantu:VCP
 dozANkuSa:VCP
 dOrganDya:VCP
 dOzmanta:VCP
+dOzmanti:VCP
 dOzyantya:VCP
 dyotiriNgaRa:VCP
 draNkzaRa:VCP
@@ -4412,6 +4534,7 @@ dvandvayudDa:VCP
 dvAdaSarAjamaRqala:VCP
 dvAdaSANgI:VCP
 dvAdaSANgula:VCP
+dvApaYcASat:VCP
 dvArakaRwaka:VCP
 dvArapiRqI:VCP
 dvArayantraM:VCP
@@ -4499,6 +4622,22 @@ DmANkzolI:VCP
 DruvasanDi:VCP
 DvajaBaNga:VCP
 Dvasanti:VCP
+DvANkza:VCP
+DvANkzajaNGA:VCP
+DvANkzajambu:VCP
+DvANkzatuRqI:VCP
+DvANkzadantI:VCP
+DvANkzanaKI:VCP
+DvANkzanAmnI:VCP
+DvANkzanASinI:VCP
+DvANkzanAsA:VCP
+DvANkzapuzwa:VCP
+DvANkzamAcI:VCP
+DvANkzavallI:VCP
+DvANkzAdanI:VCP
+DvANkzArAti:VCP
+DvANkzI:VCP
+DvANkzolI:VCP
 DvAnta:VCP
 DvAntavitta:VCP
 DvAntaSAtrava:VCP
@@ -4571,12 +4710,15 @@ nandivAralaka:VCP
 nandivfkza:VCP
 nandivega:VCP
 nandizeRa:VCP
+nandImuKa:VCP
+nandIvfkza:VCP
 nandISa:VCP
 nandISvara:VCP
 nandIsaras:VCP
 nandya:VCP
 nandyAdi:VCP
 nandyAvartta:VCP
+nandyAvarttaka:VCP
 naBaHkrAntin:VCP
 naBasaNgama:VCP
 naBomaRqala:VCP
@@ -4642,6 +4784,7 @@ nAnAndra:VCP
 nAntarIyaka:VCP
 nAntra:VCP
 nAndikara:VCP
+nAndiGoza:VCP
 nAndI:VCP
 nAndIka:VCP
 nAndIkara:VCP
@@ -4722,7 +4865,7 @@ nirAlamba:VCP
 nirindriya:VCP
 nirganDa:VCP
 nirganDana:VCP
-nirganDapuzpO:VCP
+nirganDapuzpI:VCP
 nirguRWI:VCP
 nirguRqI:VCP
 nirgranTa:VCP
@@ -4771,6 +4914,7 @@ nizyanda:VCP
 nizzanDi:VCP
 nisampAta:VCP
 nisinDu:VCP
+nisunda:VCP
 nisunDa:VCP
 nistandra:VCP
 nistandri:VCP
@@ -4796,12 +4940,14 @@ nIlapaNka:VCP
 nIlapiNgala:VCP
 nIlaBfNgarAja:VCP
 nIlavfnta:VCP
+nIlavfntaka:VCP
 nIlaSiKaRqa:VCP
 nIlasanDyA:VCP
 nIlasinDavAra:VCP
 nIlaskanDA:VCP
 nIlANkitadala:VCP
 nIlANga:VCP
+nIlANgu:VCP
 nIlAYjana:VCP
 nIlAYjasA:VCP
 nIlAmbara:VCP
@@ -4820,6 +4966,7 @@ netraraYjana:VCP
 netrastamBa:VCP
 netrAnta:VCP
 netrABizyanda:VCP
+netrABisyanda:VCP
 netrAmbu:VCP
 nepAlakambala:VCP
 nepAlanimba:VCP
@@ -4839,6 +4986,7 @@ nyaYcana:VCP
 nyaYcita:VCP
 nyanta:VCP
 nyuNKa:VCP
+nyUNKa:VCP
 nyUnapaYcASadBAva:VCP
 pakzasanDi:VCP
 pakzasundara:VCP
@@ -4862,11 +5010,14 @@ paNkaSukti:VCP
 paNkaSUraRa:VCP
 paNkAra:VCP
 paNkila:VCP
+paNkeja:VCP
+paNkeruha:VCP
 paNkeSaya:VCP
 paNkti:VCP
 paNktikaRwaka:VCP
 paNktigrIva:VCP
 paNktidUza:VCP
+paNktidUzaka:VCP
 paNktipAvana:VCP
 paNktiraTa:VCP
 paNktivIja:VCP
@@ -4906,6 +5057,7 @@ paYcajIrakaguqa:VCP
 paYcajYAna:VCP
 paYcat:VCP
 paYcatakzan:VCP
+paYcatakzI:VCP
 paYcatattva:VCP
 paYcatantra:VCP
 paYcatanmAtra:VCP
@@ -5005,7 +5157,7 @@ paYcaSErIzaka:VCP
 paYcaSEla:VCP
 paYcaza:VCP
 paYcasidDAntI:VCP
-paYcasidDIzaDika:VCP
+paYcasidDOzaDika:VCP
 paYcasuganDika:VCP
 paYcasUnA:VCP
 paYcasrotas:VCP
@@ -5065,6 +5217,7 @@ paYjala:VCP
 paYji:VCP
 paYjikA:VCP
 paYjikAraka:VCP
+paYjI:VCP
 pawamaRqapa:VCP
 pawalaprAnta:VCP
 pawwaraNga:VCP
@@ -5113,6 +5266,7 @@ padAnta:VCP
 padAntara:VCP
 padmakanda:VCP
 padmaganDa:VCP
+padmaganDi:VCP
 padmatantu:VCP
 padmabanDa:VCP
 padmabanDu:VCP
@@ -5159,8 +5313,11 @@ parimaRqala:VCP
 pariramBa:VCP
 parivindat:VCP
 parizkanda:VCP
+parizpanda:VCP
+parizyanda:VCP
 parizvaNga:VCP
 parisaYcara:VCP
+pariskanda:VCP
 parispanda:VCP
 parisyanda:VCP
 parIramBa:VCP
@@ -5192,6 +5349,7 @@ paSutantra:VCP
 paSyantI:VCP
 paSvayantra:VCP
 pAMSucandana:VCP
+pAMsucandana:VCP
 pAkaraYjana:VCP
 pAKaRqa:VCP
 pANkta:VCP
@@ -5208,6 +5366,7 @@ pAYcAla:VCP
 pAYcAlikA:VCP
 pAWamaYjarI:VCP
 pARinDama:VCP
+pARinDaya:VCP
 pARibanDa:VCP
 pARqa:VCP
 pARqara:VCP
@@ -5418,6 +5577,7 @@ puraYjaya:VCP
 purandara:VCP
 puranDi:VCP
 puranDri:VCP
+puranDrI:VCP
 purARAnta:VCP
 puruScandra:VCP
 puruzacCandas:VCP
@@ -5435,6 +5595,7 @@ puzpavanta:VCP
 puzpAYjana:VCP
 puzpAmbuja:VCP
 pUtaganDa:VCP
+pUtikaraYja:VCP
 pUtiganDa:VCP
 pUtIkaraYja:VCP
 pUtyaRqa:VCP
@@ -5443,6 +5604,9 @@ pUrRaparvendu:VCP
 pUrRANgada:VCP
 pUrRAnanda:VCP
 pUrRendu:VCP
+pUrbagaNgA:VCP
+pUrbapAYcAlaka:VCP
+pUrbaraNga:VCP
 pUrvagaNgA:VCP
 pUrvapAYcAlaka:VCP
 pUrvaraNga:VCP
@@ -5460,6 +5624,7 @@ pENga:VCP
 pENgarAja:VCP
 pENgarAyana:VCP
 pENgala:VCP
+pENgalAyana:VCP
 pENgalodAyani:VCP
 pENgalya:VCP
 pENgi:VCP
@@ -5468,6 +5633,7 @@ pENgya:VCP
 pEYjUza:VCP
 pERqAyana:VCP
 pERqikya:VCP
+pERqinya:VCP
 pERqya:VCP
 pogaRqa:VCP
 polinda:VCP
@@ -5509,6 +5675,7 @@ pratinandana:VCP
 pratibanDa:VCP
 pratibanDaka:VCP
 pratibanDi:VCP
+pratibanDI:VCP
 pratibanDu:VCP
 pratimaRqala:VCP
 pratiramBa:VCP
@@ -5532,6 +5699,7 @@ pratInDaka:VCP
 pratyaNga:VCP
 pratyaNgiras:VCP
 pratyaNgirA:VCP
+pratyaYc:VCP
 pratyaYjana:VCP
 pratyanantara:VCP
 pratyanta:VCP
@@ -5616,6 +5784,7 @@ pleNKa:VCP
 PaYji:VCP
 PaYjikA:VCP
 PaYjipatrikA:VCP
+PaYjI:VCP
 PaqiNgA:VCP
 PaRihantrI:VCP
 PaRIndra:VCP
@@ -5645,6 +5814,7 @@ banDitra:VCP
 banDu:VCP
 banDuka:VCP
 banDujIva:VCP
+banDujIvaka:VCP
 banDutA:VCP
 banDudatta:VCP
 banDura:VCP
@@ -5669,7 +5839,7 @@ bahukanda:VCP
 bahuganDa:VCP
 bahuganDadA:VCP
 bahugranTi:VCP
-bahumaYcarI:VCP
+bahumaYjarI:VCP
 bahuranDrikA:VCP
 bahulaganDA:VCP
 bahuSfNga:VCP
@@ -5730,6 +5900,7 @@ brahmAYjali:VCP
 brahmARqa:VCP
 brahmAnanda:VCP
 brahmoqumbara:VCP
+brahmodumbara:VCP
 brAhmaRacARqAla:VCP
 brAhmIkanda:VCP
 BaktamaRqa:VCP
@@ -5750,14 +5921,16 @@ BaNgArI:VCP
 BaNgAsana:VCP
 BaNgi:VCP
 BaNgiman:VCP
+BaNgI:VCP
 BaNgura:VCP
 BaNgya:VCP
 BaYjanaka:VCP
 BaYjanAgiri:VCP
-BaYjaruM:VCP
+BaYjaru:VCP
 BaYjA:VCP
 BaRwAkI:VCP
 BaRwuka:VCP
+BaRwUka:VCP
 BaRqa:VCP
 BaRqaka:VCP
 BaRqana:VCP
@@ -5766,12 +5939,14 @@ BaRqi:VCP
 BaRqikA:VCP
 BaRqita:VCP
 BaRqira:VCP
+BaRqila:VCP
 BaRqItakI:VCP
 BaRqIra:VCP
 BaRqIralatikA:VCP
 BaRqIrI:VCP
 BaRqu:VCP
 BaRquka:VCP
+BaRqUka:VCP
 Badanta:VCP
 BadrakaRwa:VCP
 BadrakumBa:VCP
@@ -5895,6 +6070,7 @@ BfNgarajas:VCP
 BfNgarAja:VCP
 BfNgarAjAdya:VCP
 BfNgariwa:VCP
+BfNgariwi:VCP
 BfNgarola:VCP
 BfNgavallaBa:VCP
 BfNgasodara:VCP
@@ -5940,6 +6116,7 @@ maNku:VCP
 maNkura:VCP
 maNkzaRa:VCP
 maNkzu:VCP
+maNKu:VCP
 maNga:VCP
 maNgala:VCP
 maNgalakusumA:VCP
@@ -5958,6 +6135,7 @@ maYcakASraya:VCP
 maYcamaRqapa:VCP
 maYjara:VCP
 maYjari:VCP
+maYjarI:VCP
 maYjarInamra:VCP
 maYjA:VCP
 maYji:VCP
@@ -5966,6 +6144,7 @@ maYjiPalA:VCP
 maYjizWA:VCP
 maYjizWAmeha:VCP
 maYjizWArAga:VCP
+maYjI:VCP
 maYjIra:VCP
 maYjIraka:VCP
 maYju:VCP
@@ -6085,6 +6264,7 @@ mahAkaraYja:VCP
 mahAkumBI:VCP
 mahAganDa:VCP
 mahANga:VCP
+mahAjambu:VCP
 mahAjambU:VCP
 mahAnanda:VCP
 mahAnandi:VCP
@@ -6110,6 +6290,7 @@ mANgalya:VCP
 mANgalyArhA:VCP
 mAYjizWa:VCP
 mARibanDa:VCP
+mARimanTa:VCP
 mAtaNga:VCP
 mAtaNgamakara:VCP
 mAtuluNga:VCP
@@ -6161,6 +6342,7 @@ muzwikAntaka:VCP
 muzwinDaya:VCP
 muzwibanDa:VCP
 mfkaRqa:VCP
+mfkaRqu:VCP
 mfgabanDanI:VCP
 mfgalAYCana:VCP
 mfgARqajA:VCP
@@ -6234,6 +6416,7 @@ raNgada:VCP
 raNgadAyaka:VCP
 raNgapattrI:VCP
 raNgapuzpI:VCP
+raNgabIja:VCP
 raNgaBUmi:VCP
 raNgamAtf:VCP
 raNgalAsinI:VCP
@@ -6285,6 +6468,7 @@ rAjaraNga:VCP
 rAjaSfNga:VCP
 rAjendra:VCP
 rAjyANga:VCP
+rAtriYcara:VCP
 rAtryanDa:VCP
 rAdDAnta:VCP
 rADAkAnta:VCP
@@ -6303,6 +6487,7 @@ rucirAYjana:VCP
 rucyakandaM:VCP
 ruRqa:VCP
 rudantikA:VCP
+rudantIkA:VCP
 rudracaRqI:VCP
 rUkzaganDa:VCP
 revanta:VCP
@@ -6319,6 +6504,7 @@ laGUdumbarikA:VCP
 laNkA:VCP
 laNkADipa:VCP
 laNkApikA:VCP
+laNkAyikA:VCP
 laNkAsTAyin:VCP
 laNkopikA:VCP
 laNGana:VCP
@@ -6334,7 +6520,8 @@ lambana:VCP
 lambavIjA:VCP
 lambA:VCP
 lambodara:VCP
-lambozwa:VCP
+lambozWa:VCP
+lambOzWa:VCP
 lalantikA:VCP
 lalAwantapa:VCP
 lavaNga:VCP
@@ -6425,6 +6612,7 @@ vandi:VCP
 vandigrAha:VCP
 vandin:VCP
 vandipAWa:VCP
+vandI:VCP
 vandya:VCP
 vandra:VCP
 vayoraNga:VCP
@@ -6460,12 +6648,19 @@ vahanta:VCP
 vahalaganDa:VCP
 vahiraNga:VCP
 vahirindriya:VCP
+vahukaRwaka:VCP
+vahukaRwA:VCP
+vahukanda:VCP
+vahuganDa:VCP
+vahugranTi:VCP
+vahumaYjarI:VCP
 vahniganDa:VCP
 vahnimanTa:VCP
 vAgqambara:VCP
 vAgdaRqa:VCP
 vAjidanta:VCP
 vAYCA:VCP
+vARaliNga:VCP
 vAtaraNga:VCP
 vAtARqa:VCP
 vAtiNgaRa:VCP
@@ -6527,9 +6722,11 @@ vimba:VCP
 vimbajA:VCP
 vimbawa:VCP
 vimbA:VCP
+vimbI:VCP
 viyadgaNgA:VCP
 viraNga:VCP
 viraYca:VCP
+viraYci:VCP
 virahotpaRWitA:VCP
 viriYca:VCP
 vilamba:VCP
@@ -6590,8 +6787,11 @@ vfzANka:VCP
 vfzyakandA:VCP
 vfzyaganDikA:VCP
 vfhaccaYcu:VCP
+vfhajjIvantI:VCP
 vfhatkanda:VCP
 vfhadaNga:VCP
+vfhadambAlikA:VCP
+vfhadraTantara:VCP
 vedanindaka:VCP
 vedANga:VCP
 vedAnta:VCP
@@ -6622,6 +6822,25 @@ vyAsaNga:VCP
 vyUQakaNkawa:VCP
 vyomamaRqala:VCP
 vrajANganA:VCP
+vrahmakuRqa:VCP
+vrahmagranTi:VCP
+vrahmatuNga:VCP
+vrahmadaRqa:VCP
+vrahmadaRqI:VCP
+vrahmabanDu:VCP
+vrahmabindu:VCP
+vrahmamaRqUkI:VCP
+vrahmaranDra:VCP
+vrahmasamBava:VCP
+vrahmasidDAnta:VCP
+vrahmANgaBU:VCP
+vrahmAYjali:VCP
+vrahmARqa:VCP
+vrahmAnanda:VCP
+vrahmoqumbara:VCP
+vrahmodumbara:VCP
+vrAhmaRacARqAla:VCP
+vrAhmIkanda:VCP
 vrIhikAYcana:VCP
 SakanDu:VCP
 Sakunta:VCP
@@ -6639,6 +6858,7 @@ SaNkukarRa:VCP
 SaNkutaru:VCP
 SaNkulA:VCP
 SaNkoca:VCP
+SaNkoci:VCP
 SaNKa:VCP
 SaNKaka:VCP
 SaNKakAra:VCP
@@ -6681,6 +6901,7 @@ SambarI:VCP
 Sambala:VCP
 SambAkfta:VCP
 Sambu:VCP
+SambU:VCP
 SamBa:VCP
 SamBala:VCP
 SamBu:VCP
@@ -6691,6 +6912,7 @@ SarakARqa:VCP
 SaraRqa:VCP
 SarapuNKA:VCP
 SardDaYjaha:VCP
+SalaNga:VCP
 SaSabindu:VCP
 SaSalAYCana:VCP
 SaSaSimbikA:VCP
@@ -6717,6 +6939,7 @@ SAntika:VCP
 SAmbarI:VCP
 SAmbavika:VCP
 SAmbuka:VCP
+SAmbUka:VCP
 SAmBava:VCP
 SAraNga:VCP
 SAriSfNKalA:VCP
@@ -6736,6 +6959,7 @@ SiKAkanda:VCP
 SiKikaRwa:VCP
 SiKimaRqala:VCP
 SiNGARa:VCP
+SiNGAna:VCP
 SiYjA:VCP
 SiYjita:VCP
 SiYjinI:VCP
@@ -6743,6 +6967,8 @@ SiRqAkI:VCP
 SitikaRWa:VCP
 SiPAkanda:VCP
 SimbA:VCP
+Simbi:VCP
+SimbijA:VCP
 SimbI:VCP
 SimbIDAnya:VCP
 SimbIparRI:VCP
@@ -6766,6 +6992,7 @@ SIDuganDa:VCP
 SIrRavfnta:VCP
 SukapiRqI:VCP
 SukaSimbI:VCP
+SukasimbI:VCP
 SuklakaRWa:VCP
 Suklakanda:VCP
 SuklANgI:VCP
@@ -6774,6 +7001,7 @@ SuNga:VCP
 SuNgAkarmman:VCP
 SuNgin:VCP
 SuRwi:VCP
+SuRWI:VCP
 SuRWya:VCP
 SuRqa:VCP
 SuRqApAna:VCP
@@ -6801,6 +7029,7 @@ SUkarakanda:VCP
 SUkarAkrAntA:VCP
 SUkaSimbA:VCP
 SUkaSimbi:VCP
+SUkaSimbI:VCP
 SUlagranTi:VCP
 SUlahantrI:VCP
 SfgAlakaRwaka:VCP
@@ -6884,7 +7113,7 @@ SvetaspandA:VCP
 zawpaYcASat:VCP
 zawpaYcASikA:VCP
 zawpadAnandavardDana:VCP
-zaqaNKa:VCP
+zaqaNga:VCP
 zaqgranTA:VCP
 zaqgranTi:VCP
 zaqbindu:VCP
@@ -6894,6 +7123,7 @@ zanca:VCP
 zanja:VCP
 zamba:VCP
 zAntva:VCP
+zAmba:VCP
 zimBa:VCP
 zunBa:VCP
 zfnBa:VCP
@@ -6936,6 +7166,7 @@ saNkrama:VCP
 saNkramaRa:VCP
 saNkrAnta:VCP
 saMkrAnti:VCP
+saNkrAma:VCP
 saNKAvat:VCP
 saNKya:VCP
 saNKyAta:VCP
@@ -6978,6 +7209,7 @@ saYcaya:VCP
 saYcayin:VCP
 saYcara:VCP
 saYcAyya:VCP
+saYcAra:VCP
 saYcArikA:VCP
 saYcArin:VCP
 saYcAlI:VCP
@@ -7118,6 +7350,7 @@ samprasADana:VCP
 samprasAraRa:VCP
 samprahAra:VCP
 samprApti:VCP
+sampreza:VCP
 samprEza:VCP
 samprokzaRa:VCP
 samprokzita:VCP
@@ -7244,6 +7477,7 @@ sindUrakAraRa:VCP
 sindUrAtalaka:VCP
 sindUrI:VCP
 sinDu:VCP
+sinDuka:VCP
 sinDukaPa:VCP
 sinDukara:VCP
 sinDuKela:VCP
@@ -7253,12 +7487,14 @@ sinDupuzpa:VCP
 sinDumanTaja:VCP
 sinDura:VCP
 sinDulavaRa:VCP
+sinDuvAra:VCP
 sinDuvArita:VCP
 sinDuvezaRa:VCP
 sinDusaNgama:VCP
 sinDUdBava:VCP
 sinDUpala:VCP
 simbA:VCP
+simbi:VCP
 simbijA:VCP
 sihuRqa:VCP
 sIDuganDa:VCP
@@ -7471,6 +7707,7 @@ svAdupiRqA:VCP
 svAnta:VCP
 svAyamBuva:VCP
 haMsANGri:VCP
+haYjA:VCP
 haYji:VCP
 haYjikA:VCP
 haYje:VCP
@@ -7504,6 +7741,7 @@ hastikaraYja:VCP
 hastidanta:VCP
 hastidantaPalA:VCP
 hastiSuRqA:VCP
+hastiSuRqI:VCP
 hANgara:VCP
 hArikaRWa:VCP
 hiNgu:VCP
@@ -7524,6 +7762,7 @@ hiRqika:VCP
 hiRqira:VCP
 hiRqI:VCP
 hiRqIpriyatrama:VCP
+hiRqIra:VCP
 hintAla:VCP
 hindu:VCP
 hindola:VCP
@@ -7553,7 +7792,7 @@ hemANga:VCP
 heramba:VCP
 herambajananI:VCP
 herambahawwa:VCP
-helaYco:VCP
+helaYcI:VCP
 hEmantika:VCP
 hEyaNgavIna:VCP
 homakuRqa:VCP

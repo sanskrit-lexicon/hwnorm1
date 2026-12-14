@@ -1010,7 +1010,6 @@ aparapaYcAla:GST
 aparapAYcAlaka:GST
 aparasparasamBUta:GST
 aparahemanta:GST
-aparANguKa:GST
 aparAYcala:GST
 aparADaBaYjana:GST
 aparAnta:GST

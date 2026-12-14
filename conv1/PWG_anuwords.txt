@@ -470,7 +470,6 @@ CandaHsaMgraha:PWG
 jawASaMkara:PWG
 janaMgama:PWG
 janaMtapa:PWG
-jaMpatI:PWG
 jarAsaMDa:PWG
 jalaMga:PWG
 jalaMgama:PWG
@@ -1108,7 +1107,6 @@ vasuMDareSA:PWG
 vAkyasaMkIrRa:PWG
 vAkyAlaMkAra:PWG
 vAgBawAlaMkAra:PWG
-vAMgguRa:PWG
 vAcasAMpati:PWG
 vAjaMBara:PWG
 vAtaMDama:PWG
@@ -2361,7 +2359,6 @@ smatpuraMDi:PWG
 smftikAlataraMga:PWG
 smftisaMgraha:PWG
 svacCandasaMgraha:PWG
-svaDIMti:PWG
 svayaMkfta:PWG
 svayaMkftin:PWG
 svayaMkrAnta:PWG
@@ -2438,7 +2435,6 @@ hUMkfti:PWG
 hfdayaMgama:PWG
 hfdayasaMDi:PWG
 hemajAlAlaMkfta:PWG
-hEMqimba:PWG
 hEyaMgava:PWG
 hEyaMgavIna:PWG
 homaturaMga:PWG

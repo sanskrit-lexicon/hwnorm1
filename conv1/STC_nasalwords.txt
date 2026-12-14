@@ -287,8 +287,8 @@ abanDya:STC
 abAnDava:STC
 abAlendu:STC
 aBAvayant:STC
-aBikaNkz:STC
 aBikamp:STC
+aBikANkz:STC
 aBikANkzA:STC
 aBikranda:STC
 aBigantavya:STC
@@ -497,13 +497,13 @@ aspfSant:STC
 asvAtantrya:STC
 ahApayant:STC
 ahArayant:STC
-AkaNkz:STC
 AkaRWam:STC
 Akamp:STC
 Akampa:STC
 Akampana:STC
 Akampita:STC
 AkarRadeSAntam:STC
+AkANkz:STC
 AkANkzA:STC
 AkIwapataNgapipIlakam:STC
 AkuYcana:STC
@@ -626,7 +626,7 @@ inD:STC
 inDana:STC
 inDanAyate:STC
 iyant:STC
-InKana:STC
+INKana:STC
 uccaRqa:STC
 uccumb:STC
 ucculumpati:STC
@@ -893,7 +893,7 @@ kuSAmba:STC
 kuzmARqa:STC
 kusinDa:STC
 kusumBa:STC
-kUsmARqa:STC
+kUzmARqa:STC
 kfntana:STC
 kENkirAta:STC
 koNka:STC
@@ -984,7 +984,7 @@ caNkramaRa:STC
 caNga:STC
 caYc:STC
 caYcatpuwa:STC
-caYcarika:STC
+caYcarIka:STC
 caYcala:STC
 caYcalita:STC
 caYcApuruza:STC
@@ -1293,7 +1293,7 @@ nirambara:STC
 nirambu:STC
 niravalamba:STC
 niravinda:STC
-nirAkaNkza:STC
+nirAkANkza:STC
 nirAkranda:STC
 nirAtaNka:STC
 nirAnanda:STC

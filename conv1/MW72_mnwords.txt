@@ -1,3 +1,4 @@
+akzuRRa:MW72
 acCinna:MW72
 atipanna:MW72
 aDivinnA:MW72
@@ -300,6 +301,7 @@ prapanna:MW72
 prapannAqa:MW72
 praBinna:MW72
 praviBinna:MW72
+pravizaRRa:MW72
 prasanna:MW72
 praskanna:MW72
 prasvinna:MW72

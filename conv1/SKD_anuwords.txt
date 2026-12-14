@@ -1,4 +1,3 @@
-anaDyaMkzaH:SKD
 apAMpatiH:SKD
 apAMpittaM:SKD
 asaMKyaH:SKD
@@ -15,7 +14,6 @@ kzudrAmalakasaMjYaH:SKD
 gAtrasaMplavaH:SKD
 cakrasaMjYaM:SKD
 candrasaMjYaH:SKD
-cuMbraM:SKD
 jIvasaMjYaH:SKD
 tApyutTasaMjYakaM:SKD
 nawasaMjYakaH:SKD
@@ -23,7 +21,6 @@ nidrAsaMjananaM:SKD
 parasaMjYakaH:SKD
 BikzusaMGAwI:SKD
 maDyamasaMgrahaH:SKD
-muktiMdatte:SKD
 yajvanAMpatiH:SKD
 yAdasAMpatiH:SKD
 raktasaMjYaM:SKD
@@ -35,7 +32,6 @@ vikIrRasaMjYaM:SKD
 vfdDasaMGaH:SKD
 vratasaMgrahaH:SKD
 SardDaMjahaH:SKD
-SIzaMGAtI:SKD
 SrIsaMjYaM:SKD
 saMkzayaH:SKD
 saMkziptaH:SKD

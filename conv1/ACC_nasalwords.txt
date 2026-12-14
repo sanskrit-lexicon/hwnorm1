@@ -43,6 +43,7 @@ aNkAdarSa:ACC
 aNkAmftasAgarI:ACC
 aNkAropaRaprayoga:ACC
 aNkArohaRa:ACC
+aNkArohaRaprayoga:ACC
 aNkurArpaRaprayoga:ACC
 aNkurArpaRaviDi:ACC
 aNkolakalpa:ACC
@@ -76,6 +77,7 @@ ajIrRamaYjarIwIkA:ACC
 ajIrRAmftamaYjarI:ACC
 ajYAnaDvAntacaRqaBAskara:ACC
 ajYAnaDvAntadIpikA:ACC
+aYjana:ACC
 aYjananidAna:ACC
 aYjanAcArya:ACC
 aYjanAdrimAhAtmya:ACC
@@ -248,6 +250,7 @@ anekaSAntipadDati:ACC
 anekAntapraveSaka:ACC
 anekArTaDvanimaYjarI:ACC
 antaHkaraRapraboDa:ACC
+antaHkaraRapraboDavAkyAni:ACC
 antakapratimAdAnaviDi:ACC
 antarikzavAyuvIryaprakASa:ACC
 antargaNgAmAhAtmya:ACC
@@ -305,6 +308,7 @@ aBijYAnaSakuntala:ACC
 aBijYAnaSAkuntala:ACC
 aBiDAnacandrikA:ACC
 aBiDAnacintAmaRi:ACC
+aBiDAnacintAmaRinAmamAlA:ACC
 aBiDAnatantra:ACC
 aBiDAnamaYjarI:ACC
 aBiDArTacintAmaRi:ACC
@@ -432,6 +436,7 @@ azwANgahfdayaniGaRwu:ACC
 azwANgahfdayasaMhitA:ACC
 azwANgahfdayasaMgraha:ACC
 azwAdaSAkzaragopAlamantraviDi:ACC
+azwADyayIkARqa:ACC
 azwAviMSatinakzatramantrAH:ACC
 asaNgAtmaprakaraRa:ACC
 asapiRqAsagotraparIkzA:ACC
@@ -569,7 +574,7 @@ AnandadIpinI:ACC
 Anandadeva:ACC
 AnandaDara:ACC
 AnandanATa:ACC
-AnandanATamallikArjunayIgIndra:ACC
+AnandanATamallikArjunayogIndra:ACC
 AnandaniDi:ACC
 Anandanilayastotra:ACC
 AnandapaRqita:ACC
@@ -616,6 +621,7 @@ AnandasidDa:ACC
 AnandasundarIsawwaya:ACC
 Anandastotra:ACC
 AnandasvAminrAjAnaka:ACC
+AnandAcArya:ACC
 AnandAtman:ACC
 AnandAtmanmuni:ACC
 AnandADikaraRa:ACC
@@ -681,6 +687,7 @@ AmodaraYjinI:ACC
 AmnAyagurumaRqaladevatArcanakramavallI:ACC
 AyurvedasidDAntasaMboDinI:ACC
 Ayuzkarabrahmamantra:ACC
+AyoDyakarAmacandra:ACC
 AraRyakakARqa:ACC
 AraRyapaYcaka:ACC
 AramBasidDi:ACC
@@ -789,6 +796,7 @@ indriyavAda:ACC
 indriyavAdArTa:ACC
 indriyArTavAda:ACC
 indrotaSOnaka:ACC
+irugapadaRqADinATa:ACC
 izwaprARaBAvaliNgAzwakastotra:ACC
 ISvarakAnta:ACC
 ISvaracandrarAya:ACC
@@ -871,6 +879,7 @@ upadeSakARqa:ACC
 upadeSagranTa:ACC
 upadeSacandrikA:ACC
 upadeSapaYcaka:ACC
+upadeSapaYcaSlokI:ACC
 upanayanacintAmaRi:ACC
 upanayanatantra:ACC
 upanizacCandas:ACC
@@ -1005,12 +1014,14 @@ kaNkaRa:ACC
 kaNkaRaAcArya:ACC
 kaNkaRakavi:ACC
 kaNkaBawwa:ACC
+kaNkalAyarasADyAya:ACC
 kaNkAlaBEravatantra:ACC
 kaNkAlamAlinItantra:ACC
 kaNkAlayarasADyAya:ACC
 kaNkAlADyAya:ACC
 kaNkAlADyAyavArttika:ACC
 kaNkAlIgranTa:ACC
+kaNkAlIyarasaheman:ACC
 kaNkola:ACC
 kaRAdasidDAntacandrikA:ACC
 kaRwaka:ACC
@@ -1091,6 +1102,7 @@ kalpapaYjikA:ACC
 kalpalatAtantra:ACC
 kalyARakARqa:ACC
 kalyARasOganDika:ACC
+kalyARItantra:ACC
 kavikaNkaRa:ACC
 kavikaRWapASa:ACC
 kavikaRWahAra:ACC
@@ -1125,9 +1137,11 @@ kavIndrahari:ACC
 kastUritilakapaYcASat:ACC
 kAkacaRqISvara:ACC
 kAkacaRqeSvarI:ACC
+kAkacaRqeSvarImata:ACC
 kAkamaladozaSAnti:ACC
 kAkamETunadarSanaSAnti:ACC
 kAkamETunadarSanaSAntiprayoga:ACC
+kAkamBawwa:ACC
 kAkasparSanaSAnti:ACC
 kAkutsTavijayacampU:ACC
 kANkAyana:ACC
@@ -1209,6 +1223,7 @@ kAmandaka:ACC
 kAmandaki:ACC
 kAmandakIyanItisAra:ACC
 kAmandakoyanItisAra:ACC
+kAmarAjatantra:ACC
 kAmarUpanibanDa:ACC
 kAmAkzItantra:ACC
 kAmAkzIpaYcaSataka:ACC
@@ -1264,6 +1279,7 @@ kAlidAsapaYcASat:ACC
 kAlindImAhAtmya:ACC
 kAlindImukunda:ACC
 kAlIkavacavajrapaYjara:ACC
+kAlIkulArRavatantra:ACC
 kAlItattvasuDAsinDu:ACC
 kAlItantra:ACC
 kAlIpaYcANga:ACC
@@ -1280,6 +1296,7 @@ kAvyakalpalatAmaYjarI:ACC
 kAvyaKaRqana:ACC
 kAvyacandrikA:ACC
 kAvyapaYcaka:ACC
+kAvyaprakASaKaRqana:ACC
 kAvyamaYjarI:ACC
 kAvyarasagAnDAra:ACC
 kAvyAmftataraNgiRI:ACC
@@ -1313,6 +1330,7 @@ kuRqakalpadruma:ACC
 kuRqakalpalawA:ACC
 kuRqakalpalatA:ACC
 kuRqakArikAH:ACC
+kuRqakOmudI:ACC
 kuRqagaRita:ACC
 kuRqacakrARi:ACC
 kuRqatattvaprakASa:ACC
@@ -1398,6 +1416,7 @@ kumBaGoRamAhAtmya:ACC
 kumBAsikzetramAhAtmya:ACC
 kumBInasanATa:ACC
 kumBImahiman:ACC
+kumBImAhAtmya:ACC
 kumBIvrata:ACC
 kumBIvratakaTA:ACC
 kulacandra:ACC
@@ -1468,6 +1487,7 @@ kfzRanATapaYcAnana:ACC
 kfzRapaYcASikA:ACC
 kfzRapaRqita:ACC
 kfzRapatiSarmanmETilasaNkarAQIvaMSodBUta:ACC
+kfzRapadANkadUta:ACC
 kfzRapadANkadUtakAvya:ACC
 kfzRapuruzottamasidDAntopanipanizad:ACC
 kfzRaBakticandrikA:ACC
@@ -1489,7 +1509,6 @@ kfzRAnandAcala:ACC
 kfzRAnandinI:ACC
 kfzRAmftataraNgikA:ACC
 kfzRArcanacandrikA:ACC
-kfzRAzwampudyApana:ACC
 kfzRodanta:ACC
 kedAraKaRqa:ACC
 kedAraliNgamAhAtmya:ACC
@@ -1578,6 +1597,7 @@ kzatriyABizekamantra:ACC
 kzamAnandavAjapeyin:ACC
 kzayamAsasaMsarpamAsakAryAkAryanirRayaKaRqana:ACC
 kzIrataraNgiRI:ACC
+kzIrataraNgiRIsaMketa:ACC
 kzIrasAgarapaRqita:ACC
 kzetracandrikA:ACC
 kzetraliNgapratizWA:ACC
@@ -1593,6 +1613,7 @@ KaRqaKAdya:ACC
 KaRqana:ACC
 KaRqanakAra:ACC
 KaRqanakuWAra:ACC
+KaRqanakft:ACC
 KaRqanakzetramAhAtmya:ACC
 KaRqanaKaRqaKAdya:ACC
 KaRqanaKaRqaKAdyodDAra:ACC
@@ -1611,6 +1632,7 @@ KaraYjavaneSvaramAhAtmya:ACC
 Kindaka:ACC
 KimAnanda:ACC
 KilakARqa:ACC
+Kuntu:ACC
 KecaracandrikA:ACC
 KewacintAmaRi:ACC
 KewataraNgiRI:ACC
@@ -1644,11 +1666,13 @@ gaNgADarayati:ACC
 gaNgADaravAjapeyin:ACC
 gaNgADaraSarman:ACC
 gaNgADaraSAstrin:ACC
+gaNgADarasarasvatI:ACC
 gaNgADarasUnu:ACC
 gaNgADarAzwaka:ACC
 gaNgADarendra:ACC
+gaNgADarendrayati:ACC
 gaNgADarendrasarasvatI:ACC
-gaNgAnandakavondra:ACC
+gaNgAnandakavIndra:ACC
 gaNgApadyapuzpAYjali:ACC
 gaNgApIyUzalaharI:ACC
 gaNgAputramAhAtmya:ACC
@@ -1704,6 +1728,8 @@ gaNgeSadIkzita:ACC
 gaNgeSamiSra:ACC
 gaNgeSamiSraupADyAya:ACC
 gaNgeSaSarman:ACC
+gaNgeSvara:ACC
+gaNgeSvaradratta:ACC
 gaNgeSvaramAhAtmya:ACC
 gaNgeSvarasUnu:ACC
 gaNgottama:ACC
@@ -1835,12 +1861,12 @@ guRajYAnaniGaRwu:ACC
 guRatvajAtiKaRqana:ACC
 guRanandin:ACC
 guRamaYjarI:ACC
+guRamandAramaYjarI:ACC
 guRasAramaYjarI:ACC
 guRAnanda:ACC
 guRAnandavidyAvAgISa:ACC
 guRAmBoniDi:ACC
 guRquBawwa:ACC
-guRRamandAramaYjarI:ACC
 guptagaNgAmAhAtmya:ACC
 guptadIkzAtantra:ACC
 guptavfndAvanarahasya:ACC
@@ -1999,6 +2025,7 @@ govindAnandakavikaNkaRAcArya:ACC
 govindAnandaSarman:ACC
 govindAnandasarasvatI:ACC
 govindArRava:ACC
+govindArya:ACC
 govindASrama:ACC
 govindAzwaka:ACC
 govindEkaviMSatikA:ACC
@@ -2011,7 +2038,7 @@ gOqapUrRAnandakavicakravartin:ACC
 gOqabrahmAnanda:ACC
 gOqabrahmAnandasarasvatI:ACC
 gOqABinanda:ACC
-gOtamIgaNgAmAhatmya:ACC
+gOtamIgaNgAmAhAtmya:ACC
 gOtamItantra:ACC
 gOtamIyatantra:ACC
 gOtamIyaSAnti:ACC
@@ -2082,6 +2109,7 @@ caNgadAsa:ACC
 caNgadAsavftti:ACC
 caNgadAsavfttikArikA:ACC
 caRqa:ACC
+caRqakAyasTa:ACC
 caRqakOSika:ACC
 caRqapAla:ACC
 caRqapurARa:ACC
@@ -2094,6 +2122,7 @@ caRqAMSu:ACC
 caRqAtapa:ACC
 caRqAlacandra:ACC
 caRqAlavidyA:ACC
+caRqikA:ACC
 caRqikAkAmyahomaviDi:ACC
 caRqikAkIlaka:ACC
 caRqikAcarita:ACC
@@ -2101,6 +2130,7 @@ caRqikAdaRqakastotra:ACC
 caRqikAdevIkavaca:ACC
 caRqikAnityapUjA:ACC
 caRqikApAWaviDi:ACC
+caRqikApurARa:ACC
 caRqikApUjAviDAna:ACC
 caRqikApUjAviDi:ACC
 caRqikArgala:ACC
@@ -2535,23 +2565,28 @@ janmakuRqalikAdvAdaSaBAvaPala:ACC
 janmakuRqalikAvicAra:ACC
 janmacandrikA:ACC
 janmacintAmaRi:ACC
+janmAmBoDi:ACC
 jambukeSvaramAhAtmya:ACC
 jambunATasaBAnATa:ACC
 jambUkavi:ACC
+jambUguru:ACC
 jambUdvIpanirRaya:ACC
 jambUnATAzwaka:ACC
 jambUmArgamAhAtmya:ACC
+jambUmuni:ACC
 jamBaladatta:ACC
 jayakaRWa:ACC
 jayakOmudyAMcaturaNgakrIqanam:ACC
 jayagovinda:ACC
 jayacandra:ACC
 jayatuNga:ACC
+jayatuNgodaya:ACC
 jayadevapaRqita:ACC
 jayanandin:ACC
 jayanArAyaRatarkapaYcAnana:ACC
 jayanta:ACC
 jayantaBawwa:ACC
+jayantasvAmin:ACC
 jayantIkalpa:ACC
 jayantInirRaya:ACC
 jayantImAhAtmya:ACC
@@ -2570,7 +2605,6 @@ jayavijayaSAnti:ACC
 jayaSaNkara:ACC
 jayAnanda:ACC
 jayAnandasUri:ACC
-jayutuNgodaya:ACC
 jalacandra:ACC
 jalArgalayantra:ACC
 jalodanapaYcaka:ACC
@@ -2640,6 +2674,7 @@ jYAnAnandakalADarasena:ACC
 jYAnAnandataraNgiRI:ACC
 jYAnAnandanATa:ACC
 jYAnAnandasamuccaya:ACC
+jYAnArRavatantra:ACC
 jYAnArRavanityatantra:ACC
 jYAnArRavanityAtantra:ACC
 jYAnendragiri:ACC
@@ -2811,6 +2846,7 @@ tantrADikAranirRaya:ACC
 tantrADikArinirRaya:ACC
 tantrAmfta:ACC
 tantrAmftatantra:ACC
+tantrArRava:ACC
 tantrAloka:ACC
 tantrAlokasAra:ACC
 tantroktacikitsA:ACC
@@ -2853,6 +2889,7 @@ tAtparyagranTarahasya:ACC
 tAtparyacandrikA:ACC
 tAnahaqIyadaNka:ACC
 tAntalakzaRa:ACC
+tAntasaMgraha:ACC
 tAntrakuRqasidDiprayoga:ACC
 tAntrikakuSakaRqikA:ACC
 tAntrikapUjApadDati:ACC
@@ -3004,6 +3041,7 @@ tripurApaYcANga:ACC
 tripurArcanacandrikA:ACC
 tripurArcanamaYjarI:ACC
 tripurArRavacandrikA:ACC
+tripurArRavatantra:ACC
 tripurAsAratantra:ACC
 tripurAsidDAnta:ACC
 tripurAsundarIpUjAviSezapadDati:ACC
@@ -3032,6 +3070,7 @@ trElokyamaNgala:ACC
 trElokyamaNgalakavaca:ACC
 trElokyamaNgalasUryakavaca:ACC
 trElokyamohanatantra:ACC
+trElokyasAratantra:ACC
 trElokyasundarI:ACC
 trotalatantra:ACC
 tryambaka:ACC
@@ -3071,13 +3110,16 @@ daRqakAraRatAvicAra:ACC
 daRqakAraRayamAhAtmya:ACC
 daRqanATavftti:ACC
 daRqanItiprakaraRa:ACC
+daRqapadDati:ACC
 daRqapARistava:ACC
 daRqalakzaRaviDi:ACC
 daRqaviveka:ACC
 daRqADinATa:ACC
 daRqin:ACC
+daRqinATa:ACC
 daRqinIrahasya:ACC
 daRqinrAmacandra:ACC
+daRqeSa:ACC
 daRqyarTamuktAvalI:ACC
 dattakacandikAwIkA:ACC
 dattakacandrikA:ACC
@@ -3109,6 +3151,7 @@ darSajananaSAnti:ACC
 darSapUrRamAsamantramAlA:ACC
 darSapUrRamAsamantravyAKyAna:ACC
 darSapUrRamAsayajYatantra:ACC
+darSapUrRamAsayoraRqavilA:ACC
 darSapUrRamAsAdicAturmAsyAnta:ACC
 darSasaYcikA:ACC
 daSakarmapadDatOkuSaRqikA:ACC
@@ -3154,7 +3197,6 @@ diksADanayantra:ACC
 digambara:ACC
 digambaraBawwa:ACC
 digambarAnucara:ACC
-diNgAga:ACC
 dinakarIKaRqana:ACC
 dinacandrikA:ACC
 dinavfnda:ACC
@@ -3275,6 +3317,7 @@ dvEtanirRayawIkAkAdambarI:ACC
 dvEtanirRayasidDAntasaMgraha:ACC
 dvEtasidDAntasaMgraha:ACC
 Danacandra:ACC
+DanaMjayaniGaRwu:ACC
 DanadapaYcANga:ACC
 DanizWApaYcaka:ACC
 DanurvidyAramBaprayoga:ACC
@@ -3296,6 +3339,7 @@ DarmanibanDa:ACC
 DarmanibanDana:ACC
 DarmapaRqita:ACC
 Darmabindu:ACC
+DarmarAjaaDvarIndra:ACC
 DarmarAjADvarIndra:ACC
 DarmaSAstragranTa:ACC
 DarmaSAstranibanDa:ACC
@@ -3371,9 +3415,11 @@ nandikeSa:ACC
 nandikeSvara:ACC
 nandikeSvarakArikA:ACC
 nandikeSvarakArikAH:ACC
+nandikeSvarakASikA:ACC
 nandikeSvaratArAvalI:ACC
 nandikeSvarapurARa:ACC
 nandikeSvarapurAReSivastotram:ACC
+nandikeSvaramatetAlADyAyaH:ACC
 nandikeSvarasaMhitA:ACC
 nandigirimAhAtmya:ACC
 nandiGozavijaya:ACC
@@ -3466,6 +3512,7 @@ nAnArTaDvanimaYjarI:ACC
 nAnArTamaYjarI:ACC
 nAnAvAdasaMgrahagranTa:ACC
 nAnAviDaSAnti:ACC
+nAntalakzaRa:ACC
 nAntasaMgraha:ACC
 nAndidatta:ACC
 nAndImuKa:ACC
@@ -3674,6 +3721,7 @@ nyAyakusumAYjaliviveka:ACC
 nyAyaKaRqanaKaRqaKAdya:ACC
 nyAyagranTa:ACC
 nyAyacandrikA:ACC
+nyAyatattvacintAmaRi:ACC
 nyAyatantra:ACC
 nyAyatantraboDinI:ACC
 nyAyataraNgiRI:ACC
@@ -3778,8 +3826,8 @@ paYcadaSIyantraviDAna:ACC
 paYcadaSIyantraviDi:ACC
 paYcadaSIviDAna:ACC
 paYcadaSIviveka:ACC
+paYcadaSIvyAKyA:ACC
 paYcadaSIsamAsa:ACC
-paYcadaSraItantra:ACC
 paYcadrAviqajAti:ACC
 paYcaDAputradozanivAraRaviDi:ACC
 paYcaDAbanDyAprakASa:ACC
@@ -3939,6 +3987,7 @@ paYcANgasaralI:ACC
 paYcANgasADana:ACC
 paYcANgasADanagrahodAharaRa:ACC
 paYcANgasADanasAraRI:ACC
+paYcANgasADanodAharaRa:ACC
 paYcANgasAraRI:ACC
 paYcANgAnayana:ACC
 paYcADyAyI:ACC
@@ -3951,6 +4000,7 @@ paYcAmftABizekaprakAra:ACC
 paYcAmftIkaraRa:ACC
 paYcAyatanapadDati:ACC
 paYcAyatanapUjA:ACC
+paYcAyatanapratizWApadDati:ACC
 paYcAyatanATarvaRaSIrzopanizad:ACC
 paYcAyuDaprapaYca:ACC
 paYcAyuDaratnamAlA:ACC
@@ -3990,6 +4040,7 @@ paRqitapraSnottara:ACC
 paRqitamadDaka:ACC
 paRqitarAja:ACC
 paRqitarAjakfti:ACC
+paRqitarAya:ACC
 paRqitarUpadevakavi:ACC
 paRqitavEvya:ACC
 paRqitaSaSin:ACC
@@ -4172,6 +4223,7 @@ pARqurogacikitsA:ACC
 pAtaYjala:ACC
 pAtaYjaladarSana:ACC
 pAtaYjalarahasya:ACC
+pAtaYjalasUtra:ACC
 pAtAlaKaRqa:ACC
 pAtravandana:ACC
 pAdamaYjarI:ACC
@@ -4208,8 +4260,10 @@ pArSvacandra:ACC
 pAzaRqaKaRqana:ACC
 pAzaRqacapewikA:ACC
 pAzaRqadalana:ACC
+pAzaRqamuKacapewikA:ACC
 pAzaRqamuKamardana:ACC
 pAzaRqaviqambana:ACC
+pAzARqAsyacapewikA:ACC
 piNgalaCandaHsUtra:ACC
 piNgalapraRavopanizad:ACC
 piNgalasAra:ACC
@@ -4260,6 +4314,7 @@ puRqraviDi:ACC
 puRqrastotra:ACC
 puRqroka:ACC
 puRyasundaragaRi:ACC
+puRyastamBakara:ACC
 puRyAnandanATa:ACC
 puRyAhamantra:ACC
 puRyAhavAcananAndISrAdDaprayoga:ACC
@@ -4301,6 +4356,7 @@ pUrRacandrodaya:ACC
 pUrRapuruzArTacandra:ACC
 pUrRAnanda:ACC
 pUrRAnandatIrTa:ACC
+pUrRAnandanATa:ACC
 pUrRAnandaparamahaMsa:ACC
 pUrRAnandaprabanDa:ACC
 pUrRAnandabrahmacArin:ACC
@@ -4341,6 +4397,7 @@ pORqarIkakArikA:ACC
 pORqarIkakxptiprayoga:ACC
 pORqarIkakratuprayoga:ACC
 pORqarIkadaSadivasapadDati:ACC
+pORqarIkadvitIyakxpti:ACC
 pORqarIkapadDati:ACC
 pORqarIkapraTamakxpti:ACC
 pORqarIkaprayoga:ACC
@@ -4541,6 +4598,7 @@ PUtkAritantra:ACC
 PewkAriRItantra:ACC
 PetkAriRItantra:ACC
 PetkAriRItantreucCizwacARqAlIpawalam:ACC
+PetkArIyatantra:ACC
 PeravItantra:ACC
 baNgAla:ACC
 bawukapaYcANga:ACC
@@ -4600,6 +4658,7 @@ bAlakfzRacampU:ACC
 bAlakfzRapAyaguRqa:ACC
 bAlakfzRAnanda:ACC
 bAlaKilyagranTa:ACC
+bAlagopalendra:ACC
 bAlagovinda:ACC
 bAlagrahayogaSAnti:ACC
 bAlagrahayogaSAntiviDi:ACC
@@ -4613,6 +4672,7 @@ bAlamBawwa:ACC
 bAlamBawwapAyaguRqe:ACC
 bAlamBawwIya:ACC
 bAlaraYjinI:ACC
+bAlavalaBIBujaNga:ACC
 bAlaSAstrinkAgalakara:ACC
 bAlaSAstringorde:ACC
 bAlasArayantra:ACC
@@ -4668,6 +4728,7 @@ bfhatkoSalaKaRqa:ACC
 bfhattantra:ACC
 bfhattarkataraNgiRI:ACC
 bfhadambASataka:ACC
+bfhadgOtamIyatantra:ACC
 bfhadbrahmottaraKaRqa:ACC
 bfhadvArAhayantramAhAtmya:ACC
 bfhannAyakIdaRqaka:ACC
@@ -4688,6 +4749,7 @@ brahmacintanikA:ACC
 brahmajYAnatantra:ACC
 brahmajYAnamahAtantrarAja:ACC
 brahmatantregAyatrIpaYjaram:ACC
+brahmatulyasidDAnta:ACC
 brahmatvamaYjarI:ACC
 brahmadevapaRqita:ACC
 brahmanandin:ACC
@@ -4718,6 +4780,7 @@ brahmAnandaparamahaMsa:ACC
 brahmAnandaBAratI:ACC
 brahmAnandayogin:ACC
 brahmAnandayogIndra:ACC
+brahmAnandavallyupanizad:ACC
 brahmAnandavilAsa:ACC
 brahmAnandasarasvatI:ACC
 brahmAnandastava:ACC
@@ -4725,6 +4788,7 @@ brahmAnandin:ACC
 brahmAnandIyaKaRqana:ACC
 brahmAvaboDavivekasinDu:ACC
 brahmendrasarasvatI:ACC
+brahmendrasvAmin:ACC
 brahmottaraKaRqa:ACC
 brAhmaRapaYcikA:ACC
 brAhmaRISAnti:ACC
@@ -4739,7 +4803,7 @@ BakticandrikA:ACC
 BakticandrikollAsa:ACC
 Bakticandrodaya:ACC
 BakticintAmaRi:ACC
-BaktitaraNginI:ACC
+BaktitaraNgiRI:ACC
 Baktibindu:ACC
 BaktimaYjarI:ACC
 BaktirasAmftabindu:ACC
@@ -4762,6 +4826,7 @@ BagavadgItAsamaNgalAcAraSlokapadDati:ACC
 Bagavadgovinda:ACC
 BagavadBakticandrikA:ACC
 BagavadBakticandrikollAsa:ACC
+BagavadBaktirasAmftasinDu:ACC
 BagavadBaktisidDAntasaMgraha:ACC
 Bagavadvastramantrapawala:ACC
 Bagavanta:ACC
@@ -4801,6 +4866,7 @@ Badantakambalaka:ACC
 BadantajYAnavarman:ACC
 BadantaDIranAga:ACC
 BadantaprajASAnti:ACC
+BadantaBAskara:ACC
 Badantaravigupta:ACC
 BadantavAsudeva:ACC
 BadrakAlIcintAmaRi:ACC
@@ -4843,6 +4909,7 @@ BAgavatAditantra:ACC
 BAgavatAnandagosvAmin:ACC
 BAgIraTIcampU:ACC
 BAwwacintAmaRi:ACC
+BAwwatantrarahasya:ACC
 BAwwaSabdenduSeKara:ACC
 BARqitAyana:ACC
 BARqIraBAzAvyAkaraRa:ACC
@@ -4854,6 +4921,7 @@ BAnumataliNgaSAstra:ACC
 BAyavaSAnti:ACC
 BAratacampU:ACC
 BAradvAjaSrAdDakARqavyAKyA:ACC
+BAruRqasAman:ACC
 BAruRqAdisAmAni:ACC
 BArgavacampU:ACC
 BArgavapaYcANga:ACC
@@ -4872,8 +4940,10 @@ BAvEraNkaritapadyawIkA:ACC
 BAzAkusumamaYjarI:ACC
 BAzAmaYjarI:ACC
 BAzyacandrikA:ACC
+BAsurAnanda:ACC
 BAsurAnandanATa:ACC
 BAskarakaRWa:ACC
+BAskarAnandanATa:ACC
 BikamBawwasUri:ACC
 BizagAnanda:ACC
 BImakalambaka:ACC
@@ -4959,6 +5029,7 @@ makarandodAharaRa:ACC
 makarasaMkrAntitiladAna:ACC
 makarasaMkrAntidAnaprayoga:ACC
 maNKa:ACC
+maNKaka:ACC
 maNKakoSa:ACC
 maNgala:ACC
 maNgalagirimAhAtmya:ACC
@@ -5017,6 +5088,7 @@ maRqanakavi:ACC
 maRqanakArikA:ACC
 maRqanamiSra:ACC
 maRqanamiSrasAhityarasapozin:ACC
+maRqanasUtraDAra:ACC
 maRqapakaraRa:ACC
 maRqapakartavyatApUjApadDati:ACC
 maRqapakuRqa:ACC
@@ -5076,7 +5148,9 @@ maDyasidDAntakOmudIvilAsa:ACC
 maDvatantracapewApradIpa:ACC
 maDvatantradUzaRa:ACC
 maDvatantramuKaBUzaRa:ACC
+maDvatantramuKamardana:ACC
 maDvamataKaRqana:ACC
+maDvamuKaBaNga:ACC
 maDvavedAnta:ACC
 maDvasidDAnta:ACC
 maDvasidDAntaBaYjana:ACC
@@ -5184,6 +5258,7 @@ mantrasaMDyA:ACC
 mantrasamuccaya:ACC
 mantrasADanaviDi:ACC
 mantrasAra:ACC
+mantrasArapadDati:ACC
 mantrasArasaMgraha:ACC
 mantrasArasamuccaya:ACC
 mantrasArodDAra:ACC
@@ -5246,6 +5321,7 @@ mallAripaYcANga:ACC
 mallAriBujaNga:ACC
 mallAriBujaNgAzwaka:ACC
 mallArIKaRqa:ACC
+mallikArjunayatIndra:ACC
 mahanaratnaniGaRwu:ACC
 mahantayogirAjarAjapurI:ACC
 mahAkapilapaYcarAtra:ACC
@@ -5303,7 +5379,7 @@ mahAyajYAHpaYca:ACC
 mahAyogapaYcaratneASvalAyanopayogyADAnaprakaraRam:ACC
 mahAraTamaYjarI:ACC
 mahArAjaniGaRwu:ACC
-mahArAjaSyAmasAhfSaNkara:ACC
+mahArAjaSyAmasAhSaNkara:ACC
 mahArAtricaRqikAviDAna:ACC
 mahArRavatantra:ACC
 mahArTamaYjarI:ACC
@@ -5335,6 +5411,7 @@ mahAsaMmohanatantra:ACC
 mahAsidDAnta:ACC
 mahAsundarItantra:ACC
 mahimataraNgawIkA:ACC
+mahimanBawwa:ACC
 mahizamardinItantra:ACC
 mahizIdAnamantra:ACC
 mahIpatipaRqita:ACC
@@ -5394,13 +5471,16 @@ mADavacampU:ACC
 mADavatarkasidDAnta:ACC
 mADavanandana:ACC
 mADavapaRqita:ACC
+mADavayatIndra:ACC
 mADavasidDAnta:ACC
 mADavAnanda:ACC
 mADavAnandakavi:ACC
 mADavAnalakAmakandalAkaTA:ACC
 mADavISAnti:ACC
+mADavendra:ACC
 mADavendrapurI:ACC
 mADuryakAdambinI:ACC
+mADyaMdinIyavedapariBAzANkasUtrARi:ACC
 mADyAhnikamantra:ACC
 mAnatantavya:ACC
 mAnamaYjarI:ACC
@@ -5457,6 +5537,7 @@ miSrasAnanda:ACC
 mInAkzIpaYcaratna:ACC
 mImAMsAkusumAYjali:ACC
 mImAMsAtattvacandrikA:ACC
+mImAMsAtantravArtika:ACC
 mImAMsAtantravArttika:ACC
 mImAMsAmakaranda:ACC
 mImAMsAmaRqana:ACC
@@ -5522,7 +5603,6 @@ muzwipraSnacintana:ACC
 muhUrtakaRWABaraRa:ACC
 muhUrtakalIndra:ACC
 muhUrtakalpadrumIyasaMkrAntisaMjYakusuma:ACC
-muhUrtakalpadrumoyasaMkrAntisaMjYakusuma:ACC
 muhUrtagranTa:ACC
 muhUrtacandrakalA:ACC
 muhUrtacintAmaRi:ACC
@@ -5588,6 +5668,7 @@ mokzakARqa:ACC
 mokzaKaRqa:ACC
 mokzalakzmIsAmrAjyatantra:ACC
 modamaYjarIguRaleSamAtrasUcakAzwaka:ACC
+modamaYjarIguRaleSasUcakadaSaka:ACC
 mohanacandra:ACC
 mohanacandravAcaspati:ACC
 mohanapaRqita:ACC
@@ -5671,13 +5752,14 @@ yamalajananaSAnti:ACC
 yamalaSAnti:ACC
 yamalAdijananaSAntisUtrARi:ACC
 yamaSAnti:ACC
+yaSavantadeva:ACC
 yaSavantaBAskara:ACC
 yaSavantasiMha:ACC
 yaSaScandikA:ACC
 yaSasvinkavi:ACC
 yaSomaNgalastotra:ACC
 yaSvanta:ACC
-yAcapranDa:ACC
+yAcaprabanDa:ACC
 yAjYavalkIyakARqa:ACC
 yAjYikAnanta:ACC
 yAjYIyamantrawIkA:ACC
@@ -5804,6 +5886,7 @@ ratnapaYcaka:ACC
 ratnapradIpaniGaRwu:ACC
 ratnamaYjarI:ACC
 ratnamaYjarIguRaleSamAtrasUcakAzwaka:ACC
+ratnamaYjarIguRaleSasUcakadaSaka:ACC
 ratnamaRqana:ACC
 ratnamaRqanagaRi:ACC
 ratnamAlIyapuRqroka:ACC
@@ -5872,6 +5955,7 @@ rasAyanataraNgiRI:ACC
 rasikacandrikA:ACC
 rasikaraYjana:ACC
 rasikaraYjinI:ACC
+rasikAnandagosvAmin:ACC
 rasikendradeva:ACC
 rasendra:ACC
 rasendrakalpadruma:ACC
@@ -6154,6 +6238,7 @@ rukmiRIcampU:ACC
 rudatIpaRqita:ACC
 rudantIkalpa:ACC
 rudrafNmantraDyAna:ACC
+rudrakavIndra:ACC
 rudracaRqikA:ACC
 rudracaRqI:ACC
 rudracandradeva:ACC
@@ -6240,6 +6325,8 @@ laGupaRqita:ACC
 laGupaRqitIya:ACC
 laGubinduSeKara:ACC
 laGumaYjUzA:ACC
+laGuvajrawaNka:ACC
+laGuvEyAkaraRasidDAntaBUzaRa:ACC
 laGusidDAntakOmudI:ACC
 laGusidDAntacandrikA:ACC
 laGusOndaryalaharI:ACC
@@ -6309,6 +6396,7 @@ liNgavAda:ACC
 liNgaviDi:ACC
 liNgaviSezaRa:ACC
 liNgaviSezaviDi:ACC
+liNgaviSezavftti:ACC
 liNgavftti:ACC
 liNgaSAstra:ACC
 liNgastava:ACC
@@ -6329,6 +6417,7 @@ liNgopaDAnavAdArTa:ACC
 liNgopanizad:ACC
 liNgopahitalENgikaBAnanirAsarahasya:ACC
 liNgopahitalENgikaBAnavicAra:ACC
+liNgopahitalENgikaBAvarahasya:ACC
 liNgopahitalENgikavAdArTa:ACC
 limbajApUjApadDati:ACC
 limbajAsahasranAman:ACC
@@ -6340,7 +6429,7 @@ leKAramBa:ACC
 lehacintAmaRi:ACC
 lENgikaBAvavAda:ACC
 lENgikavAda:ACC
-lokapradopAnvayacandrikAnidAna:ACC
+lokapradIpAnvayacandrikAnidAna:ACC
 lokasaMvyavahAranAmakANka:ACC
 lokAcAryasidDAnta:ACC
 lokAnanda:ACC
@@ -6432,6 +6521,7 @@ vasantotsavacarita:ACC
 vasizWatantra:ACC
 vasizWapaYcarAtreduzwajalASayapratizWAviDiH:ACC
 vasizWaliNgapurARa:ACC
+vasizWalENgapurARa:ACC
 vasizWasidDAnta:ACC
 vasunanda:ACC
 vasumaNgalA:ACC
@@ -6459,6 +6549,7 @@ vAYCAnATIya:ACC
 vAYCAnATIyasUtra:ACC
 vAYCeSa:ACC
 vAYCeSvara:ACC
+vAYCeSvarakavi:ACC
 vAYCeSvaramAhAtmya:ACC
 vAYCeSvarahoSanikarRAwaka:ACC
 vAYCodDAra:ACC
@@ -6504,6 +6595,7 @@ vAsantikA:ACC
 vAsantikApariRaya:ACC
 vAsantIviveka:ACC
 vAsizWayogakARqa:ACC
+vAsizWalENgapurARa:ACC
 vAsizWalENgopapurARa:ACC
 vAsizWISAnti:ACC
 vAsudevapaRqita:ACC
@@ -6597,6 +6689,7 @@ vipaYcikA:ACC
 viparItapratyaNgirA:ACC
 vibuDakaRWaBUzaRa:ACC
 vibuDaraYjanI:ACC
+vibuDendraAcArya:ACC
 viBAnanda:ACC
 viBUtiDAraRamantra:ACC
 vimalatantra:ACC
@@ -6742,6 +6835,7 @@ vIraSEvasidDAntaSiKAmaRi:ACC
 vIraSEvAnandacandrikA:ACC
 vIrasiMhaSivendrapUjAkArikA:ACC
 vIrasvAminBawwa:ACC
+vIrAnanda:ACC
 vIreSvarapaRqita:ACC
 vIreSvarAnanda:ACC
 vfkzAdivEkftaSAnti:ACC
@@ -6818,6 +6912,7 @@ veNkawAcaleSvaramaNgalASAsana:ACC
 veNkawAcAryavAdArTa:ACC
 veNkawAdrinATa:ACC
 veNkawAdrinATIyagrahatantra:ACC
+veNkawAdrinAyaka:ACC
 veNkawAdriBawwa:ACC
 veNkawAdrimAhAtmya:ACC
 veNkawAdriyajvan:ACC
@@ -6875,6 +6970,7 @@ vedAnta:ACC
 vedAntakataka:ACC
 vedAntakaTAratna:ACC
 vedAntakalpataru:ACC
+vedAntakalpataruparimala:ACC
 vedAntakalpataruparimalaKaRqana:ACC
 vedAntakalpatarumaYjarI:ACC
 vedAntakalpadruma:ACC
@@ -6938,6 +7034,7 @@ vedAntavAdArTa:ACC
 vedAntavAdAvali:ACC
 vedAntavArttika:ACC
 vedAntavijaya:ACC
+vedAntavijYAnanOkA:ACC
 vedAntavijYAnOkA:ACC
 vedAntavidyAvijaya:ACC
 vedAntavidyAsAgara:ACC
@@ -6999,12 +7096,15 @@ vedAntAcAryavijaya:ACC
 vedAntAcAryasaptati:ACC
 vedAntADikaraRacintAmaRi:ACC
 vedAntADikaraRamAlA:ACC
+vedAntADikaraRamAlASArIrakADikaraRanyAyamAlA:ACC
 vedAntAmfta:ACC
 vedAntAmftacidratnacazaka:ACC
 vedAntArTaprakASa:ACC
+vedAntArTaviveka:ACC
 vedAntArTavivecanamahABAzya:ACC
 vedAntArTasaMgraha:ACC
 vedAntArTasArasaMgraha:ACC
+vedAntArya:ACC
 vedAntAloka:ACC
 vedAntopadeSa:ACC
 vedAntopanizad:ACC
@@ -7119,6 +7219,7 @@ vyAptipaYcakawIkA:ACC
 vyAptipaYcakarahasya:ACC
 vyAvahArikatvaKaRqana:ACC
 vyAvahArikatvaKaRqanasAra:ACC
+vyAsatIrTabindu:ACC
 vyAsaSukaramBAsaMvAda:ACC
 vyAsasadAnandajI:ACC
 vyAsasidDAnta:ACC
@@ -7228,7 +7329,6 @@ SaNKasmfti:ACC
 SaNKodDAramAhAtmya:ACC
 SaNKodDArevajreSvarImAhAtmyam:ACC
 SaNKyacakraDAraRavAda:ACC
-SaRWakaRWamaRiCalarIya:ACC
 SatakowiKaRqana:ACC
 SatakowimaRqana:ACC
 SatacaRqIpadDati:ACC
@@ -7253,6 +7353,7 @@ SatAnandasaMhitAyAMyakziRIkavacam:ACC
 SatrumitropaSAnti:ACC
 SaniSAnti:ACC
 SabdakaRWamaRikA:ACC
+SabdakaRWamaRiCalarIya:ACC
 SabdaKaRqa:ACC
 SabdaKaRqavAdArTa:ACC
 SabdacandikA:ACC
@@ -7321,9 +7422,9 @@ SAkaniGaRwu:ACC
 SAkuntalopAKyAna:ACC
 SAktasidDAnta:ACC
 SAktAnandataraNgiRI:ACC
-SAktAnandataraNginI:ACC
 SANkarabrAhmaRa:ACC
 SANkarIratnamAlA:ACC
+SANKamitri:ACC
 SANKAyana:ACC
 SANKAyanagfhyasaMskArapadDati:ACC
 SANKAyanagrahaSAnti:ACC
@@ -7334,7 +7435,6 @@ SANKAyanAraRyaka:ACC
 SANKAyanAraRyakopanizad:ACC
 SANKAyanAhnika:ACC
 SANKAyanAhnikadIpikA:ACC
-SANKyamitri:ACC
 SARqilya:ACC
 SARqilyagfhya:ACC
 SARqilyatattvadIpikA:ACC
@@ -7385,6 +7485,7 @@ SAntiBAzya:ACC
 SAntimantra:ACC
 SAntimayUKa:ACC
 SAntiratna:ACC
+SAntiratnAkara:ACC
 SAntirasa:ACC
 SAntivAda:ACC
 SAntiviDAna:ACC
@@ -7437,8 +7538,10 @@ SArNgaDarIya:ACC
 SArNgapARi:ACC
 SArNgapARistotra:ACC
 SArNgIya:ACC
+SArNgIyavivAhapawala:ACC
 SAlaNkAyanasmfti:ACC
 SAlaNkAyanin:ACC
+SAlAsTapaRqitavrAtadattottarARAMcasaMgrahaH:ACC
 SASvatAnanda:ACC
 SASvatendrasarasvatI:ACC
 SAstrasidDAntaleSasaMgraha:ACC
@@ -7451,9 +7554,11 @@ SikzApaYcaka:ACC
 SikzApantrARi:ACC
 SiKaRqIvedAntasAra:ACC
 SiNgaDaraRISa:ACC
+SiNgaDaraRIsena:ACC
 SiNgaBawwIya:ACC
 SiNgaBUpAla:ACC
 SiNgaya:ACC
+SiNgarAja:ACC
 SiNgABawwa:ACC
 SiNGaRadeva:ACC
 SitikaRWa:ACC
@@ -7723,6 +7828,7 @@ SravaRAnandinI:ACC
 SrAdDakARqa:ACC
 SrAdDakARqasaMgraha:ACC
 SrAdDaKaRqa:ACC
+SrAdDaKaRqaH:ACC
 SrAdDacandrikA:ACC
 SrAdDacintAmaRi:ACC
 SrAdDanavakaRqikAsUtra:ACC
@@ -7754,6 +7860,7 @@ SrIkaRWaSaMBu:ACC
 SrIkaRWaSarman:ACC
 SrIkaRWaSivaAcArya:ACC
 SrIkaRWastava:ACC
+SrIkaRWI:ACC
 SrIkaRWIyasaMhitA:ACC
 SrIkAnta:ACC
 SrIkAntadAsa:ACC
@@ -7776,6 +7883,7 @@ SrInivAsakavacAntastotrARi:ACC
 SrInivAsacampU:ACC
 SrInivAsabrahmatantraparakAlasvAmyazwottaraSata:ACC
 SrInivAsamunipaYcASat:ACC
+SrInivAsavilAsacampU:ACC
 SrInivAsavedAntAcArya:ACC
 SrIpatigovinda:ACC
 SrIpatigranTa:ACC
@@ -7879,6 +7987,7 @@ zoqaSamaYjarikA:ACC
 zoqaSAkzarImantra:ACC
 zoqaSAditantra:ACC
 zoqaSItripurasundarI:ACC
+zoqaSIpaYcANga:ACC
 zoqaSopaYcANga:ACC
 saMvAdacintAmaRi:ACC
 saMvAdasundara:ACC
@@ -8192,6 +8301,7 @@ sahasracaRqIviDAna:ACC
 sahasracaRqIviDi:ACC
 sahasracaRqISatacaRqIviDAna:ACC
 sahasracaRqyAdiprayogapadDati:ACC
+sahasracaRqyAdiviDi:ACC
 sahasranAmapaYcANga:ACC
 sahfdayAnanda:ACC
 sahyAdriKaRqa:ACC
@@ -8201,6 +8311,7 @@ sANkaryaKaRqana:ACC
 sAMkaryajAtibADakatvaKaRqana:ACC
 sANkaryavAda:ACC
 sAMKyacandrikA:ACC
+sAMKyatattvacandrikA:ACC
 sAMKyAyanatantra:ACC
 sANgaRa:ACC
 sANgasena:ACC
@@ -8289,6 +8400,7 @@ sAvitrIpaYjara:ACC
 sAhasANka:ACC
 sAhasANkacarita:ACC
 sAhityakaRwakodDAra:ACC
+sAhityagranTa:ACC
 sAhityacandrikA:ACC
 sAhityacintAmaRi:ACC
 sAhityataraNgiRI:ACC
@@ -8604,6 +8716,7 @@ sUryATarvANgirasopanizad:ACC
 sUryAdigrahaPalakuRqalI:ACC
 sUryAdipaYcAyatanapratizWA:ACC
 sUryAdipaYcAyatanapratizWApadDati:ACC
+sUryAruRIyakarmavipAkagranTa:ACC
 sUryodayanibanDa:ACC
 sUryopasTAnamantra:ACC
 sfzwiprasaNga:ACC
@@ -8844,6 +8957,7 @@ haripaYcaviMSatikA:ACC
 haripaYcAyuDastotra:ACC
 haripaRqita:ACC
 hariBaktitaraNgiRI:ACC
+hariBaktimaYjarI:ACC
 hariBaktirasAmftasinDu:ACC
 hariBaktirasAmftasinDubindu:ACC
 harimaNgalagIta:ACC
@@ -8907,6 +9021,6 @@ homasidDAnta:ACC
 homANganirUpaRa:ACC
 horAkandarpajAtaka:ACC
 horAmakaranda:ACC
-horAzawvaYcASikA:ACC
+horAzawpaYcASikA:ACC
 hORqinabAlaKilya:ACC
 hOtramaYjarI:ACC

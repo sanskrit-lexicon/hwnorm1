@@ -3,6 +3,7 @@ ajitaMjaya:BHS
 awavIsaMBavA:BHS
 aDyASayasaMcodanasUtra:BHS
 anantabalaviGuzwaninAditaSrIsaMBavamati:BHS
+anantaraSmiDarmaDAtusamalaMkftaDarmarAja:BHS
 anAvilasaMkalpa:BHS
 anupasaMpanna:BHS
 anusaMjYapti:BHS
@@ -28,6 +29,7 @@ aBisaMpravarzaRatA:BHS
 aBisaMprasTita:BHS
 aBisaMprArTayate:BHS
 aBisaMbudDana:BHS
+aBisaMbuDyate:BHS
 aBisaMboDa:BHS
 aBisaMboDana:BHS
 aBisaMboDi:BHS
@@ -110,6 +112,7 @@ upasaMpannaka:BHS
 upasaMpAdana:BHS
 upasaMpAdayati:BHS
 upasaMBAra:BHS
+upAligaNgapAlAnAMjAtakaM:BHS
 UrDvasaMDi:BHS
 evaMkara:BHS
 evaMdarSana:BHS
@@ -120,6 +123,7 @@ kaqiMtala:BHS
 kaTaMkaTA:BHS
 kaTaMkaTin:BHS
 kaTaMkara:BHS
+kamaladalavimalanakzatrarAjasaMkusumitABijYa:BHS
 kAmaMgama:BHS
 kAmaMdada:BHS
 kAyakalisaMpramaTana:BHS
@@ -155,6 +159,7 @@ cittaDArAbudDisaMkusumitAByudgata:BHS
 jagatIMDara:BHS
 jawiMDara:BHS
 jayaMgama:BHS
+jalaDaragarjitaGozasusvaranakzatrarAjasaMkusumitABijYa:BHS
 jAyAMpatika:BHS
 jYAnasaMBArodgata:BHS
 jyotiMDara:BHS
@@ -178,11 +183,13 @@ dviruttarapadasaMDilipi:BHS
 DanaMjayasUtra:BHS
 DaraRiMDara:BHS
 DaraRIMDara:BHS
+DarmajYAnasaMBavasamantapratiBAsagarBa:BHS
 DarmaDAtvarcivErocanasaMBavamati:BHS
 DarmaMdadA:BHS
 DarmasaMgIti:BHS
 DarmasamudrasaMBavaruta:BHS
 DarmArciHsaMtejorAja:BHS
+DAraRImuKasarvajagatpraRiDisaMDAraRagarBa:BHS
 DutaMguRa:BHS
 nakzatrarAjasaMkusumitABijYa:BHS
 naraMpravAha:BHS
@@ -257,6 +264,8 @@ mahiMDara:BHS
 meGasaMcodana:BHS
 meGasaMBava:BHS
 merususaMBava:BHS
+yaMKalu:BHS
+yaMca:BHS
 yAvaddaSottarapadasaMDilipi:BHS
 yugaMDara:BHS
 raRaMjaha:BHS
@@ -287,6 +296,7 @@ vicitrasaMkrama:BHS
 vicitrAlaMkArasvara:BHS
 vidyAcaraRasaMpanna:BHS
 vipulaDarmADimuktisaMBavateja:BHS
+vipulADimuktisaMBavatejas:BHS
 viBUtaMgamA:BHS
 viBUzitAlaMkArA:BHS
 vimalasaMBavapraBA:BHS
@@ -436,7 +446,7 @@ saMjanaka:BHS
 saMjanayitar:BHS
 saMjaya:BHS
 saMjayantI:BHS
-saMjayin:BHS
+saMjayinvErawIputra:BHS
 saMjAna:BHS
 saMjAnayati:BHS
 saMjAnAti:BHS
@@ -670,7 +680,9 @@ samyaksaMboDi:BHS
 sarvaguRasaMcayagata:BHS
 sarvaguRAlaMkAravyUha:BHS
 sarvaMjaya:BHS
+sarvataTAgatavikurvitapratiBAsaDvajamaRirAjajAlasaMCAditacUqa:BHS
 sarvataTAgatasaMtozaRI:BHS
+sarvataTAgatasiMhAsanasaMpratizWitamaRimakuwa:BHS
 sarvaDarmaBAvanAramBasaMBavateja:BHS
 sarvaDarmavEpulyasaMgrahasUtra:BHS
 sarvanagararakzAsaMBavatejaHSrI:BHS
@@ -683,10 +695,13 @@ sarvarutasaMgrahaRIlipi:BHS
 sarvarUpasaMdarSana:BHS
 sarvarUpasaMdarSanA:BHS
 sarvaroDaviroDasaMpraSamana:BHS
+sarvavizayAvaBAsAlaMkArapratiBAnadarSanagarBa:BHS
 sarvavEdalyasaMgraha:BHS
 sarvavyUharatisvaBAvanayasaMdarSana:BHS
+sarvavyUhAlaMkArapratiBAsasaMdarSanagarBa:BHS
 sarvasaMjYA:BHS
 sarvasArasaMgrahaRI:BHS
+sarvAkASatalAsaMBedavijYaptimaRiratnaviBUzitacUqa:BHS
 sahaMpati:BHS
 sahAMpati:BHS
 sahAMpatIka:BHS

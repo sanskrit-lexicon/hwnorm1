@@ -393,7 +393,6 @@ apratidandva:YAT
 apratidandvatA:YAT
 apralamba:YAT
 apraSAnta:YAT
-abadraNka:YAT
 abanDu:YAT
 abanDura:YAT
 abanDya:YAT
@@ -583,6 +582,7 @@ avaguRWikA:YAT
 avaguRWita:YAT
 avaguRqita:YAT
 avawaNka:YAT
+avadraNka:YAT
 avaniNgata:YAT
 avanimaRqala:YAT
 avanti:YAT
@@ -1142,7 +1142,6 @@ fzijANgala:YAT
 fzijANgalikI:YAT
 fzyaganDA:YAT
 fzyaSfNga:YAT
-xYc:YAT
 ekakuRqala:YAT
 ekapiNga:YAT
 ekapiNgala:YAT
@@ -1169,7 +1168,6 @@ eraRqaka:YAT
 eraRqapatrikA:YAT
 eraRqaPalA:YAT
 elaNga:YAT
-evambiDa:YAT
 evamBUta:YAT
 EkeNguda:YAT
 ENguda:YAT
@@ -1424,6 +1422,7 @@ karaRqin:YAT
 karamba:YAT
 karambita:YAT
 karamBa:YAT
+karAmbuka:YAT
 karAlamba:YAT
 karAlambana:YAT
 karikumBa:YAT
@@ -1753,6 +1752,7 @@ kudraNga:YAT
 kunta:YAT
 kuntala:YAT
 kuntalikA:YAT
+kunT:YAT
 kunTu:YAT
 kunda:YAT
 kundama:YAT
@@ -3228,7 +3228,7 @@ dfmBU:YAT
 dfSAkANkzya:YAT
 dfzwAnta:YAT
 dfzwibanDu:YAT
-debakInandana:YAT
+devakInandana:YAT
 devakuRqa:YAT
 devagAnDArI:YAT
 devacCanda:YAT
@@ -5022,6 +5022,7 @@ luRWI:YAT
 luRqI:YAT
 luptapiRqodakakriya:YAT
 lumpatA:YAT
+lfYc:YAT
 leKyaprasaNga:YAT
 lokabAnDava:YAT
 lokaraYjana:YAT
@@ -6510,6 +6511,7 @@ stamBakin:YAT
 stamBana:YAT
 stamBita:YAT
 stimBi:YAT
+stumB:YAT
 stracCanda:YAT
 strayaNkfta:YAT
 strInibanDana:YAT

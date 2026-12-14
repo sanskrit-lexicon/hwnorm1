@@ -211,8 +211,8 @@ acinmudrikAQya:PD
 acirakzuRRa:PD
 acirasamunmfzwa:PD
 acirAvasanna:PD
-acirotasanna:PD
 acirotpannakevala:PD
+acirotsanna:PD
 aciropapanna:PD
 acCanna:PD
 acCannakutUhalA:PD
@@ -317,7 +317,7 @@ ajanmarkza:PD
 ajanmasaMKyAka:PD
 ajanmA:PD
 ajalomnI:PD
-ajahannItIvarman:PD
+ajahannItivarman:PD
 ajahanmajjanonmajjanA:PD
 ajAtalomnI:PD
 ajinaKinna:PD
@@ -377,7 +377,6 @@ aRRAdIkzita:PD
 aRRiga:PD
 aRnimittaka:PD
 aRnirUpita:PD
-aRnivizwa:PD
 aRmaRaMguru:PD
 ataHSabdAvacCinna:PD
 atattvaparANmuKatva:PD
@@ -873,7 +872,7 @@ anavacCinnavizayatva:PD
 anavacCinnaSudDacEtanya:PD
 anavacCinnasattA:PD
 anavacCinnasattAkatva:PD
-anavacCinnasadDAva:PD
+anavacCinnasadBAva:PD
 anavacCinnasaMpradAya:PD
 anavacCinnasaMbanDa:PD
 anavacCinnasuKa:PD
@@ -1121,8 +1120,8 @@ anutpannapuroqASa:PD
 anutpannaprajA:PD
 anutpannapraRayA:PD
 anutpannapratyaya:PD
-anutpannapraDavaMsin:PD
 anutpannapraDAnAntara:PD
+anutpannapraDvaMsin:PD
 anutpannapraDvasta:PD
 anutpannapralInatva:PD
 anutpannabADaka:PD
@@ -1178,14 +1177,15 @@ anunna:PD
 anunnaqa:PD
 anunnata:PD
 anunnatakukzitA:PD
+anunnatagAtra:PD
 anunnatam:PD
 anunnatavIrya:PD
+anunnataSirAsanDi:PD
 anunnataskanDatA:PD
 anunnatAnata:PD
 anunnati:PD
 anunnatimat:PD
 anunnatiyuj:PD
-anunnantagAtra:PD
 anunnamana:PD
 anunnayamAnukArA:PD
 anunnahanatA:PD
@@ -1308,7 +1308,7 @@ anumAsaBinna:PD
 anumititvaBinna:PD
 anumitipramAyogavyavacCinna:PD
 anumitiBinnatva:PD
-anumitEkadeSanizapanna:PD
+anumitEkadeSanizpanna:PD
 anumityAdivfttyavacCinna:PD
 anumnA:PD
 anuyAnajanman:PD
@@ -1401,7 +1401,7 @@ anekajanmasaMtati:PD
 anekajanmasaMtAna:PD
 anekajanmasaMBava:PD
 anekajanmasaMBUti:PD
-anekajanmasahastra:PD
+anekajanmasahasra:PD
 anekajanmasAhasrI:PD
 anekajanmasidDa:PD
 anekajanmasevA:PD
@@ -1516,6 +1516,7 @@ anDakArapraticCanna:PD
 anDakAraBinna:PD
 anDakArasamAcCannA:PD
 anDakArAnutpannatva:PD
+anDakAritadiNmuKa:PD
 anDakAritAzwadiNmuKa:PD
 anDakArotpannAloka:PD
 anDatamasaklinna:PD
@@ -2060,7 +2061,7 @@ annamada:PD
 annamaDya:PD
 annamaDyatas:PD
 annamaya:PD
-annamayakakzatya:PD
+annamayakakzatva:PD
 annamayakoSa:PD
 annamayatatpraveSa:PD
 annamayatas:PD
@@ -2402,7 +2403,6 @@ annahomaSeza:PD
 annA:PD
 annAMSa:PD
 annAkANkzA:PD
-annAkApati:PD
 annAkArapariRata:PD
 annAkAla:PD
 annAktaBAjana:PD
@@ -2529,7 +2529,6 @@ annAdyakAmAvezwi:PD
 annAdyacetana:PD
 annAdyaja:PD
 annAdyadAna:PD
-annAdyadivizaya:PD
 annAdyaDanavat:PD
 annAdyaDizWAtf:PD
 annAdyanumita:PD
@@ -2558,6 +2557,7 @@ annAdyasaMBava:PD
 annAdyasADana:PD
 annAdyAkramaRa:PD
 annAdyAgAna:PD
+annAdyAdivizaya:PD
 annAdyAdyarTa:PD
 annAdyADAra:PD
 annAdyADikya:PD
@@ -2693,6 +2693,7 @@ annAhuticatuzwaya:PD
 annAhutitraya:PD
 annikA:PD
 annikAnATa:PD
+annikApati:PD
 annikAputra:PD
 annikAprematantu:PD
 annikAyAcanAkfta:PD
@@ -2727,7 +2728,7 @@ annopacita:PD
 annopajIvin:PD
 annopayoga:PD
 annopayogajanita:PD
-annopayoganimita:PD
+annopayoganimitta:PD
 annopazwamBaka:PD
 annopastamBita:PD
 annopahArecCA:PD
@@ -2737,6 +2738,7 @@ annOzaDatfRAdi:PD
 annOzaDasevana:PD
 annOzaDi:PD
 anmakoRqa:PD
+anyakarmaparANmuKI:PD
 anyagatAnnakaraRatva:PD
 anyajanmakalaNkitA:PD
 anyajanmakfta:PD
@@ -2770,6 +2772,7 @@ anyadiNmuKa:PD
 anyadIyaputrajanman:PD
 anyadeSAvacCinna:PD
 anyaDarmAvacCinna:PD
+anyanAyikAparANmuKa:PD
 anyaparANmuKa:PD
 anyaparicCinna:PD
 anyapuruzotpanna:PD

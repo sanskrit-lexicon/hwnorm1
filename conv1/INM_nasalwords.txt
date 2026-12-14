@@ -1,6 +1,6 @@
 akampana:INM
 aGaRwa:INM
-aGaRwin:INM
+aGaRwaGaRwin:INM
 aNkfti:INM
 aNga:INM
 aNgaka:INM
@@ -348,6 +348,7 @@ kuRqodara:INM
 kuntala:INM
 kunti:INM
 kuntikanyA:INM
+kuntinandana:INM
 kuntiBoja:INM
 kuntiBojajA:INM
 kuntiBojasutA:INM
@@ -359,7 +360,6 @@ kuntirAjAtmajA:INM
 kuntivarDana:INM
 kuntisutA:INM
 kuntI:INM
-kuntInandana:INM
 kuntIputra:INM
 kuntImAtf:INM
 kuntIvivAha:INM
@@ -641,6 +641,7 @@ jitendriya:INM
 jfmBaka:INM
 jfmBikA:INM
 jfmBita:INM
+qimBaka:INM
 taNgana:INM
 taRqi:INM
 taRqUlikASrama:INM
@@ -717,7 +718,6 @@ diganta:INM
 diRqika:INM
 ditijAntaka:INM
 ditinandana:INM
-dimBaka:INM
 dunduBi:INM
 dunduBisvAna:INM
 dunduBI:INM
@@ -1208,7 +1208,7 @@ valgujaNGa:INM
 vasanta:INM
 vasucandra:INM
 vasunandinI:INM
-vasunDa:INM
+vasunDarA:INM
 vasusamBava:INM
 vahninandana:INM
 vAgindra:INM
@@ -1540,7 +1540,7 @@ skandaSakrasamAgama:INM
 skandAkza:INM
 skandApasmara:INM
 skandotpatti:INM
-skandoPyAna:INM
+skandopAKyAna:INM
 skanDa:INM
 skanDarAja:INM
 skanDaviSAKa:INM

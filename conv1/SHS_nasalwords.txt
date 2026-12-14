@@ -140,7 +140,6 @@ acintatA:SHS
 acintA:SHS
 acintita:SHS
 acintya:SHS
-acciNgawa:SHS
 ajaganDA:SHS
 ajaganDikA:SHS
 ajaganDinI:SHS
@@ -174,7 +173,7 @@ aYjizWa:SHS
 aYjIra:SHS
 aRqa:SHS
 aRqaka:SHS
-aRqakowarapuzpA:SHS
+aRqakowarapuzpI:SHS
 aRqakoSa:SHS
 aRqakoza:SHS
 aRqakozaka:SHS
@@ -378,7 +377,6 @@ anduka:SHS
 andU:SHS
 andUka:SHS
 andola:SHS
-andra:SHS
 anDa:SHS
 anDaka:SHS
 anDakaripu:SHS
@@ -398,11 +396,11 @@ anDIkfta:SHS
 anDIBUta:SHS
 anDu:SHS
 anDula:SHS
+anDra:SHS
 annaganDi:SHS
 anvaYc:SHS
 apaHsAnta:SHS
 apakalaNka:SHS
-apaNkta:SHS
 apaYcIkfta:SHS
 apawAntara:SHS
 apaRqita:SHS
@@ -410,11 +408,13 @@ apatantraka:SHS
 apadAntara:SHS
 aparaYca:SHS
 apaSaNka:SHS
+apANkta:SHS
 apANkteya:SHS
 apANktyopahata:SHS
 apANga:SHS
 apANgaka:SHS
 apANgadarSana:SHS
+apAYc:SHS
 apAmpati:SHS
 apAmpitta:SHS
 apAsaNga:SHS
@@ -464,7 +464,7 @@ aByavaskanda:SHS
 aByAkANkzita:SHS
 aByAnta:SHS
 aBraNkaza:SHS
-aBramAtaNka:SHS
+aBramAtaNga:SHS
 aBrAnta:SHS
 aBrAnti:SHS
 amaNgala:SHS
@@ -575,7 +575,7 @@ ardDagaNgA:SHS
 ardDacandra:SHS
 ardDacandrAkAra:SHS
 ardDacandrAkfti:SHS
-ardDAMNga:SHS
+ardDANga:SHS
 ardDendu:SHS
 arhanta:SHS
 alakanandA:SHS
@@ -617,7 +617,7 @@ avaguRWikA:SHS
 avaguRWita:SHS
 avaguRqita:SHS
 avawaNka:SHS
-avadraNka:SHS
+avadraNga:SHS
 avanti:SHS
 avantisoma:SHS
 avantI:SHS
@@ -636,6 +636,7 @@ avazwamBana:SHS
 avaskanda:SHS
 avaskandana:SHS
 avaskandita:SHS
+avAYc:SHS
 avAntara:SHS
 avikrAnta:SHS
 aviklAnta:SHS
@@ -672,9 +673,9 @@ azwANganaya:SHS
 azwANgapAta:SHS
 azwANgapraRAma:SHS
 azwANgArGya:SHS
-asaNkamuka:SHS
 asaNkalpa:SHS
 asaNkalpita:SHS
+asaNkasuka:SHS
 asaNkIrRa:SHS
 asaNkula:SHS
 asaNketa:SHS
@@ -779,7 +780,7 @@ AYjineya:SHS
 Aqambara:SHS
 Aqambarin:SHS
 AQyaNkaraRa:SHS
-AQyamBaviRu:SHS
+AQyamBavizRu:SHS
 AQyamBAvuka:SHS
 ARqa:SHS
 ARqIra:SHS
@@ -836,7 +837,6 @@ Amantrita:SHS
 AmaraRAntika:SHS
 Ambikeya:SHS
 AmBasika:SHS
-AranDa:SHS
 AramBa:SHS
 AryyaliNgin:SHS
 Alamba:SHS
@@ -869,6 +869,7 @@ Asanda:SHS
 Askandana:SHS
 Askandita:SHS
 Askanditaka:SHS
+Aspandana:SHS
 AsyalANgala:SHS
 AsvAnta:SHS
 AhArasamBava:SHS
@@ -890,7 +891,6 @@ iRyInTa:SHS
 iRvIndu:SHS
 itTamBUta:SHS
 idAnIntana:SHS
-iDmapravaYcana:SHS
 indaMvara:SHS
 indindira:SHS
 indirA:SHS
@@ -944,8 +944,8 @@ indraBezaja:SHS
 indramahakAmuka:SHS
 indramUla:SHS
 indrayava:SHS
-indralaptaka:SHS
 indralupta:SHS
+indraluptaka:SHS
 indraloka:SHS
 indralokeSa:SHS
 indravAruRikA:SHS
@@ -1000,6 +1000,7 @@ ugrampaSya:SHS
 uNkuRa:SHS
 uccaRqa:SHS
 uccandra:SHS
+ucciNgawa:SHS
 ucCiNGana:SHS
 ucCilInDra:SHS
 ucCfNKala:SHS
@@ -1011,17 +1012,14 @@ uYCana:SHS
 uYCavftti:SHS
 uYCaSila:SHS
 uYCaSIla:SHS
-uYJa:SHS
-uYJita:SHS
-uYJitf:SHS
 uqumbara:SHS
 uqumbaraparRI:SHS
 uRqeraka:SHS
 uRqerakasraj:SHS
-utkaYcitA:SHS
 utkaRWA:SHS
 utkaRWita:SHS
 utkanDaram:SHS
+utkuYcitA:SHS
 utkrAnta:SHS
 utkrAntin:SHS
 uttamANga:SHS
@@ -1044,13 +1042,14 @@ utsaNgin:SHS
 utsAhasampanna:SHS
 udakumBa:SHS
 udakodaYcana:SHS
+udaYc:SHS
 udaYcana:SHS
 udaYcita:SHS
 udaRqapAla:SHS
 udanta:SHS
 udantaka:SHS
 udantikA:SHS
-udanTama:SHS
+udamanTa:SHS
 udaragranTi:SHS
 udaramBari:SHS
 udavindu:SHS
@@ -1137,7 +1136,6 @@ fzijANgala:SHS
 fzijANgalikI:SHS
 fzyaganDA:SHS
 fzyaSfNga:SHS
-xYc:SHS
 ekakuRqala:SHS
 ekadanta:SHS
 ekapiNga:SHS
@@ -1197,7 +1195,7 @@ kaNkA:SHS
 kaNkAla:SHS
 kaNkAlamAlin:SHS
 kaNku:SHS
-kaNkuzwa:SHS
+kaNkuzWa:SHS
 kaNkeru:SHS
 kaNkeli:SHS
 kaNkella:SHS
@@ -1214,6 +1212,7 @@ kaYcawa:SHS
 kaYcaqa:SHS
 kaYcAra:SHS
 kaYcikA:SHS
+kaYcuka:SHS
 kaYcukAlu:SHS
 kaYcukin:SHS
 kaYculikA:SHS
@@ -1225,14 +1224,13 @@ kaYjara:SHS
 kaYjala:SHS
 kaYjAra:SHS
 kaYjikA:SHS
-kaYjuka:SHS
 kawaNkawa:SHS
 kawaNkawerI:SHS
 kawaBaNga:SHS
 kawamba:SHS
 kawambarA:SHS
 kawamBarA:SHS
-kawiSfNkalA:SHS
+kawiSfNKalA:SHS
 kawukanda:SHS
 kawugranTi:SHS
 kawutumbI:SHS
@@ -1258,10 +1256,10 @@ kaRwakArI:SHS
 kaRwakAla:SHS
 kaRwakASana:SHS
 kaRwakAzWIla:SHS
+kaRwakija:SHS
 kaRwakin:SHS
 kaRwakiPala:SHS
 kaRwakila:SHS
-kaRwakIja:SHS
 kaRwakIPala:SHS
 kaRwakodDaraRa:SHS
 kaRwapatra:SHS
@@ -1308,7 +1306,7 @@ kaRqola:SHS
 kaRqolaka:SHS
 kaRqolavIRA:SHS
 kaRqolI:SHS
-kaRqroGa:SHS
+kaRqvoGa:SHS
 kaTaNkaTika:SHS
 kaTaNkaTikatA:SHS
 kaTaNkaTita:SHS
@@ -1347,11 +1345,11 @@ kandarpamuzala:SHS
 kandala:SHS
 kandalita:SHS
 kandalIkusuma:SHS
-kandalu:SHS
 kandavardDana:SHS
 kandaSUraRa:SHS
 kandasaMjYa:SHS
 kandasAra:SHS
+kandAlu:SHS
 kandin:SHS
 kandu:SHS
 kanduka:SHS
@@ -1395,7 +1393,7 @@ kambugrIvA:SHS
 kambU:SHS
 kamboja:SHS
 kamBArI:SHS
-kamBU:SHS
+kamBu:SHS
 karakaRwaka:SHS
 karakAmBas:SHS
 karaNka:SHS
@@ -1408,6 +1406,7 @@ karaRqin:SHS
 karamba:SHS
 karambita:SHS
 karamBa:SHS
+karAmbuka:SHS
 karAlamba:SHS
 karAlambana:SHS
 karikumBa:SHS
@@ -1530,7 +1529,7 @@ kARqatiktaka:SHS
 kARqanIla:SHS
 kARqapawa:SHS
 kARqapuzpa:SHS
-kARqapfzwa:SHS
+kARqapfzWa:SHS
 kARqaBagna:SHS
 kARqaruhA:SHS
 kARqarzi:SHS
@@ -1614,7 +1613,8 @@ kAlaskanDa:SHS
 kAlAYjanI:SHS
 kAlAntaka:SHS
 kAlAntara:SHS
-kAlAntarAvftta:SHS
+kAlAntaraviza:SHS
+kAlAntarAvfta:SHS
 kAliNga:SHS
 kAlindaka:SHS
 kAlindI:SHS
@@ -1857,6 +1857,7 @@ kendu:SHS
 kenduka:SHS
 kendra:SHS
 kelikuYcikA:SHS
+keSapaNkti:SHS
 keSaraYjana:SHS
 keSAnta:SHS
 keSAntika:SHS
@@ -1956,29 +1957,6 @@ KagAntaka:SHS
 Kagendra:SHS
 KagendraDvaja:SHS
 KaNkara:SHS
-KaNga:SHS
-KaNgakoza:SHS
-KaNgacarmmaDara:SHS
-KaNgawa:SHS
-KaNgaDara:SHS
-KaNgaDenu:SHS
-KaNgapatra:SHS
-KaNgapARi:SHS
-KaNgapAtra:SHS
-KaNgapiTAna:SHS
-KaNgaputrikA:SHS
-KaNgaprahAra:SHS
-KaNgamAMsa:SHS
-KaNgarAwa:SHS
-KaNgaleKA:SHS
-KaNgAGAta:SHS
-KaNgADAra:SHS
-KaNgABihata:SHS
-KaNgAmiza:SHS
-KaNgika:SHS
-KaNgin:SHS
-KaNgimAra:SHS
-KaNgIka:SHS
 KaYja:SHS
 KaYjaka:SHS
 KaYjaKewa:SHS
@@ -2861,6 +2839,7 @@ taraRqapAdA:SHS
 taranta:SHS
 tarambuja:SHS
 tarAnDu:SHS
+tarupaNkti:SHS
 tarkupiRqa:SHS
 tAwaNka:SHS
 tAqaNka:SHS
@@ -2905,6 +2884,7 @@ tinduka:SHS
 tindula:SHS
 timiNgila:SHS
 timiNgilagila:SHS
+tiryyaYc:SHS
 tilataRqulaka:SHS
 tilapiYja:SHS
 tIkzRakaRwaka:SHS
@@ -2931,7 +2911,6 @@ tuRqikeSI:SHS
 tuRqiBa:SHS
 tuRqila:SHS
 tutTAYjana:SHS
-tunTa:SHS
 tunda:SHS
 tundakUpI:SHS
 tundaparimArja:SHS
@@ -3015,7 +2994,7 @@ daRqagrahaRa:SHS
 daRqaGna:SHS
 daRqajita:SHS
 daRqaQakkA:SHS
-daRqatAmro:SHS
+daRqatAmrI:SHS
 daRqadAsa:SHS
 daRqaDara:SHS
 daRqaDAraRa:SHS
@@ -3756,6 +3735,7 @@ parikampa:SHS
 parikANkzita:SHS
 paricCanda:SHS
 paripanTaka:SHS
+paripanTin:SHS
 pariBaNga:SHS
 parimaRqala:SHS
 parimaRqalatA:SHS
@@ -4127,6 +4107,7 @@ pratispandana:SHS
 pratInDaka:SHS
 pratyaNga:SHS
 pratyaNgirAH:SHS
+pratyaYc:SHS
 pratyanantara:SHS
 pratyanta:SHS
 pratyantaparvvata:SHS
@@ -4187,6 +4168,7 @@ prahvAYjali:SHS
 prAksanDyA:SHS
 prANga:SHS
 prANgaRa:SHS
+prAYc:SHS
 prAYjala:SHS
 prAYjali:SHS
 prARanta:SHS
@@ -4317,7 +4299,6 @@ brahmARqa:SHS
 brahmAmBas:SHS
 brAhmaRacARqAla:SHS
 brAhmapiNgA:SHS
-brAhmta:SHS
 BaktaCanda:SHS
 Bagandara:SHS
 BagANkura:SHS
@@ -4988,7 +4969,6 @@ ranDana:SHS
 ranDra:SHS
 ranDrabaBru:SHS
 ranDravaMSa:SHS
-rapapinTin:SHS
 ramBa:SHS
 ramBaka:SHS
 ramBita:SHS
@@ -5158,6 +5138,7 @@ luRWI:SHS
 luRqikA:SHS
 luRqI:SHS
 luptapiRqodakakriya:SHS
+lfYc:SHS
 leKyaprasaNga:SHS
 leRqa:SHS
 lENgika:SHS
@@ -5496,6 +5477,8 @@ vizRuliNgI:SHS
 vizpanda:SHS
 vizyanda:SHS
 vizyandamAna:SHS
+vizvaYc:SHS
+vizvadryaYc:SHS
 visakaRWikA:SHS
 visaNkawa:SHS
 visaNgata:SHS
@@ -5913,7 +5896,6 @@ zaRqAlI:SHS
 zaRQa:SHS
 zamb:SHS
 zAntv:SHS
-ziNga:SHS
 zimB:SHS
 zumB:SHS
 zfmB:SHS
@@ -6256,7 +6238,6 @@ samudrAnta:SHS
 samudrAmbarA:SHS
 samundana:SHS
 sampa:SHS
-sampakaM:SHS
 sampatti:SHS
 sampad:SHS
 sampada:SHS
@@ -6266,6 +6247,7 @@ samparAya:SHS
 samparAyaka:SHS
 samparAyika:SHS
 sampariSozaRa:SHS
+samparkaM:SHS
 samparkin:SHS
 samparkIya:SHS
 sampaSyat:SHS
@@ -6389,6 +6371,7 @@ samBojana:SHS
 samBrama:SHS
 samBrAnta:SHS
 samyakdaRqana:SHS
+samyaYc:SHS
 saraNga:SHS
 saraRqa:SHS
 saramBa:SHS
@@ -6763,6 +6746,7 @@ sneharaNga:SHS
 spanda:SHS
 spandana:SHS
 spandamAna:SHS
+sparSaspanda:SHS
 sparSAnandA:SHS
 sprandita:SHS
 sPuliNga:SHS
