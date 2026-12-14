@@ -17,7 +17,7 @@ def main():
   line = line.rstrip('\r\n')
   m = re.search(r'^(.*?):(.*)$',line)
   if not m:
-   print("error at line # n",line.encode('utf-8'))
+   print("error at line", n, line)
    exit(1)
   (key,data) = (m.group(1),m.group(2))
   fout.write('%s\t%s\n' %(key,data))

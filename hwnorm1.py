@@ -4,6 +4,7 @@
 To generate normalization of headwords of sanhw1.txt.
 Documentation at https://github.com/sanskrit-lexicon/CORRECTIONS/issues/43.
 """
+import argparse
 import datetime
 import re
 
@@ -13,15 +14,27 @@ def timestamp():
 	return datetime.datetime.now()
 
 
-def load_sanhw1(path='../CORRECTIONS/sanhw1/sanhw1.txt'):
-	"""Load (word, dicts) tuples from sanhw1.txt."""
+DEFAULT_SANHW1_PATH = '../CORRECTIONS/sanhw1/sanhw1.txt'
+
+
+def load_sanhw1(path=DEFAULT_SANHW1_PATH):
+	"""Load (word, dicts) tuples from sanhw1.txt.
+
+	Raises ValueError naming path and line number on the first malformed
+	(non-blank, colon-less or field-less) line, instead of a bare
+	split unpacking error with no location (BUGHUNT L6).
+	"""
 	output = []
 	with open(path, 'r', encoding='utf-8') as fin:
-		for line in fin:
+		for lineno, line in enumerate(fin, 1):
 			line = line.strip()
 			if not line:
 				continue
-			word, dicts_str = line.split(':', 1)
+			word, sep, dicts_str = line.partition(':')
+			if not sep or not word or not dicts_str:
+				raise ValueError(
+					f"{path}:{lineno}: expected 'word:dicts' line, got {line!r}"
+				)
 			output.append((word, dicts_str.split(',')))
 	return output
 
@@ -325,8 +338,16 @@ def difflister():
 		difflist(outfile, list1, list2)
 
 
-def main():
-	headwithdicts = load_sanhw1()
+def main(argv=None):
+	parser = argparse.ArgumentParser(description=__doc__)
+	parser.add_argument(
+		'sanhw1_path',
+		nargs='?',
+		default=DEFAULT_SANHW1_PATH,
+		help=f"input sanhw1.txt path (default: {DEFAULT_SANHW1_PATH})",
+	)
+	args = parser.parse_args(argv)
+	headwithdicts = load_sanhw1(args.sanhw1_path)
 	hw1_set = set(extract_hw1(headwithdicts))
 	with open("conv1/log.txt", "a", encoding="utf-8") as log:
 		log.write(str(timestamp()) + "\n")

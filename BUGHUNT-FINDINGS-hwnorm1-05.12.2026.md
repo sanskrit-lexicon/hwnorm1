@@ -1,6 +1,6 @@
 # Nightly bug hunt — hwnorm1 — 05.12.2026
 
-_Created: 05-12-2026 · Last updated: 05-12-2026_
+_Created: 05-12-2026 · Last updated: 14-12-2026_
 
 **Scope.** Static + executed hunt over the repo's own code (`hwnorm1.py`, `proberrors.py`,
 `duplicationstats.py`, `link.php`, `*.sh`, `sanhw1/*.py`, `tests/`). Vendored/legacy forks
@@ -145,6 +145,52 @@ malformed corpus line.
 
 `sanhw1/readme.txt` ("sanhw2.py has not been converted to python3") and its `python …`
 invocations are stale since `6498386`; `sanhw2.py` imports `slp_cmp.translate_one` and runs on 3.
+
+## Closure — 14-12-2026 (trivial debt)
+
+All seven LOW findings closed in one pass (`tests/test_trivial_debt.py`, 10 new tests):
+
+- **L1** — `HW2` in `sanhw1/sanhw1.py` and its twin in `sanhw1/sanhw2.py` now raise a
+  `ValueError` naming the line number and field count on a malformed hw2 line;
+  `init_hw2` skips blank lines. Valid 3/4/5-field lines parse unchanged.
+- **L2** — `proberrors.py` gained a `mode` parameter; the `__main__` run truncates
+  `proberrors/anunwords.txt` with the first dictionary (`mode="w"`) and appends the
+  rest, so a re-run no longer duplicates every row.
+- **L3 + M1** — `duplicationstats.py` now parses `dict:word:…` lines as (headword,
+  upper-cased dict code) — the old parse compared the payload against the dict code
+  and silently printed 0 for every row — and divides by the per-dictionary entry
+  count instead of the whole-corpus total. `conv2/rxxstats.txt` and
+  `conv2/rxstats.txt` regenerated from the current committed `conv2/` inputs:
+  denominators partition the input rows exactly (e.g. rxx: SKD 2076 + VCP 2064 +
+  SHS 2456 + WIL 2575 + YAT 2605 = 11776; PD has no rows in the current inputs),
+  and the `rkk` counts for SHS/WIL/YAT (13/17/15) are identical to the previously
+  committed values — a cross-check that the fixed parser reads the same data the
+  last correct generator did. SKD `rkk` moves 5 → 0 because the current committed
+  `rxx.txt` input itself no longer contains those rows (input drift, not parser).
+- **L4** — `print(out.encode('utf-8'))` → `print(out)` in `sanhw1/sanhw1.py`;
+  `print("error at line # n", …)` → `print("error at line", n, line)` in
+  `sanhw1/make_hwnorm1c_sql_input.py` (real line number, no `b'…'` repr).
+- **L5** — `base_groups` (a `defaultdict(list)` accumulating every headword just to
+  count distinct base keys) replaced by a `set` in `norm_prototypes.evaluate_key_rule`;
+  reported `base_normkeys` unchanged (test-pinned). The second `normalize_key()` call
+  noted in the original finding is no longer present in the current code.
+- **L6** — `hwnorm1.py` accepts an optional input-path argument
+  (`python3 hwnorm1.py [path]`, default unchanged
+  `../CORRECTIONS/sanhw1/sanhw1.txt`); `load_sanhw1` (and the twin loader in
+  `norm_prototypes`) raise a `ValueError` naming `path:lineno` on the first
+  malformed line instead of a bare unpacking error.
+- **L7** — `sanhw1/readme.txt` corrected: `sanhw2.py` is converted to python3;
+  the `python …` invocations in the current-work notes read `python3 …`
+  (dated historical notes left as written).
+
+Still open (unchanged, by design): **M2/M3** (stale `normalization/hw*` and
+`proberrors/*` artifacts — regeneration rewrites large committed data files and
+remains a separate decision) and **M4** (needs one live click against
+`sanskrit-lexicon.uni-koeln.de`).
+
+Verification: `python3 -m unittest discover -s tests` → 28/28 OK
+(18 pre-existing + 10 new), each LOW reproduced red before the fix in a throwaway
+worktree off `origin/main`.
 
 ## What verified green
 
