@@ -27,7 +27,6 @@ AkAMkzaRIya:YAT
 AkAMkzA:YAT
 AkAMkzita:YAT
 AkAMkzin:YAT
-AMgnatretA:YAT
 idaMkAryyA:YAT
 uttamasaMgraha:YAT
 uttarasaMjYita:YAT
@@ -46,7 +45,6 @@ kandasaMjYa:YAT
 karkeMtara:YAT
 karmmasaMgraha:YAT
 kAkajaMGA:YAT
-kArkoMka:YAT
 kulasaMKyA:YAT
 kUlaBaMga:YAT
 kftapuMKa:YAT

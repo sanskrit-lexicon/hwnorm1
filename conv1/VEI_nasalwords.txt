@@ -13,7 +13,7 @@ apalamba:VEI
 apaskamBa:VEI
 aBipratArinkAkzaseni:VEI
 aByAvartincAyamAna:VEI
-amAvAsyaSARdilyAyana:VEI
+amAvAsyaSARqilyAyana:VEI
 ambarIza:VEI
 ambazWa:VEI
 ayAsyaANgirasa:VEI
@@ -101,7 +101,7 @@ kuruNga:VEI
 kuluNga:VEI
 kuzaRqa:VEI
 kuzumBaka:VEI
-kusurubindaOddalaki:VEI
+kusurubindaOddAlaki:VEI
 kUSAmbasvAyavalAtavya:VEI
 keSindArBya:VEI
 kesaraprAbanDA:VEI
@@ -404,7 +404,7 @@ SyAmasujayantalOhitya:VEI
 SruzwiANgirasa:VEI
 zaRqa:VEI
 zaRqika:VEI
-saMvartaAngirasa:VEI
+saMvartaANgirasa:VEI
 saMskanDa:VEI
 saNgaprayogi:VEI
 satInakaNkata:VEI
@@ -434,7 +434,7 @@ sfYjaya:VEI
 sfbinda:VEI
 sEnDava:VEI
 sOdanti:VEI
-skanDhyA:VEI
+skanDyA:VEI
 stamba:VEI
 stamBa:VEI
 spandana:VEI

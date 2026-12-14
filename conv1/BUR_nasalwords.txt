@@ -7,7 +7,7 @@ aKaRqa:BUR
 aNk:BUR
 aNka:BUR
 aNkati:BUR
-aNkapAli:BUR
+aNkapAlI:BUR
 aNkI:BUR
 aNkura:BUR
 aNkuraka:BUR
@@ -49,9 +49,9 @@ aNGas:BUR
 aNGri:BUR
 acintya:BUR
 ajaganDA:BUR
-ajantrI:BUR
 ajalambana:BUR
 ajaSfNgI:BUR
+ajAntrI:BUR
 aYc:BUR
 aYcala:BUR
 aYcita:BUR
@@ -124,8 +124,9 @@ antargata:BUR
 antargfha:BUR
 antarjaWara:BUR
 antarjyotis:BUR
+antardaDAmi:BUR
 antardvAra:BUR
-antarBatrAmi:BUR
+antarBavAmi:BUR
 antarBUmi:BUR
 antarmanas:BUR
 antaryAmin:BUR
@@ -276,7 +277,7 @@ ARAYcakAra:BUR
 AtaNka:BUR
 AtaYcana:BUR
 AtatanTa:BUR
-AtyantikaM:BUR
+Atyantika:BUR
 Adyanta:BUR
 AnaNke:BUR
 AnaNga:BUR
@@ -308,7 +309,7 @@ ASAbanDa:BUR
 Asanda:BUR
 Askandana:BUR
 AhituRqika:BUR
-iNKa:BUR
+iNK:BUR
 iNga:BUR
 iNguda:BUR
 iYcAka:BUR
@@ -330,7 +331,7 @@ uNKAmi:BUR
 uccaRqa:BUR
 uccandra:BUR
 ucciNgawa:BUR
-ucCUNKala:BUR
+ucCfNKala:BUR
 ujjfmBa:BUR
 uYC:BUR
 uqumbara:BUR
@@ -442,6 +443,8 @@ kaRw:BUR
 kaRwaka:BUR
 kaRwapatra:BUR
 kaRwala:BUR
+kaRwIkata:BUR
+kaRW:BUR
 kaRWa:BUR
 kaRq:BUR
 kaRqarA:BUR
@@ -495,6 +498,7 @@ karaNgaRa:BUR
 karaYja:BUR
 karaRqa:BUR
 karamba:BUR
+karAmbuka:BUR
 karikusumBa:BUR
 karkanDu:BUR
 karRAndu:BUR
@@ -552,7 +556,7 @@ kAmbukA:BUR
 kAmboja:BUR
 kAraRqava:BUR
 kAraRqavyUha:BUR
-kAranDAman:BUR
+kAranDamin:BUR
 kAramBA:BUR
 kAruRqI:BUR
 kArtAntika:BUR
@@ -574,8 +578,8 @@ kiNkara:BUR
 kiNkiRi:BUR
 kiNkira:BUR
 kiYca:BUR
+kiYcana:BUR
 kiYcit:BUR
-kiYcina:BUR
 kiYcilika:BUR
 kiYjala:BUR
 kintanu:BUR
@@ -680,8 +684,6 @@ kOnteya:BUR
 kOSAmbI:BUR
 kOsumBa:BUR
 krakuCanda:BUR
-kraRwIkata:BUR
-kraRW:BUR
 krAnta:BUR
 krAnti:BUR
 krAntu:BUR
@@ -805,7 +807,7 @@ GaRwA:BUR
 GaRwikA:BUR
 GaRwu:BUR
 Gamb:BUR
-GARwaka:BUR
+GARwika:BUR
 GuRwa:BUR
 GuRwika:BUR
 GuRqa:BUR
@@ -935,8 +937,8 @@ jIvAntaka:BUR
 juNg:BUR
 juNga:BUR
 jfmBa:BUR
+jfmBiRI:BUR
 jfmBita:BUR
-jfmBinI:BUR
 joNgaka:BUR
 joNgawa:BUR
 jowiNga:BUR
@@ -1181,7 +1183,7 @@ niraYjanA:BUR
 nirantara:BUR
 niranDayAmi:BUR
 nirahaNkAra:BUR
-niriNganI:BUR
+niriNginI:BUR
 nirindriya:BUR
 nirunDAmi:BUR
 nirganDana:BUR
@@ -1216,16 +1218,15 @@ paNkti:BUR
 paNgu:BUR
 paYc:BUR
 paYca:BUR
-paYcana:BUR
+paYcan:BUR
 paYjara:BUR
 paYji:BUR
 paRq:BUR
 paRqa:BUR
 paRqA:BUR
 pataNga:BUR
-pataNGikA:BUR
+pataYcikA:BUR
 pataYjali:BUR
-patyaNga:BUR
 panT:BUR
 pampas:BUR
 pampA:BUR
@@ -1233,7 +1234,7 @@ pamb:BUR
 parANgada:BUR
 parANgava:BUR
 parAYc:BUR
-parAYj:BUR
+parAYja:BUR
 parAskandin:BUR
 parikampa:BUR
 parikANkzita:BUR
@@ -1250,7 +1251,7 @@ pariziYcAmi:BUR
 parizkanda:BUR
 parizkandAmi:BUR
 parizvaNga:BUR
-parisaNKayAmi:BUR
+parisaNKyAmi:BUR
 parisaYjihe:BUR
 parisAntvayAmi:BUR
 pariskanda:BUR
@@ -1332,6 +1333,7 @@ pratisandiSAmi:BUR
 pratisamboDe:BUR
 pratisAnDAnika:BUR
 pratisiYcAmi:BUR
+pratyaNga:BUR
 pratyanta:BUR
 pratyaBinandAmi:BUR
 pratyavaskanda:BUR
@@ -1350,7 +1352,7 @@ prasaNKyAmi:BUR
 prasaNga:BUR
 prasiYcye:BUR
 praskandAmi:BUR
-prasyaMnde:BUR
+prasyande:BUR
 prANga:BUR
 prAYjali:BUR
 prAnta:BUR
@@ -1472,10 +1474,10 @@ mandAyAmi:BUR
 mandAra:BUR
 mandAsya:BUR
 mandira:BUR
+mandIBUta:BUR
 mandurA:BUR
 mandUkA:BUR
 mandodarI:BUR
-mandoBUta:BUR
 mandozRa:BUR
 mandra:BUR
 mandraye:BUR
@@ -1525,11 +1527,12 @@ meRWa:BUR
 meRQa:BUR
 menDI:BUR
 mEnda:BUR
-yaNg:BUR
 yajanta:BUR
 yantAsmi:BUR
 yantf:BUR
 yantra:BUR
+yuNg:BUR
+yuNgDi:BUR
 yuYjAna:BUR
 raNka:BUR
 raNku:BUR
@@ -1581,7 +1584,6 @@ laNga:BUR
 laNgUla:BUR
 laNG:BUR
 laNGana:BUR
-laYCana:BUR
 laYj:BUR
 laYja:BUR
 laRq:BUR
@@ -1597,6 +1599,7 @@ lalantI:BUR
 lANgala:BUR
 lANgula:BUR
 lAYC:BUR
+lAYCana:BUR
 lAYj:BUR
 lAlamBImi:BUR
 liNK:BUR
@@ -1835,15 +1838,13 @@ SvaYc:BUR
 zaYj:BUR
 zaRqa:BUR
 zaRQa:BUR
-ziNga:BUR
 saMSaNke:BUR
 saMsanIzyande:BUR
 saMsiYcAmi:BUR
 sakaRwaka:BUR
 saganDa:BUR
-sagudagranTAmi:BUR
 saNkawa:BUR
-saNkaWA:BUR
+saNkaTA:BUR
 saNkampe:BUR
 saNkara:BUR
 saNkarzAmi:BUR
@@ -2031,6 +2032,7 @@ samAskandAmi:BUR
 saminDe:BUR
 samujjfmBe:BUR
 samutpiYja:BUR
+samudgranTAmi:BUR
 samundana:BUR
 samfYje:BUR
 sampa:BUR
@@ -2081,6 +2083,7 @@ sampratijAnAmi:BUR
 sampratitizWAmi:BUR
 sampratipadye:BUR
 sampratiBAmi:BUR
+sampratiroDaka:BUR
 sampratiSrAvayAmi:BUR
 sampratizWA:BUR
 sampratizWAmi:BUR
@@ -2121,7 +2124,6 @@ samprasIdAmi:BUR
 sampraharAmi:BUR
 samprahasAmi:BUR
 samprahfzyAmi:BUR
-samprAtaroDaka:BUR
 samprApnomi:BUR
 samprArTaye:BUR
 sampriye:BUR

@@ -16,7 +16,6 @@ gosaMKya:WIL
 cakrasaMjYa:WIL
 candrasaMjYa:WIL
 JAMkfta:WIL
-tarupaMkti:WIL
 niHsaMjYa:WIL
 nidrAsaMjanana:WIL
 parasaMjYaka:WIL
@@ -34,7 +33,6 @@ raktasaMjYa:WIL
 ravisaMjYaka:WIL
 labDasaMjYa:WIL
 vimUQasaMjYa:WIL
-visPuliMga:WIL
 vfdDasaMGa:WIL
 vratasaMgraha:WIL
 SabdasaMgraha:WIL

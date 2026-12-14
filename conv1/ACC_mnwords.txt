@@ -28,6 +28,7 @@ annapUrRAsahasranAman:ACC
 annapUrRAstuti:ACC
 annapUrRAstotra:ACC
 annapUrReSvarIpaYcANga:ACC
+annapUrReSvaryupanizad:ACC
 annapUrRopanizad:ACC
 annaprASana:ACC
 annaprASanaprayoga:ACC
@@ -82,7 +83,6 @@ kfzRapatiSarmanmETilasaNkarAQIvaMSodBUta:ACC
 KaqgasiMhajanmapattrikA:ACC
 garBADAnAdisImantonnayanakarman:ACC
 garBADAnAdisImantonnayanAnAMkarmaRAMtantreRaprayogaH:ACC
-guRRamandAramaYjarI:ACC
 gubbimallaRRa:ACC
 gopAlajaganmaNgalakavaca:ACC
 goSakfnmUtramAhAtmya:ACC
@@ -182,6 +182,7 @@ janmavarzAdiPala:ACC
 janmavEPalyAzwaka:ACC
 janmasaptamImahiman:ACC
 janmasamudra:ACC
+janmAmBoDi:ACC
 janmAzwamI:ACC
 janmAzwamIkaTA:ACC
 janmAzwamItattva:ACC
@@ -201,6 +202,7 @@ jIvanmuktalakzaRa:ACC
 jIvanmukti:ACC
 jIvanmuktikalyARa:ACC
 jIvanmuktigItA:ACC
+jIvanmuktiprakaraRa:ACC
 jIvanmuktiprakriyA:ACC
 jIvanmuktivilAsa:ACC
 jIvanmuktiviveka:ACC
@@ -216,6 +218,7 @@ timmaya:ACC
 tripurasundarImahimnaHstotra:ACC
 tripurAmahimnaHstotra:ACC
 tvaNmanoyogasyajYAnatvAvaCinnaMpratikAraRatvaKaRqanam:ACC
+diNnAga:ACC
 diNmaRi:ACC
 durgAdattasanmiSra:ACC
 devaRRaBawwa:ACC
@@ -360,7 +363,6 @@ SaMBumahimnaHstotra:ACC
 SAlihotronnaya:ACC
 SivamahimnaHstava:ACC
 SivamahimnaHstotra:ACC
-SivamahimnHstotra:ACC
 SukamahimnaHstava:ACC
 SfNgonnatyaDikAra:ACC
 SrIkfzRajanmapattra:ACC
@@ -379,6 +381,7 @@ zaqviSanmata:ACC
 zaRRavatiSrAdDanirRaya:ACC
 zaRnavatiSrAdDanirRaya:ACC
 zaRnavatiSrAdDaprayoga:ACC
+zaRmatanAwaka:ACC
 zaRmuKalakzaRa:ACC
 zaRmuKavfttiniGaRwu:ACC
 zARmAsika:ACC

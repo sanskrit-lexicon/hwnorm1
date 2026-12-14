@@ -1,12 +1,11 @@
 antaHsaMjYA:SHS
-arkaMparRa:SHS
 arGasaMKyApana:SHS
-arjunaMcCavi:SHS
 arTasaMgraha:SHS
 asaMKya:SHS
 asaMKyatA:SHS
 asaMKyAta:SHS
 asaMKyeya:SHS
+asaMjYa:SHS
 idaMkAryyA:SHS
 uttamasaMgraha:SHS
 uttarasaMjYita:SHS
@@ -20,13 +19,10 @@ kandasaMjYa:SHS
 karmmasaMgraha:SHS
 kulasaMKyA:SHS
 kftasaMjYa:SHS
-keSapaMkti:SHS
 gosaMKya:SHS
 cakrasaMjYa:SHS
 candrasaMjYa:SHS
 JAMkfta:SHS
-tarupaMkti:SHS
-devavadDaMki:SHS
 DAnyasaMgraha:SHS
 nawasaMjYaka:SHS
 niHsaMjYa:SHS

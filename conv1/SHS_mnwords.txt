@@ -18,11 +18,11 @@ aDarmmAtman:SHS
 aDarmmin:SHS
 aDarmmizWa:SHS
 aDArmmika:SHS
-aDikarmmaka:SHS
 aDikarmman:SHS
+aDikarmmika:SHS
 aDivinnA:SHS
 aDomarmman:SHS
-anapakarmma:SHS
+anapakarmman:SHS
 anApanna:SHS
 anizpanna:SHS
 anukarmman:SHS
@@ -35,8 +35,8 @@ antyakarmman:SHS
 antyajanman:SHS
 anna:SHS
 annakAla:SHS
-annakAzWaka:SHS
 annakozWa:SHS
+annakozWaka:SHS
 annaganDi:SHS
 annaja:SHS
 annajala:SHS
@@ -48,7 +48,7 @@ annaparivartta:SHS
 annapUrRA:SHS
 annapUrvvA:SHS
 annaprASana:SHS
-annabrahma:SHS
+annabrahman:SHS
 annaBUmi:SHS
 annamaya:SHS
 annamayakoza:SHS
@@ -61,6 +61,7 @@ annaSeza:SHS
 annAda:SHS
 annAyin:SHS
 annAhArin:SHS
+anyajanman:SHS
 anyotpanna:SHS
 apakarmman:SHS
 aparANmuKa:SHS
@@ -107,7 +108,7 @@ asammati:SHS
 asammAna:SHS
 asammUQa:SHS
 asammoha:SHS
-asvanna:SHS
+askanna:SHS
 ahammati:SHS
 ahinirmmoka:SHS
 AcCanna:SHS
@@ -241,7 +242,7 @@ karmmaPalodaya:SHS
 karmmabanDana:SHS
 karmmaBU:SHS
 karmmaBUmi:SHS
-karmmaBUla:SHS
+karmmamUla:SHS
 karmmayuga:SHS
 karmmayoga:SHS
 karmmaraNga:SHS
@@ -274,9 +275,9 @@ karmmAnubanDin:SHS
 karmmAnurUpa:SHS
 karmmAnurUpatas:SHS
 karmmAnuzWAna:SHS
+karmmAnuzWAyin:SHS
 karmmAnusAra:SHS
 karmmAnusAratas:SHS
-karmmAnusTAyin:SHS
 karmmAnta:SHS
 karmmAntara:SHS
 karmmAntika:SHS
@@ -346,7 +347,7 @@ kzIRAzwakarmman:SHS
 kzIrAnnAda:SHS
 kzuRRa:SHS
 kzviRRa:SHS
-KaNgacarmmaDara:SHS
+KaqgacarmmaDara:SHS
 Karmma:SHS
 Kinna:SHS
 gajakUrmmASin:SHS
@@ -528,7 +529,6 @@ DarmmApeta:SHS
 DarmmABimanas:SHS
 DarmmAraRya:SHS
 DarmmAsana:SHS
-DAnyAmna:SHS
 DArmmika:SHS
 DftakArmmukezu:SHS
 DvAntonmeza:SHS
@@ -548,7 +548,7 @@ narmmasPowa:SHS
 navAnna:SHS
 nAwyaDarmmika:SHS
 nABijanman:SHS
-nASACinnI:SHS
+nAsACinnI:SHS
 nityakarmman:SHS
 nimittaDarmma:SHS
 nimna:SHS
@@ -713,7 +713,6 @@ BfzwAnna:SHS
 madAmnAta:SHS
 madArmmada:SHS
 madonmatta:SHS
-maDurAmnaka:SHS
 manuzyaDarmman:SHS
 manojanman:SHS
 manmaTa:SHS

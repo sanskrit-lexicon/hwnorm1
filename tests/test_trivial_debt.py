@@ -146,6 +146,7 @@ class TestLoadSanhw1Validation(unittest.TestCase):
             try:
                 os.makedirs("conv1")
                 os.makedirs("proberrors")
+                os.makedirs("normalization")  # staged pipeline dirs (ZIS wiring)
                 with open("input.txt", "w", encoding="utf-8") as f:
                     f.write("rAma:MW\n")
                 hwnorm1.main(["input.txt"])

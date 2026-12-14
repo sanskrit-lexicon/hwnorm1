@@ -36,7 +36,6 @@ anuhuMkf:STC
 anoMkfta:STC
 apakzigaRasaMpAta:STC
 aparasparasaMBUta:STC
-apusaMpre:STC
 apratisaMKyanibanDana:STC
 aBisaMkalpa:STC
 aBisaMkrudDa:STC
@@ -154,6 +153,7 @@ upasaMDyam:STC
 upasaMpad:STC
 upasaMpraS:STC
 upasaMprAp:STC
+upasaMpre:STC
 upasaMBAsa:STC
 upasaMBrAnta:STC
 upAlaMkfta:STC
@@ -534,7 +534,7 @@ saMprakzuB:STC
 saMpragA:STC
 saMpragAh:STC
 saMpragrah:STC
-saMpracaks:STC
+saMpracakz:STC
 saMpracar:STC
 saMpraci:STC
 saMpracodita:STC

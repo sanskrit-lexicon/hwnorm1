@@ -37,7 +37,7 @@ BaktAnAMparamAgatiH:INM
 BUtAnAMpatiH:INM
 muktAnAMparamAgatiH:INM
 yAdasAMBartA:INM
-lokAnAMkIrtivarDaRaH:INM
+lokAnAMkIrtivarDanaH:INM
 lokAnAMpatiH:INM
 vanaspatInAMpatiH:INM
 viSAMpatiH:INM

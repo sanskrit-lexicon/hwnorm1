@@ -88,7 +88,11 @@ function linking($fin, $fout, $issuedescription = 'Violation list', $issuenumber
 			continue;
 		}
 		$split = explode(':', $value);
-		$dict = $split[0];
+		// Violation files carry lower-case dict codes (hwnorm1.py writes
+		// dictionary.lower()), but the Cologne scans tree is case-sensitive:
+		// scans/SKDScan/... responds, scans/skdScan/... is 404 (live-probed
+		// 14-12-2026, BUGHUNT M4 / GTD ZIS). Upper-case before building URLs.
+		$dict = strtoupper($split[0]);
 		$word = $split[1];
 		fputs($outfile, "<tr><td>" . $counter . "</td><td>" . webpagelink($dict, $word) . "</td><td>" . pdflink($dict, $word) . "</td></tr>\n");
 		$counter++;

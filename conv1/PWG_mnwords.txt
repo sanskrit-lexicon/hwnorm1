@@ -17,6 +17,7 @@ anavacCinna:PWG
 anujanman:PWG
 anunmadita:PWG
 antizumRa:PWG
+antizumna:PWG
 antyajanman:PWG
 anna:PWG
 annakAma:PWG

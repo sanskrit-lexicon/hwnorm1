@@ -175,6 +175,7 @@ jagattuRqa:MCI
 jantUpAKyAna:MCI
 jambU:MCI
 jambUKaRqavinirmARa:MCI
+jambUdvIpa:MCI
 jambUnadI:MCI
 jambUmArga:MCI
 jambUzaRqa:MCI
@@ -374,7 +375,7 @@ SaSikAntA:MCI
 SAkamBarI:MCI
 SAntiparvan:MCI
 SArNga:MCI
-SAlipIRqa:MCI
+SAlipiRqa:MCI
 SitikaRWa:MCI
 Suktimant:MCI
 SuBaskanDa:MCI
@@ -399,7 +400,7 @@ samandara:MCI
 saMpratipattimant:MCI
 samBalagrAma:MCI
 sarpAnta:MCI
-sarvasAranga:MCI
+sarvasAraNga:MCI
 sAgarasinDusaMgama:MCI
 sAvitrIputrakAYcala:MCI
 sinDu:MCI
@@ -424,6 +425,7 @@ hanUmant:MCI
 hiqimbavana:MCI
 himavant:MCI
 hiraRyabindu:MCI
+hiraRyaSfNga:MCI
 huRqa:MCI
 hemaSfNga:MCI
 hEqimba:MCI

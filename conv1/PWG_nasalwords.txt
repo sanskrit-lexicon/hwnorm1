@@ -654,7 +654,6 @@ anekAntika:PWG
 anekArTaDvanimaYjarI:PWG
 ant:PWG
 anta:PWG
-antafAvedI:PWG
 antaHkaraRa:PWG
 antaHkaraRapraboDa:PWG
 antaHkuwila:PWG
@@ -754,6 +753,7 @@ antarAyaRa:PWG
 antarArAma:PWG
 antarAla:PWG
 antarAlaka:PWG
+antarAvedI:PWG
 antarASfNgam:PWG
 antarikza:PWG
 antarikzaprA:PWG
@@ -894,6 +894,7 @@ antimitra:PWG
 antivAma:PWG
 antizad:PWG
 antizumRa:PWG
+antizumna:PWG
 antI:PWG
 anteguru:PWG
 antevasAyin:PWG
@@ -4368,6 +4369,7 @@ KyAtimant:PWG
 gagaRagaYja:PWG
 gagaRANganA:PWG
 gagaRAnanda:PWG
+gaganaromantAyita:PWG
 gaganaromanTa:PWG
 gaganAmbu:PWG
 gaganAravinda:PWG
@@ -4508,6 +4510,7 @@ ganDaka:PWG
 ganDakandaka:PWG
 ganDakAraka:PWG
 ganDakArikA:PWG
+ganDakAlikA:PWG
 ganDakAzWa:PWG
 ganDakIya:PWG
 ganDakuwI:PWG
@@ -5028,7 +5031,6 @@ GanajambAla:PWG
 GanapAzaRqa:PWG
 GanaskanDa:PWG
 GanAYjanI:PWG
-GanDakAlikA:PWG
 Gamb:PWG
 GarmAnta:PWG
 GarmAntakAmukI:PWG
@@ -5331,7 +5333,6 @@ candraSuBra:PWG
 candraSUra:PWG
 candraSeKara:PWG
 candraSeKaracampUprabanDa:PWG
-candraSoKara:PWG
 candraSrI:PWG
 candrasaMjYa:PWG
 candrasaMBava:PWG
@@ -5738,6 +5739,7 @@ janmAntarita:PWG
 janmAntarIRa:PWG
 janmAntarIya:PWG
 janmAnDa:PWG
+jampatI:PWG
 jampAna:PWG
 jamba:PWG
 jambAla:PWG
@@ -7195,8 +7197,6 @@ Danavant:PWG
 DanuHKaRqa:PWG
 DanuHstamBa:PWG
 Danuzmant:PWG
-Danda:PWG
-Dandeva:PWG
 DanDa:PWG
 DanvaNga:PWG
 Danvantara:PWG
@@ -7287,8 +7287,8 @@ DOtaKaRqI:PWG
 DOtAYjanI:PWG
 DOnDumAra:PWG
 DOnDumAri:PWG
+DmANkz:PWG
 DmANkza:PWG
-DmANK:PWG
 DyAnavant:PWG
 DyAnavindUpanizad:PWG
 DyAnAmbA:PWG
@@ -9073,6 +9073,7 @@ pfzanti:PWG
 pfzwabanDu:PWG
 pfzwavanDu:PWG
 pfzWagranTi:PWG
+pfzWabanDu:PWG
 pfzWaBaNga:PWG
 pfzWaSfNga:PWG
 pfzWaSfNgin:PWG
@@ -13048,10 +13049,10 @@ vihantavya:PWG
 vihAravant:PWG
 vihuRqana:PWG
 vihutmant:PWG
-vILujamBa:PWG
 vINka:PWG
 vINKA:PWG
 vIqvaNga:PWG
+vILujamBa:PWG
 vIRAtantra:PWG
 vIRAdaRqa:PWG
 vIRAnubanDa:PWG
@@ -14131,7 +14132,7 @@ Slezmavant:PWG
 SlezmAntaka:PWG
 Slokayantra:PWG
 SvaNk:PWG
-SvaNge:PWG
+SvaNg:PWG
 SvaYc:PWG
 SvaYj:PWG
 SvaRW:PWG
@@ -15937,8 +15938,8 @@ helAvant:PWG
 hezasvant:PWG
 hENgula:PWG
 hEqambi:PWG
+hEqimba:PWG
 hEqimbi:PWG
-hEMqimba:PWG
 hEmacandri:PWG
 hEmanta:PWG
 hEmantika:PWG

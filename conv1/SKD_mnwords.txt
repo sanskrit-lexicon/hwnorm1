@@ -151,8 +151,8 @@ karmmAraH:SKD
 karmmArhaH:SKD
 karmmizWaH:SKD
 karmmI:SKD
+karmmIraH:SKD
 karmmendriyaM:SKD
-karmmoraH:SKD
 kaSmIrajanmA:SKD
 kArmmaH:SKD
 kArmmaRaM:SKD
@@ -478,6 +478,7 @@ prahlannaH:SKD
 prAktanakarmma:SKD
 prANnyAyaH:SKD
 bahucCinnA:SKD
+bfhannalaH:SKD
 brahmakarmmasamADiH:SKD
 BadravarmmA:SKD
 Barmma:SKD
@@ -527,6 +528,7 @@ mfgaGarmmajaM:SKD
 mfducarmmI:SKD
 mfdunnakaM:SKD
 mfnmaruH:SKD
+mnA:SKD
 raktArmma:SKD
 rAgacCannaH:SKD
 rAjaDarmmaH:SKD
@@ -534,10 +536,10 @@ rAjAnnaM:SKD
 laktakarmmA:SKD
 vajracarmmA:SKD
 vaDakarmma:SKD
-vammakaRwakaH:SKD
 varRaDarmmaH:SKD
 varttajanmA:SKD
 varmma:SKD
+varmmakaRwakaH:SKD
 varmmakazA:SKD
 varmmA:SKD
 varmmiH:SKD
@@ -620,7 +622,7 @@ sakawAnnaM:SKD
 sakarmmakaH:SKD
 saNkalpajanmA:SKD
 satkarmma:SKD
-sattvasantannaH:SKD
+sattvasampannaH:SKD
 saDarmmacAriRI:SKD
 saDarmmA:SKD
 saDarmmiRI:SKD
@@ -629,7 +631,7 @@ sannaH:SKD
 sannakaH:SKD
 sannakadruH:SKD
 sannatiH:SKD
-sannaDvaH:SKD
+sannadDaH:SKD
 sannayaH:SKD
 sannAhaH:SKD
 sannAhyaH:SKD
@@ -719,6 +721,7 @@ suprasannaH:SKD
 suprasannakaH:SKD
 suranimnagA:SKD
 surapunnAgaH:SKD
+suvaRnakadalI:SKD
 suSarmmA:SKD
 suzumnA:SKD
 sUnmadaH:SKD
@@ -751,4 +754,4 @@ hiMsAkarmma:SKD
 himotpannA:SKD
 hiraRmayaM:SKD
 hiraRmayaH:SKD
-hemnA:SKD
+hemnaH:SKD

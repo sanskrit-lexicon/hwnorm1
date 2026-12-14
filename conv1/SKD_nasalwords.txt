@@ -175,7 +175,7 @@ atyantaH:SKD
 atyantakopanaH:SKD
 atyantagAmI:SKD
 atyantikaH:SKD
-atyantonaH:SKD
+atyantInaH:SKD
 adAntaH:SKD
 aditinandanaH:SKD
 adrinandinI:SKD
@@ -432,7 +432,7 @@ aranDanaM:SKD
 aravindaM:SKD
 aravindinI:SKD
 arindamaH:SKD
-aruntadaH:SKD
+aruntudaH:SKD
 arunDatI:SKD
 arunDatIjAniH:SKD
 arunDatInATaH:SKD
@@ -460,6 +460,7 @@ alaYjaraH:SKD
 alanDUmaH:SKD
 alambuzaH:SKD
 alambuzA:SKD
+alikulasaNkulaH:SKD
 aliYjaraH:SKD
 alindaH:SKD
 alimbakaH:SKD
@@ -876,7 +877,7 @@ kaNkatrowaH:SKD
 kaNkatrowiH:SKD
 kaNkapatraH:SKD
 kaNkamAlA:SKD
-kaNkamuKuH:SKD
+kaNkamuKaH:SKD
 kaNkaraM:SKD
 kaNkaraH:SKD
 kaNkarolaH:SKD
@@ -954,6 +955,7 @@ kaRwakAlaH:SKD
 kaRwakAlukaH:SKD
 kaRwakASanaH:SKD
 kaRwakAzWIlaH:SKD
+kaRwakinI:SKD
 kaRwakiPalaH:SKD
 kaRwakilaH:SKD
 kaRwakilatA:SKD
@@ -993,7 +995,6 @@ kaRWIravaH:SKD
 kaRWIravI:SKD
 kaRWekAlaH:SKD
 kaRWyaH:SKD
-kaRqakinI:SKD
 kaRqanaM:SKD
 kaRqanI:SKD
 kaRqarA:SKD
@@ -1025,7 +1026,6 @@ kadambapuzpA:SKD
 kadambapuzpI:SKD
 kadambI:SKD
 kanakaramBA:SKD
-kanqarpamuzalaH:SKD
 kantuH:SKD
 kanTA:SKD
 kanTArI:SKD
@@ -1047,6 +1047,7 @@ kandarodBavA:SKD
 kandarpaH:SKD
 kandarpakUpaH:SKD
 kandarpajIvaH:SKD
+kandarpamuzalaH:SKD
 kandarpaSfNKalaH:SKD
 kandalaM:SKD
 kandalaH:SKD
@@ -1598,7 +1599,7 @@ kelikuYcikA:SKD
 keSaraYjanaH:SKD
 keSahantrI:SKD
 kENkaryyaM:SKD
-kokavanDuH:SKD
+kokabanDuH:SKD
 koNkaRaM:SKD
 koNkaRaH:SKD
 koNkaRAsutaH:SKD
@@ -1681,7 +1682,7 @@ kzudracandanaM:SKD
 kzudrajantuH:SKD
 kzudraSaNKaH:SKD
 kzudraSlezmAntakaH:SKD
-kzudrahiNgalikA:SKD
+kzudrahiNgulikA:SKD
 kzudrahiNgulI:SKD
 kzudrAgnimanTaH:SKD
 kzudrAYjanaM:SKD
@@ -1856,6 +1857,7 @@ ganDaPaRijJakaH:SKD
 ganDaPalaH:SKD
 ganDaPalA:SKD
 ganDaPalI:SKD
+ganDabaRik:SKD
 ganDabaDUH:SKD
 ganDabanDuH:SKD
 ganDabahalaH:SKD
@@ -1965,7 +1967,7 @@ gAYjikAyaH:SKD
 gARqivaH:SKD
 gARqIvaH:SKD
 gARqIvI:SKD
-gAtraBaNgAH:SKD
+gAtraBaNgA:SKD
 gAtrasaNkocI:SKD
 gAntuH:SKD
 gAntrI:SKD
@@ -1979,7 +1981,7 @@ gAnDArarAjaH:SKD
 gAnDArI:SKD
 gAnDAreyaH:SKD
 gAnDikaH:SKD
-gArmBIryyaM:SKD
+gAmBIryyaM:SKD
 girikaRwakaH:SKD
 girikadambaH:SKD
 girinimbaH:SKD
@@ -2004,7 +2006,7 @@ guRqAsinI:SKD
 guRqikaH:SKD
 guRqicA:SKD
 guRqitaH:SKD
-gudANkaraH:SKD
+gudANkuraH:SKD
 gundalaH:SKD
 gundraH:SKD
 gundramUlA:SKD
@@ -2046,7 +2048,6 @@ gorakzajambUH:SKD
 gorakzataRqulA:SKD
 gorakzatumbI:SKD
 goraNkuH:SKD
-gorARwikA:SKD
 golANgUlaH:SKD
 govandanI:SKD
 govindaH:SKD
@@ -2060,7 +2061,7 @@ gosandAyaH:SKD
 gosamBavA:SKD
 gOYjikaH:SKD
 gORacAndraH:SKD
-gOtamasamBravA:SKD
+gOtamasamBavA:SKD
 gOracandraH:SKD
 gOrANgaH:SKD
 granTa:SKD
@@ -2274,6 +2275,7 @@ campakozaH:SKD
 campA:SKD
 campADipaH:SKD
 campApurI:SKD
+campAluH:SKD
 campAvatI:SKD
 campUH:SKD
 campeSaH:SKD
@@ -2505,7 +2507,7 @@ jiNgI:SKD
 jitendriyaH:SKD
 jitendriyAhvaH:SKD
 jinendraH:SKD
-jIvaYjIyaH:SKD
+jIvaYjIvaH:SKD
 jIvantaH:SKD
 jIvantikaH:SKD
 jIvantikA:SKD
@@ -3109,6 +3111,7 @@ DUmajANgajaM:SKD
 DUrttajantuH:SKD
 DUlIkadambaH:SKD
 DUlIkadambakaH:SKD
+DmANkzaH:SKD
 DvajaBaNgaH:SKD
 DvANkzaH:SKD
 DvANkzajaNGA:SKD
@@ -3281,6 +3284,7 @@ nimbaH:SKD
 nimbakaH:SKD
 nimbataruH:SKD
 nimbabIjaH:SKD
+nimbukaM:SKD
 nimbUkaM:SKD
 niyatendriyaH:SKD
 niyantA:SKD
@@ -3302,7 +3306,7 @@ nirgranTakaH:SKD
 nirgranTanaM:SKD
 nirgranTikaH:SKD
 nirGaRwaH:SKD
-nirjjitendrayagrAmaH:SKD
+nirjjitendriyagrAmaH:SKD
 nirbanDaH:SKD
 nirmmanTyadAru:SKD
 niryantraRaM:SKD
@@ -3328,6 +3332,7 @@ nizaNgI:SKD
 nizkaRWaH:SKD
 nizkumBaH:SKD
 nizkrAntaH:SKD
+nizyandaH:SKD
 nisampAtaH:SKD
 nisinDuH:SKD
 nispandaH:SKD
@@ -3383,6 +3388,7 @@ nyUnapaYcASadBAvaH:SKD
 pakzasundaraH:SKD
 pakzAntaH:SKD
 paNkaH:SKD
+paNkakarvvawaH:SKD
 paNkakIraH:SKD
 paNkakrIqaH:SKD
 paNkagaqakaH:SKD
@@ -3396,7 +3402,6 @@ paNkapraBA:SKD
 paNkamaRqUkaH:SKD
 paNkaruw:SKD
 paNkaruhaM:SKD
-paNkarvvawaH:SKD
 paNkavAmaH:SKD
 paNkaSuktiH:SKD
 paNkaSUraRaH:SKD
@@ -3639,6 +3644,7 @@ paryyaNkabanDanaM:SKD
 paryyantaH:SKD
 paryyantaBUH:SKD
 paryyantikA:SKD
+paryyudaYcanaM:SKD
 parvvasanDiH:SKD
 palagaRqaH:SKD
 palaNkawaH:SKD
@@ -3798,7 +3804,7 @@ piRqapuzpaM:SKD
 piRqapuzpakaH:SKD
 piRqaPalA:SKD
 piRqabIjakaH:SKD
-piRqamustAM:SKD
+piRqamustA:SKD
 piRqamUlaM:SKD
 piRqalaH:SKD
 piRqasaH:SKD
@@ -3949,7 +3955,7 @@ prabanDakalpanA:SKD
 praBaYjanaH:SKD
 praBAYjanaH:SKD
 pralambaH:SKD
-pralambaDnaH:SKD
+pralambaGnaH:SKD
 pralambaBit:SKD
 pralambARqaH:SKD
 pralambitaH:SKD
@@ -4013,6 +4019,13 @@ PeraRqaH:SKD
 bakaciYcikA:SKD
 bakapaYcakaM:SKD
 baRigbanDuH:SKD
+baRqaH:SKD
+bandiH:SKD
+bandigrAhaH:SKD
+bandicOraH:SKD
+bandipAWaH:SKD
+bandI:SKD
+bandIkAraH:SKD
 banDa:SKD
 banDaH:SKD
 banDakaM:SKD
@@ -4082,9 +4095,31 @@ bAluNgI:SKD
 bAhukuRWaH:SKD
 bAhukunTaH:SKD
 bAhudantI:SKD
+bAhyendriyaM:SKD
+binduH:SKD
+binducitrakaH:SKD
+bindujAlaM:SKD
+bindujAlakaM:SKD
+bindutantraH:SKD
+bindupatraH:SKD
+bindureKakaH:SKD
+binduvAsaraH:SKD
+bindusaraH:SKD
+bimbaM:SKD
+bimbaH:SKD
+bimbakaM:SKD
+bimbajA:SKD
+bimbA:SKD
+bimbikA:SKD
+bimbI:SKD
+bimbuH:SKD
 budDIndriyaM:SKD
 bunda:SKD
 bunDa:SKD
+bfhaccaYcuH:SKD
+bfhajjIvantI:SKD
+bfhatkandaH:SKD
+bfhadaNgaH:SKD
 brahmakuRqaM:SKD
 brahmadaRqaH:SKD
 brahmadaRqI:SKD
@@ -4093,7 +4128,7 @@ brahmaranDraM:SKD
 brahmavinduH:SKD
 brahmasamBavaH:SKD
 brahmAYjaliH:SKD
-brAhmaRqaM:SKD
+brahmARqaM:SKD
 brAhmIkandaH:SKD
 BaktamaRqaH:SKD
 BagandaraH:SKD
@@ -4143,6 +4178,7 @@ BadraganDikA:SKD
 BadraNkaraH:SKD
 BadradantikA:SKD
 BadramuYjaH:SKD
+BaDANgakaM:SKD
 Banja:SKD
 BandilaM:SKD
 BanDrukaH:SKD
@@ -4297,7 +4333,7 @@ maNgalAguru:SKD
 maNgalyaM:SKD
 maNgalyaH:SKD
 maNgalyakaH:SKD
-maNgalyakumumA:SKD
+maNgalyakusumA:SKD
 maNgalyanAmaDeyA:SKD
 maNgalyA:SKD
 maNginI:SKD
@@ -4571,7 +4607,7 @@ mArjArakaRWaH:SKD
 mArjAraganDA:SKD
 mArjAraganDikA:SKD
 mArttaRqaH:SKD
-mArttaRqaballaBA:SKD
+mArttaRqavallaBA:SKD
 mArddaNgaM:SKD
 mArddaNgikaH:SKD
 mAlatItIrasamBavaM:SKD
@@ -4742,7 +4778,7 @@ raktabinduH:SKD
 raktamaYjaraH:SKD
 raktavfntA:SKD
 raktaSfNgikaM:SKD
-raktasandaSikA:SKD
+raktasandaMSikA:SKD
 raktasanDyakaM:SKD
 raktasOganDikaM:SKD
 raktANgaM:SKD
@@ -4781,13 +4817,12 @@ raNgAvatArI:SKD
 raNgiRI:SKD
 raNGaH:SKD
 rajanIganDA:SKD
-rajyANgaM:SKD
 raYjakaM:SKD
 raYjakaH:SKD
 raYjanaM:SKD
 raYjanaH:SKD
 raYjanakaH:SKD
-raYjanaduH:SKD
+raYjanadruH:SKD
 raYjanI:SKD
 rawantI:SKD
 raRaraNkaH:SKD
@@ -4801,7 +4836,6 @@ ratahiRqakaH:SKD
 ratAndukaH:SKD
 ratAnDrI:SKD
 ratimandiraM:SKD
-ratiramaRqaH:SKD
 ratisundaraH:SKD
 ratnakandalaH:SKD
 ratnANkaH:SKD
@@ -4855,6 +4889,7 @@ rAjaSfNgaM:SKD
 rAjaSfNgaH:SKD
 rAjaskanDaH:SKD
 rAjendraH:SKD
+rAjyANgaM:SKD
 rAtriYcaraH:SKD
 rAtrihiRqakaH:SKD
 rAtryanDaH:SKD
@@ -4872,12 +4907,12 @@ rinPa:SKD
 rIWAkaraYjaH:SKD
 rukmANgadaH:SKD
 rucirAYjanaH:SKD
+rucyakandaH:SKD
 ruRqaH:SKD
 ruRqikA:SKD
 rudantikA:SKD
 rudantI:SKD
 rudracaRqI:SKD
-ruvyakandaH:SKD
 rUkzaganDakaH:SKD
 revantaH:SKD
 revantamanusUH:SKD
@@ -4976,6 +5011,7 @@ limpaH:SKD
 limpawaH:SKD
 limpAkaM:SKD
 limpAkaH:SKD
+liviNkaraH:SKD
 luNguzaH:SKD
 luYca:SKD
 luRwa:SKD
@@ -5008,6 +5044,8 @@ lOhaBARqaH:SKD
 lOhaSaNkuH:SKD
 vaMSataRqulaH:SKD
 vaMSANkuraH:SKD
+vakaciYcikA:SKD
+vakapaYcakaM:SKD
 vakrakaRwaH:SKD
 vakrakaRwakaH:SKD
 vakracaYcuH:SKD
@@ -5054,6 +5092,7 @@ vaYjulaH:SKD
 vaYjuladrumaH:SKD
 vaYjulapriyaH:SKD
 vaYjulA:SKD
+vaRigbanDuH:SKD
 vaRwa:SKD
 vaRwaH:SKD
 vaRwakaH:SKD
@@ -5099,7 +5138,6 @@ vandyA:SKD
 vandraM:SKD
 vandraH:SKD
 vamBaH:SKD
-vammakaRwakaH:SKD
 vayovaNgaM:SKD
 varacandanaM:SKD
 varaRqaH:SKD
@@ -5118,10 +5156,13 @@ varAhakrAntA:SKD
 varendrI:SKD
 varRasaNkaraH:SKD
 varRANkA:SKD
+varmmakaRwakaH:SKD
 varzANgaH:SKD
 varzANgI:SKD
 varzAmBaHpAraRavrataH:SKD
 varzAlaNkAyikA:SKD
+valinandanaH:SKD
+valimandiraM:SKD
 vallikaRwakArikA:SKD
 vasantaH:SKD
 vasantakaH:SKD
@@ -5155,6 +5196,10 @@ vAYCA:SKD
 vAYCitaM:SKD
 vAYCinI:SKD
 vAwaSfNKalA:SKD
+vARagaNgA:SKD
+vARadaRqaH:SKD
+vARapuNKA:SKD
+vARaliNgaM:SKD
 vAtakumBaH:SKD
 vAtaPullAntraM:SKD
 vAtamaRqalI:SKD
@@ -5162,7 +5207,7 @@ vAtaraNgaH:SKD
 vAtalamaRqalI:SKD
 vAtaskanDaH:SKD
 vAtARqaH:SKD
-vAtiNganaH:SKD
+vAtiNgaRaH:SKD
 vAdaraNgaH:SKD
 vAdyaBARqaM:SKD
 vAnarendraH:SKD
@@ -5184,6 +5229,10 @@ vArisamBavaH:SKD
 vAruRqaH:SKD
 vAruRqI:SKD
 vArendrI:SKD
+vAlukAyantraM:SKD
+vAluNkI:SKD
+vAluNgikA:SKD
+vAluNgI:SKD
 vAsantaH:SKD
 vAsantakaM:SKD
 vAsantikaH:SKD
@@ -5644,7 +5693,7 @@ SuRqAlaH:SKD
 SuRqikA:SKD
 SuRqimUzikA:SKD
 SuRqI:SKD
-SudDajaNgraH:SKD
+SudDajaNgaH:SKD
 SudDAntaH:SKD
 SudDAntapAlakaH:SKD
 SudDAntA:SKD
@@ -5740,11 +5789,11 @@ SranTaH:SKD
 SranTanaM:SKD
 SranTitaH:SKD
 SrAntaH:SKD
-SrAntamaMvAhanaM:SKD
+SrAntasaMvAhanaM:SKD
 SrAvantI:SKD
 SrIkaRWaH:SKD
+SrIkaRWapadalAYCanaH:SKD
 SrIkaRWasaKaH:SKD
-SrIkaRqapadalAYCanaH:SKD
 SrIkandA:SKD
 SrIkAntaH:SKD
 SrIKaRqaH:SKD
@@ -5790,7 +5839,6 @@ zanca:SKD
 zanja:SKD
 zamba:SKD
 zAntva:SKD
-ziNgaH:SKD
 zinBa:SKD
 zunBa:SKD
 zoqaSANgaH:SKD
@@ -5838,6 +5886,7 @@ saNkrandanaH:SKD
 saNkramaH:SKD
 saNkramaRaM:SKD
 saNkrAntaH:SKD
+saNkrAntiH:SKD
 saNkrAnticakraM:SKD
 saNkrAmaH:SKD
 saNkledaH:SKD
@@ -5880,12 +5929,11 @@ saNGawwA:SKD
 saNGatalaH:SKD
 saNGapuzpI:SKD
 saNGarzaH:SKD
-saNGazitaM:SKD
-saNGazwaM:SKD
 saNGAwikA:SKD
 saNGAtaH:SKD
 saNGAtapatrikA:SKD
-saMNkrAntiH:SKD
+saNGuzitaM:SKD
+saNGuzwaM:SKD
 sacInandanaH:SKD
 saccidAnandaH:SKD
 sajambAlaH:SKD
@@ -5925,7 +5973,7 @@ satAnandaH:SKD
 satkadambaH:SKD
 satkAYcanAraH:SKD
 satkARqaH:SKD
-sattvasantannaH:SKD
+sattvasampannaH:SKD
 satyaNkAraH:SKD
 satyaNkArakftaH:SKD
 satyasaNkASaH:SKD
@@ -5937,6 +5985,7 @@ sadAnandaH:SKD
 sadfSaspandanaM:SKD
 sanandaH:SKD
 santaH:SKD
+santataM:SKD
 santatAByAsaH:SKD
 santatiH:SKD
 santaptaH:SKD
@@ -5950,7 +5999,6 @@ santApitaH:SKD
 santiH:SKD
 santuzwaH:SKD
 santozaH:SKD
-santrataM:SKD
 sandaMSaH:SKD
 sandaMSikA:SKD
 sandarBaH:SKD
@@ -6091,6 +6139,8 @@ sambaM:SKD
 sambadDaH:SKD
 sambanDaH:SKD
 sambanDI:SKD
+sambaraM:SKD
+sambaraH:SKD
 sambAkftaM:SKD
 sambADaH:SKD
 sambADanaM:SKD
@@ -6110,7 +6160,6 @@ samBAzA:SKD
 samBinnaH:SKD
 samBuH:SKD
 samBUtaH:SKD
-samBUtamAtre:SKD
 samBUtavijayaH:SKD
 samBUyasamutTAnaM:SKD
 samBftaH:SKD
@@ -6121,9 +6170,9 @@ samBogI:SKD
 samBramaH:SKD
 saraNgaH:SKD
 saraRqaH:SKD
-saratAmpatiH:SKD
 saralANgaH:SKD
 sarasamprataM:SKD
+saritAmpatiH:SKD
 sargabanDaH:SKD
 sarjjaganDA:SKD
 sarpakaNkAlikA:SKD
@@ -6264,6 +6313,7 @@ sinDumanTajaM:SKD
 sinDuraH:SKD
 sinDuradvezI:SKD
 sinDulavaRaM:SKD
+sinDuvAraH:SKD
 sinDuvArakaH:SKD
 sinDuvAritaH:SKD
 sinDuvezaRaH:SKD
@@ -6404,7 +6454,7 @@ sEnDI:SKD
 sEmantikaM:SKD
 sEranDrI:SKD
 sErinDrI:SKD
-sotkaRwaH:SKD
+sotkaRWaH:SKD
 soBAYjanaH:SKD
 somabanDuH:SKD
 somasidDAntaH:SKD
@@ -6537,7 +6587,6 @@ svaraBaNgI:SKD
 svaramaRqalikA:SKD
 svargaNgA:SKD
 svarRajIvantI:SKD
-svarRantatA:SKD
 svarRabinduH:SKD
 svarRaBfNgAraH:SKD
 svarRANgaH:SKD

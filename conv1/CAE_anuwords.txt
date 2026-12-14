@@ -22,11 +22,11 @@ anyasaMkrAnta:CAE
 aparasparasaMBUta:CAE
 apAMpati:CAE
 aBayaMkara:CAE
+aBayaMkft:CAE
 aBisaMDAna:CAE
 aBisaMDi:CAE
 aBisaMbanDa:CAE
 aByalaMkAra:CAE
-aMBikANkzA:CAE
 araMkfta:CAE
 ariMdama:CAE
 aruMtuda:CAE
@@ -47,6 +47,7 @@ alaMDana:CAE
 asaMkasuka:CAE
 asaMkzipta:CAE
 asaMKya:CAE
+asaMKyAta:CAE
 asaMKyeya:CAE
 asaMgItakam:CAE
 asaMjYa:CAE
@@ -60,9 +61,9 @@ asaMdina:CAE
 asaMDeya:CAE
 asaMpatti:CAE
 asaMpAWya:CAE
-asaMpApta:CAE
 asaMpUrRa:CAE
 asaMpUrRamanoraTa:CAE
+asaMprApta:CAE
 asaMbadDa:CAE
 asaMbadDapralApa:CAE
 asaMbadDapralApin:CAE
@@ -87,7 +88,6 @@ AtmasaMdeha:CAE
 AtmasaMBava:CAE
 AtmasaMBAvita:CAE
 AdityasaMkASa:CAE
-AMBu:CAE
 itTaMgata:CAE
 itTaMBUta:CAE
 ucCilIMDra:CAE
@@ -111,6 +111,7 @@ evaMpUrva:CAE
 evaMprakAra:CAE
 evaMprAya:CAE
 evaMBUta:CAE
+EdaMparya:CAE
 oMkAra:CAE
 kaTaMjAtIyaka:CAE
 kaTaMBUta:CAE
@@ -118,13 +119,13 @@ kaMDara:CAE
 karRAlaMkaraRa:CAE
 karmasaMgraha:CAE
 karmasaMBava:CAE
-kalakaRWiMkA:CAE
+kAvyAlaMkAra:CAE
 kAvyAlaMkArasUtra:CAE
 kiMkara:CAE
 kiMkartavyamUQatA:CAE
 kiMcanya:CAE
 kiMjyotis:CAE
-kiMqkirAta:CAE
+kiMdevata:CAE
 kiMdevatya:CAE
 kiMpara:CAE
 kiMpuruza:CAE
@@ -146,9 +147,7 @@ kzemaMkara:CAE
 gajapuMgava:CAE
 gatasaMdeha:CAE
 guRasaMpanna:CAE
-GarmiMta:CAE
 candrasaMjYa:CAE
-cUcuMka:CAE
 CAyAsaMjYA:CAE
 jarAsaMDa:CAE
 jalavihaMgama:CAE
@@ -186,10 +185,12 @@ tvaMkAra:CAE
 tvaMpada:CAE
 tvezasaMdfS:CAE
 daDisaMBava:CAE
+daMpati:CAE
 daSakaMDara:CAE
 dAMpatya:CAE
 dArasaMgraha:CAE
 divaMgama:CAE
+divAsaMketa:CAE
 divyasaMkASa:CAE
 dIrGasaMDya:CAE
 dUraMgama:CAE
@@ -222,6 +223,7 @@ niHsaMdigDa:CAE
 nirahaMkAra:CAE
 nirahaMkfti:CAE
 nirahaMkriyA:CAE
+nirdvaMdva:CAE
 nizkiMcana:CAE
 nIlasaMDAnaBARqa:CAE
 nEzkiMcanya:CAE
@@ -229,7 +231,6 @@ pataMga:CAE
 pataMgara:CAE
 pataMgarAja:CAE
 pataMgavftti:CAE
-patAkAMSuMka:CAE
 padmasaMBava:CAE
 paraMtapa:CAE
 parapuraMjaya:CAE
@@ -260,7 +261,6 @@ prAtaHsaMDyA:CAE
 priyaMkara:CAE
 plavaMga:CAE
 BayaMkara:CAE
-BIMti:CAE
 BImasaMdfS:CAE
 BujaMga:CAE
 BujaMgaprayAta:CAE
@@ -280,7 +280,7 @@ mitrasaMprApti:CAE
 mftasaMjIvana:CAE
 yajYaturaMga:CAE
 yatrasAyaMgfha:CAE
-yatsaMKyAKa:CAE
+yatsaMKyAka:CAE
 yaTAsaMkalpita:CAE
 yaTAsaMKyam:CAE
 yaTezwasaMcArin:CAE
@@ -299,7 +299,7 @@ rUpasaMpanna:CAE
 lalAwaMtapa:CAE
 lokaMpfRa:CAE
 lokasaMgraha:CAE
-varRasaMsaMkara:CAE
+varRasaMkara:CAE
 vasuMDara:CAE
 vAjaMBara:CAE
 vAritaraMga:CAE
@@ -312,10 +312,12 @@ viSvaSaMBU:CAE
 vizuvatsaMkrAnti:CAE
 visaMjYa:CAE
 visaMjYita:CAE
+visaMdfSa:CAE
 visaMDi:CAE
 vihaMga:CAE
 vihaMgama:CAE
 vihaMgavAwI:CAE
+vfttasaMpanna:CAE
 vfzwisaMpAta:CAE
 vESaMpAyana:CAE
 vratasaMpAdana:CAE
@@ -331,9 +333,11 @@ SaMgaya:CAE
 SaMgavI:CAE
 SatasaMKya:CAE
 SatruMjaya:CAE
+SatruMtapa:CAE
 SatruMdama:CAE
 SaMtanu:CAE
 SaMBava:CAE
+SaMBavizWa:CAE
 SaMBu:CAE
 SaMBukAntA:CAE
 SaMBU:CAE
@@ -345,9 +349,9 @@ SAMtanu:CAE
 SAMBava:CAE
 SilIMDra:CAE
 SivasaMkalpa:CAE
-SIsaMjYa:CAE
 SuBaMkara:CAE
 SraMB:CAE
+SrIsaMjYa:CAE
 SrutaSIlasaMpanna:CAE
 SrotraparaMparA:CAE
 SlaTasaMDi:CAE
@@ -532,6 +536,7 @@ saMjYatA:CAE
 saMjYapana:CAE
 saMjYapti:CAE
 saMjYA:CAE
+saMjYAtarUpa:CAE
 saMjYAti:CAE
 saMjYAna:CAE
 saMjYArTam:CAE
@@ -628,6 +633,7 @@ saMDAtavya:CAE
 saMDAtf:CAE
 saMDAna:CAE
 saMDAnIya:CAE
+saMDAyin:CAE
 saMDAraRa:CAE
 saMDArya:CAE
 saMDi:CAE
@@ -647,13 +653,13 @@ saMDfti:CAE
 saMDeya:CAE
 saMDya:CAE
 saMDyakzara:CAE
-saMDyaBra:CAE
 saMDyAMSa:CAE
 saMDyAMSaka:CAE
 saMDyAkArya:CAE
 saMDyAkAla:CAE
 saMDyApayoda:CAE
 saMDyAbali:CAE
+saMDyABra:CAE
 saMDyAy:CAE
 saMDyAvandana:CAE
 saMDyAviDi:CAE
@@ -789,6 +795,7 @@ saMBrama:CAE
 saMBrAnta:CAE
 saMBrAnti:CAE
 samyaksaMkalpa:CAE
+sarvaMkaza:CAE
 sarvABisaMDaka:CAE
 sasaMketa:CAE
 sasaMjYa:CAE
@@ -796,7 +803,7 @@ sasaMtAna:CAE
 sasaMDya:CAE
 sasaMDyASa:CAE
 sasaMBrama:CAE
-sahasraMBra:CAE
+sahasraMBara:CAE
 sahasrasaMKya:CAE
 sAkaMja:CAE
 sAMkASya:CAE
@@ -807,7 +814,9 @@ sAMKyayoga:CAE
 sAMKyAcArya:CAE
 sAMKyAyana:CAE
 sAMgatika:CAE
+sAMgrAmajitya:CAE
 sAMgrAmika:CAE
+sAMjIvIputra:CAE
 sAMtapana:CAE
 sAMtAnika:CAE
 sAMDya:CAE
@@ -818,9 +827,10 @@ sAMpradAyika:CAE
 sAMbanDika:CAE
 sAyaMkAla:CAE
 sAyaMkAlika:CAE
-sAyaMkAlikAlIna:CAE
+sAyaMkAlIna:CAE
 sAyaMdugDa:CAE
 sAyaMdoha:CAE
+sAyaMprAtar:CAE
 sAyaMprAtarhoma:CAE
 sAhaMkAra:CAE
 sidDasaMGa:CAE
@@ -833,11 +843,12 @@ susaMdfS:CAE
 susaMpanna:CAE
 susaMpizwa:CAE
 susaMBrAnta:CAE
+stanaMDaya:CAE
 strIpuMDarma:CAE
 strIsaMgrahaRa:CAE
 strIsaMbanDa:CAE
 strIsaMBoga:CAE
-snehasaMjYvaravant:CAE
+snehasaMjvaravant:CAE
 svapnasaMdarSana:CAE
 svayaMkfta:CAE
 svayaMKAta:CAE
@@ -865,7 +876,6 @@ svarasaMpanna:CAE
 svargataraMgiRI:CAE
 svalaMkfta:CAE
 svAyaMBuva:CAE
-havirAhuMti:CAE
 hastasaMjYA:CAE
 hiraRyasaMdfS:CAE
 huMkAra:CAE

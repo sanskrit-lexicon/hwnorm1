@@ -28,7 +28,7 @@ anekArTasaMgraha:ACC
 annaMBawwa:ACC
 aparaprayogasaMgraha:ACC
 apekzAbudDeranekatvasaMKyAhetutvavicAraH:ACC
-aBirAmaviAlaMkAra:ACC
+aBirAmavidyAlaMkAra:ACC
 amarasaMdeSa:ACC
 amftasaMjIvanapakzapuwI:ACC
 arkasaMkrAntiPala:ACC
@@ -80,6 +80,7 @@ alaMkArasaMgraha:ACC
 alaMkArasamudgaka:ACC
 alaMkArasarvasva:ACC
 alaMkArasAra:ACC
+alaMkArasArasTiti:ACC
 alaMkArasuDA:ACC
 alaMkArasUtra:ACC
 alaMkArasUryodaya:ACC
@@ -129,7 +130,9 @@ uttarapariSizwesaMDyopAsanaviDiH:ACC
 uttuNgaSaMkara:ACC
 utsavasaMgraha:ACC
 udayaMkara:ACC
+udayaMkarapAWaka:ACC
 udAharaRacaMdrikA:ACC
+udDavasaMdeSa:ACC
 udBawakavitAsaMgraha:ACC
 udvAhavyavasTAsaMkzepa:ACC
 upanizatsaMgraha:ACC
@@ -162,6 +165,7 @@ kaRAdarahasyasaMgraha:ACC
 kaRWaBUzaRakAvyalaMkAra:ACC
 kaRWaBUzaRakAvyAlaMkAra:ACC
 kaTaMBUtikA:ACC
+kaTaMBUtI:ACC
 kaTAsaMgraha:ACC
 kanyAdAnasaMkalpa:ACC
 karaYjaDanaMjaya:ACC
@@ -173,6 +177,7 @@ kalApasaMgraha:ACC
 kaliDarmasArasaMgraha:ACC
 kalisaMtaraRopanizad:ACC
 kalpadrumasArasaMgraha:ACC
+kavivEdyapuraMdara:ACC
 kavisaMjIvinI:ACC
 kARAdasaMgrahavyAKyA:ACC
 kAtantraSikzAsaMdoha:ACC
@@ -228,11 +233,12 @@ koSasaMgraha:ACC
 kratusaMKyA:ACC
 kratusaMgrahapariSizwa:ACC
 kramasaMgraha:ACC
-kramasaMdrBa:ACC
+kramasaMdarBa:ACC
 kramasaMDAna:ACC
 kriyAsaMdoha:ACC
 kzatrasaMDyAzawpArAyaRakrama:ACC
 kzatriyasaMDyA:ACC
+kzIrataraNgiRIsaMketa:ACC
 kzemaMkara:ACC
 kzemaMkaramiSra:ACC
 kzemaMkaramuni:ACC
@@ -264,8 +270,10 @@ gUQaboDakasaMgraha:ACC
 gfhanirUpaRasaMkzepa:ACC
 gfhArcanasaMprokzaRa:ACC
 gfhyaBAzyasaMgraha:ACC
+gfhyaBAzyArTasaMgraha:ACC
 gfhyasTAlIpAkAnAMkarma:ACC
 gfhyAsaMgraha:ACC
+gfhyAsaMgrahapariSizwa:ACC
 godAnaviDisaMgraha:ACC
 goBilasaMDyAsUtra:ACC
 govindanyAyAlaMkAraBawwAcArya:ACC
@@ -364,6 +372,7 @@ tarkAlaMkAra:ACC
 tAjikasaMgraha:ACC
 tAjikAlaMkAra:ACC
 tAtparyasaMgraha:ACC
+tAntasaMgraha:ACC
 tAntrikasaMDyA:ACC
 tiNantaSezasaMgraha:ACC
 tiNantasaMgraha:ACC
@@ -412,6 +421,7 @@ dIpaMkara:ACC
 durgAsaMdehaBedikA:ACC
 devatAnAMgAyatrI:ACC
 devAgamAlaMkfti:ACC
+deSISabdasaMgraha:ACC
 dEnaMdinadAnakARqa:ACC
 dEnaMdinasadAcAradarpaRa:ACC
 dEvajYAlaMkfti:ACC
@@ -428,6 +438,8 @@ dvEtasidDAntasaMgraha:ACC
 DanaMkarIsAraRI:ACC
 DanaMjaya:ACC
 DanaMjayakoSa:ACC
+DanaMjayanAmamAlA:ACC
+DanaMjayaniGaRwu:ACC
 DanaMjayaBawwAcArya:ACC
 DanaMjayavijaya:ACC
 DanaMjayasaMgraha:ACC
@@ -545,6 +557,7 @@ prayogaraMtnamAlA:ACC
 prayogavivekasaMgraha:ACC
 prayogasaMgraha:ACC
 prayogasaMgrahaviveka:ACC
+praSastiviDiparaMparA:ACC
 praSnasaMgraha:ACC
 praSnasArasaMgraha:ACC
 prastAvasArasaMgraha:ACC
@@ -554,6 +567,7 @@ prAtaHsaMDyAprayoga:ACC
 prAtaHsaMDyAvandana:ACC
 prAtaHsaMDyAvandanaviDi:ACC
 prAtarmADyaMdinasavana:ACC
+prAtipadikagaRasaMgraha:ACC
 prAtipadikasaMjYAvAda:ACC
 prAtyahikatAntrikasaMDyApUjApadDati:ACC
 prAmARyakaRwakodDArasaMgraha:ACC
@@ -638,6 +652,7 @@ BUgolasaMgraha:ACC
 BedaDikkAranyakkArahuMkfti:ACC
 BezajakalpasArasaMgraha:ACC
 BogasaMkrAntiviDi:ACC
+BramarasaMdeSakAvya:ACC
 makarasaMkrAntitiladAna:ACC
 makarasaMkrAntidAnaprayoga:ACC
 maRikAYcanaprameyasaMgraha:ACC
@@ -667,10 +682,12 @@ mahAlayaSrAdDasaMgraha:ACC
 mahAsaMkalpa:ACC
 maheSvaranyAyAlaMkAraBawwAcArya:ACC
 mAGamAhAtmyasaMgraha:ACC
+mAtfkAvarRasaMgraha:ACC
 mADavasaMgraha:ACC
 mADyaMdinasaMhitA:ACC
 mADyaMdinasaMDyAprayoga:ACC
 mADyaMdinAraRyakavyAKyA:ACC
+mADyaMdinIyavedapariBAzANkasUtrARi:ACC
 mADyaMdinIyAcArasaMgrahadIpikA:ACC
 mADyaMdinISikzA:ACC
 mADyAhnikasaMDyAprayoga:ACC
@@ -686,10 +703,10 @@ munipuMgava:ACC
 mumukzusarvasvasArasaMgraha:ACC
 mumukzusArasaMgraha:ACC
 muhUrtakalpadrumIyasaMkrAntisaMjYakusuma:ACC
-muhUrtakalpadrumoyasaMkrAntisaMjYakusuma:ACC
 muhUrtasaMgraha:ACC
 muhUrtasaMcaya:ACC
 muhUrtAlaMkAra:ACC
+mUlyasaMgraha:ACC
 mftasaMjIvanI:ACC
 mftyuMjaya:ACC
 mftyuMjayagItA:ACC
@@ -715,6 +732,7 @@ mftyuMjayAdihomaviDi:ACC
 mftyuMjayAzwaka:ACC
 mftyusaMjovanIviDAna:ACC
 meGaMkara:ACC
+meGasaMdeSa:ACC
 melarAgasvarasaMgraha:ACC
 mETilasaMgraha:ACC
 yajuHsaMDyA:ACC
@@ -779,6 +797,7 @@ rAmarAmanyAyAlaMkAra:ACC
 rAmaSaMkara:ACC
 rAmaSaMkaraSarman:ACC
 rAmasidDAntasaMgraha:ACC
+rAmAgamasArasaMgraherAmatrayodaSAkzarI:ACC
 rAmAnujaguruparaMparA:ACC
 rAmAnujasidDAntasaMgraha:ACC
 rAmAyaRatAtparyasaMgraha:ACC
@@ -799,6 +818,7 @@ laGusaMgrahawIkA:ACC
 laGusAMKyasUtravftti:ACC
 liNgAdisaMgrahawippaRI:ACC
 lIlAsaMpAdanakrama:ACC
+leKAsaMgraha:ACC
 lokasaMgraha:ACC
 lOkikanyAyasaMgraha:ACC
 vacanasaMgraha:ACC
@@ -836,6 +856,7 @@ vivAhesaMdehadozOzaDa:ACC
 viviDaviDiprayogasaMgraha:ACC
 vivekacUqAmaRisaMgraha:ACC
 vivekasaMgraha:ACC
+viSizwAdvEtasaMgraha:ACC
 viSvanATanyAyAlaMkAra:ACC
 viSvaMBara:ACC
 viSvaMBaradIkzita:ACC
@@ -970,6 +991,7 @@ SArIrakasaMkzepa:ACC
 SArIrakasaMgraha:ACC
 SArIrakasaMbanDoktisaMkzepa:ACC
 SArIrakasUtrArTasaMgraha:ACC
+SAlAsTapaRqitavrAtadattottarARAMcasaMgrahaH:ACC
 SAstrasaMgraha:ACC
 SAstrasidDAntaleSasaMgraha:ACC
 SAstrasidDAntaleSasaMgrahasAra:ACC
@@ -1021,6 +1043,7 @@ SrutipurARasaMgraha:ACC
 SrutivAksArasaMgraha:ACC
 SrutisaMkziptavarRana:ACC
 SrutisaMgraha:ACC
+SrutismftipurARoktapramARasaMgraha:ACC
 SrutismftItihAsasArasaMgraha:ACC
 SrOtakarmapadArTasaMgraha:ACC
 SrOtapariBAzAsaMgrahavftti:ACC
@@ -1237,6 +1260,7 @@ saMGaSrImitra:ACC
 saMciti:ACC
 saMjayakaviSeKara:ACC
 saMjIvanI:ACC
+saMjIveSvara:ACC
 saMjYAkaraRapariSizwa:ACC
 saMjYAtantra:ACC
 saMjYApariBAzA:ACC
@@ -1390,7 +1414,9 @@ sAMkftya:ACC
 sAMKyakArikA:ACC
 sAMKyakramadIpikA:ACC
 sAMKyacandrikA:ACC
+sAMKyatattvacandrikA:ACC
 sAMKyatattvapradIpa:ACC
+sAMKyatattvapradIpikA:ACC
 sAMKyadarSana:ACC
 sAMKyapadArTagATA:ACC
 sAMKyaprayoga:ACC

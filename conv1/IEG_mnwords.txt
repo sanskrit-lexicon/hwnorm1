@@ -7,7 +7,7 @@ aRRanasiMha:IEG
 anutpannadAnasamudgrAhaka:IEG
 anna:IEG
 annaka:IEG
-anniyAyavAvadaRqErE:IEG
+anniyAyavAvadaRqairE:IEG
 amma:IEG
 ammanaganDavAraRa:IEG
 alavaRaklinnaKanaka:IEG

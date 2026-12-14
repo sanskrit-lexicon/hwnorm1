@@ -43,7 +43,7 @@ aNK:MW72
 aNg:MW72
 aNga:MW72
 aNgaka:MW72
-aNgaRA:MW72
+aNgaRa:MW72
 aNgatA:MW72
 aNgati:MW72
 aNgada:MW72
@@ -138,7 +138,7 @@ aticCanda:MW72
 aticCandas:MW72
 atidAnta:MW72
 atipaYcA:MW72
-atiSaNka:MW72
+atiSaNk:MW72
 atisanDam:MW72
 atisanDA:MW72
 atisanDAna:MW72
@@ -201,6 +201,7 @@ ananda:MW72
 anaBizaNga:MW72
 anaBisanDAna:MW72
 anaBisambanDa:MW72
+anamitampaca:MW72
 anambara:MW72
 analaNkarizRu:MW72
 anavanAmitavEjayanta:MW72
@@ -229,7 +230,6 @@ animantrita:MW72
 anilamBasamADi:MW72
 aniScintya:MW72
 anizaNga:MW72
-anuAramBa:MW72
 anukamp:MW72
 anukampaka:MW72
 anukampana:MW72
@@ -279,7 +279,7 @@ anuvyaYjana:MW72
 anuzaNga:MW72
 anuzaNgika:MW72
 anuzaNgin:MW72
-anuzaYja:MW72
+anuzaYj:MW72
 anuzaYjana:MW72
 anuzaYjanIya:MW72
 anuzaRqa:MW72
@@ -293,7 +293,7 @@ anusaYcaraRam:MW72
 anusaYcint:MW72
 anusaYjvar:MW72
 anusantan:MW72
-anusantf:MW72
+anusantF:MW72
 anusandah:MW72
 anusandiS:MW72
 anusandfS:MW72
@@ -335,6 +335,7 @@ antarikza:MW72
 antarikzya:MW72
 antarita:MW72
 antarIya:MW72
+antarupAtI:MW72
 antare:MW72
 antareRa:MW72
 antargata:MW72
@@ -398,6 +399,7 @@ anvakzarasanDi:MW72
 anvaNgam:MW72
 anvaYc:MW72
 anvAntrya:MW72
+anvAramBa:MW72
 anvAramBaRIyA:MW72
 apakalaNka:MW72
 apakuYja:MW72
@@ -521,9 +523,9 @@ aBisaNKya:MW72
 aBisaNKyA:MW72
 aBisaNKyeya:MW72
 aBisaNgam:MW72
-aBisaNgah:MW72
 aBisaNgupta:MW72
-aBisaNgf:MW72
+aBisaNgF:MW72
+aBisaNgrah:MW72
 aBisaYcar:MW72
 aBisaYcArin:MW72
 aBisaYci:MW72
@@ -681,6 +683,7 @@ aliYjara:MW72
 alinda:MW72
 alopANga:MW72
 avakuYcana:MW72
+avakuRWana:MW72
 avakuRWita:MW72
 avakrand:MW72
 avakranda:MW72
@@ -721,6 +724,7 @@ avalambin:MW72
 avalambya:MW72
 avaluYc:MW72
 avaluYcana:MW72
+avaluRWana:MW72
 avaluRWita:MW72
 avalumpana:MW72
 avazwamB:MW72
@@ -2873,7 +2877,6 @@ niGaRwikA:MW72
 niGaRwu:MW72
 nicaNkuRa:MW72
 nicandra:MW72
-nicANkuRa:MW72
 nicuNkuRa:MW72
 nicumpuRa:MW72
 niYj:MW72
@@ -3945,6 +3948,7 @@ BfNgArIwa:MW72
 BfNgi:MW72
 BfNgin:MW72
 BfNgiriwi:MW72
+BfRwikA:MW72
 BfRqi:MW72
 BeruRqa:MW72
 BeruRqaka:MW72
@@ -4235,6 +4239,7 @@ mucukunda:MW72
 muYc:MW72
 muYcaka:MW72
 muYcat:MW72
+muYj:MW72
 muYja:MW72
 muYjaka:MW72
 muYjara:MW72
@@ -4458,6 +4463,7 @@ laYja:MW72
 laYjikA:MW72
 laRq:MW72
 laRqa:MW72
+laRqra:MW72
 lampaka:MW72
 lampawa:MW72
 lampA:MW72
@@ -5028,6 +5034,7 @@ Santi:MW72
 Santu:MW72
 SampA:MW72
 Samb:MW72
+Samba:MW72
 Sambara:MW72
 Sambala:MW72
 Sambu:MW72
@@ -5038,7 +5045,6 @@ SambUputra:MW72
 SamBa:MW72
 SamBala:MW72
 SamBu:MW72
-SaMmba:MW72
 SayaRqa:MW72
 SayyamBava:MW72
 SaraRqa:MW72
@@ -5218,7 +5224,6 @@ zaRqaka:MW72
 zaRqAlI:MW72
 zaRqika:MW72
 zaRQa:MW72
-zANguRya:MW72
 zwamB:MW72
 saMyantf:MW72
 saMyantrita:MW72
@@ -5425,6 +5430,7 @@ saNgfByA:MW72
 saNgfhIta:MW72
 saNgfhRat:MW72
 saNgfhya:MW72
+saNgF:MW72
 saNgE:MW72
 saNgopana:MW72
 saNgopanIya:MW72
@@ -5681,11 +5687,11 @@ santuzwa:MW72
 santuzwi:MW72
 santuzya:MW72
 santuzyat:MW72
-santf:MW72
 santfRRa:MW72
 santfd:MW72
 santfdya:MW72
 santfp:MW72
+santF:MW72
 santejayat:MW72
 santoza:MW72
 santozaka:MW72
@@ -5864,7 +5870,7 @@ samanDakAra:MW72
 samanDakArIkfta:MW72
 samaBinand:MW72
 samaBinandita:MW72
-samaBivAYc:MW72
+samaBivAYC:MW72
 samaBisanDA:MW72
 samaBisanDAya:MW72
 samalaNkfta:MW72
@@ -6366,6 +6372,7 @@ samBava:MW72
 samBavat:MW72
 samBavya:MW72
 samBA:MW72
+samBARqaya:MW72
 samBARqya:MW72
 samBAra:MW72
 samBArya:MW72
@@ -6510,7 +6517,6 @@ sAmbavatI:MW72
 sAmbeSvara:MW72
 sAmBavI:MW72
 sAmBas:MW72
-sAmBARqaya:MW72
 sAyantana:MW72
 sAyamprAtika:MW72
 sAraNga:MW72

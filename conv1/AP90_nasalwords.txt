@@ -1,11 +1,4 @@
-akampana:AP90
-akARqa:AP90
-akiYcana:AP90
-akuRWa:AP90
-akrAnta:AP90
-akzAntiH:AP90
-aKaRqa:AP90
-aniNgya:AP90
+aBiyAYcA:AP90
+fnP:AP90
 dfnPUH:AP90
 dfnBUH:AP90
-nitambin:AP90

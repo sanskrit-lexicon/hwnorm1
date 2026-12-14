@@ -1405,6 +1405,7 @@ karaRqin:WIL
 karamba:WIL
 karambita:WIL
 karamBa:WIL
+karAmbuka:WIL
 karAlamba:WIL
 karAlambana:WIL
 karikumBa:WIL
@@ -1965,7 +1966,9 @@ KaYjanarata:WIL
 KaYjanAkfti:WIL
 KaYjanikA:WIL
 KaYjarIwa:WIL
-KawwANga:WIL
+KawvANga:WIL
+KawvANgaBft:WIL
+KawvANgin:WIL
 KaRqa:WIL
 KaRqaka:WIL
 KaRqakaTA:WIL
@@ -1997,8 +2000,6 @@ KaRqitASaMsa:WIL
 KaRqin:WIL
 KaRqIra:WIL
 KaRqya:WIL
-KadvANgaBft:WIL
-KadvANgin:WIL
 KaBrAnti:WIL
 Kamba:WIL
 KaraganDaniBA:WIL
@@ -2838,6 +2839,7 @@ taraRqapAdA:WIL
 taranta:WIL
 tarambuja:WIL
 tarAnDu:WIL
+tarupaNkti:WIL
 tarkupiRqa:WIL
 tAwaNka:WIL
 tAqaNka:WIL
@@ -5210,7 +5212,7 @@ vimbAgata:WIL
 vimbikA:WIL
 vimbita:WIL
 vimbu:WIL
-vimbeHzWa:WIL
+vimbozWa:WIL
 viyadgaNgA:WIL
 viraYca:WIL
 virahotkaRWitA:WIL
@@ -5272,6 +5274,7 @@ visambAda:WIL
 visambAdin:WIL
 viskantf:WIL
 viskanda:WIL
+visPuliNga:WIL
 visyanda:WIL
 visraganDi:WIL
 visramBa:WIL
@@ -5479,7 +5482,7 @@ SAntika:WIL
 SAntikara:WIL
 SAntikarttf:WIL
 SAntikAma:WIL
-SAntigwaha:WIL
+SAntigfha:WIL
 SAntida:WIL
 SAntihoma:WIL
 SAntyuda:WIL
@@ -5660,7 +5663,6 @@ zumBa:WIL
 zfmBa:WIL
 zoqaSANGri:WIL
 zvaYja:WIL
-saumdvahat:WIL
 saMyatendriya:WIL
 saMyantf:WIL
 saMramBa:WIL
@@ -6048,7 +6050,7 @@ samprEza:WIL
 samprokzaRa:WIL
 samprokzita:WIL
 samplava:WIL
-samPAsna:WIL
+samPAla:WIL
 samPulla:WIL
 samPewa:WIL
 samba:WIL

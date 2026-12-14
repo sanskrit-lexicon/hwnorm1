@@ -52,7 +52,6 @@ apAnnATa:YAT
 apAnniDi:YAT
 apfTagDarmmaSIla:YAT
 aprasanna:YAT
-abaBinna:YAT
 aBinna:YAT
 aBinnatA:YAT
 aBinnAtman:YAT
@@ -66,6 +65,7 @@ armma:YAT
 alaNkarmmIRa:YAT
 avacCinna:YAT
 avapanna:YAT
+avaBinna:YAT
 avasanna:YAT
 avANmuKa:YAT
 avicCinna:YAT
@@ -1091,7 +1091,6 @@ sonmAda:YAT
 sOdAmnI:YAT
 skanna:YAT
 sKalanmati:YAT
-stumm:YAT
 strIDarmma:YAT
 strIDarmmayoga:YAT
 strIDarmmiRI:YAT

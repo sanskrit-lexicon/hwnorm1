@@ -82,7 +82,7 @@ antarvaMSika:IEG
 antevAsin:IEG
 antevAsinI:IEG
 anDAruvA:IEG
-anniyAyavAvadaRqErE:IEG
+anniyAyavAvadaRqairE:IEG
 aparamparAgobalIvarda:IEG
 aparamparAbalIvarda:IEG
 aparamparAbalIvardagrahaRa:IEG
@@ -158,6 +158,7 @@ AseDaBaNgADikfta:IEG
 AsTAnamaRqapa:IEG
 iqaNga:IEG
 iqaNgEvari:IEG
+iLampuYjE:IEG
 indu:IEG
 indra:IEG
 indracCanda:IEG
@@ -165,7 +166,6 @@ indradaRqa:IEG
 indradfzwi:IEG
 indrAsana:IEG
 indriya:IEG
-ilampuYjE:IEG
 ilAYjanEpperu:IEG
 IraNkolli:IEG
 IlakkaruNkASu:IEG
@@ -193,6 +193,7 @@ upasanDi:IEG
 upasampadA:IEG
 umbara:IEG
 umbaraBeda:IEG
+umbaraBedaH:IEG
 umbali:IEG
 urandara:IEG
 urgAmuRqa:IEG
@@ -347,7 +348,7 @@ gaRqA:IEG
 ganjwar:IEG
 ganDakuwI:IEG
 ganDaSAli:IEG
-ganDashastimAqa:IEG
+ganDahastimAqa:IEG
 gampaRa:IEG
 gANgeya:IEG
 gARWi:IEG
@@ -362,6 +363,7 @@ guRWa:IEG
 guRqa:IEG
 gUQajAlabanDa:IEG
 gUQamaRqapa:IEG
+gfhAvataraRaharitapakvasasyekzucAraRalavanopamardanarocikAciwolAgrahaRapIWakapIWikAKawvApaharaRakAzWenDana:IEG
 goRqapeRqAra:IEG
 gotrAntara:IEG
 gondrama:IEG
@@ -378,6 +380,7 @@ caRqapracaRqa:IEG
 caRqeSvara:IEG
 caRdeSvarapperuvilE:IEG
 caturaNga:IEG
+caturAGAwAntarvartijalapAzARaniDinikzepaSulkAdisarvatejaHsvAmyasahita:IEG
 caturdantasamara:IEG
 caturmuKabimba:IEG
 caturviMSatitIrTaNkarapawwa:IEG
@@ -1021,7 +1024,7 @@ SAntivArika:IEG
 SAntyAgAra:IEG
 SAntyAgArADikfta:IEG
 SAntyAgArika:IEG
-SASukAniwanka:IEG
+SASukAniwaNka:IEG
 SAsanaBARqArin:IEG
 SAsanasaYcArin:IEG
 SAsanasundarI:IEG
@@ -1033,6 +1036,7 @@ SivapaYcAyatana:IEG
 SivaBARqArin:IEG
 SivamaRqaladIkzA:IEG
 Sizzinti:IEG
+SulkadaRqadARa:IEG
 SulkamaRqapikA:IEG
 SfNga:IEG
 SfNgAraBoga:IEG
@@ -1168,6 +1172,7 @@ sAmanta:IEG
 sAmantapaqirA:IEG
 sAmantADikArin:IEG
 sAmantADipati:IEG
+sAmantAmAtyadUtAnAm:IEG
 sAmantika:IEG
 sArDaYcara:IEG
 sAhasamallANka:IEG
@@ -1185,11 +1190,12 @@ suNkavergaqe:IEG
 suRqaka:IEG
 sumantra:IEG
 suvarRadaRqa:IEG
+suvarRadaRqaahidaRqa:IEG
 sUtrAntika:IEG
 sUtrAntikinI:IEG
 seNkoqikkARam:IEG
 senANga:IEG
-senEyalNgAqika:IEG
+senEyaLNgAqika:IEG
 serANg:IEG
 sEnikasaNGamuKya:IEG
 sodraNga:IEG
@@ -1220,6 +1226,7 @@ haladagANga:IEG
 haladaRqa:IEG
 hasantikA:IEG
 hastidaRqa:IEG
+hastidaRqavarabalIvarda:IEG
 hastidanta:IEG
 hastibanDa:IEG
 hiRqipaka:IEG

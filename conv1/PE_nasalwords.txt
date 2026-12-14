@@ -380,7 +380,7 @@ caRqatuRqaka:PE
 caRqabala:PE
 caRqaBArgava:PE
 caRqamahAsena:PE
-caRqamuRqas:PE
+caRqamuRqa:PE
 caRqavega:PE
 caRqAla:PE
 caRqikA:PE
@@ -435,7 +435,7 @@ cintAmaRi:PE
 ciraYjIvI:PE
 cirantaka:PE
 cuYcu:PE
-cenkaRRarAja:PE
+ceNkaRRarAja:PE
 Candodeva:PE
 jaNgAri:PE
 jaNGAbanDu:PE
@@ -510,7 +510,6 @@ daRqam:PE
 daRqi:PE
 daRqI:PE
 daDimaRqodaka:PE
-danqa:PE
 dantaDvaja:PE
 dantavaktra:PE
 dantimuKa:PE
@@ -556,7 +555,7 @@ nandivega:PE
 nandisena:PE
 nandI:PE
 nandISvara:PE
-nambUtiris:PE
+nambUtiri:PE
 narAntaka:PE
 narizyanta:PE
 nalatantu:PE
@@ -584,14 +583,13 @@ paYcagaRa:PE
 paYcacUqA:PE
 paYcaja:PE
 paYcajana:PE
-paYcajanas:PE
 paYcajanI:PE
 paYcatantra:PE
 paYcatIrTa:PE
-paYcadevIs:PE
+paYcadevI:PE
 paYcaDanus:PE
 paYcanada:PE
-paYcaprARas:PE
+paYcaprARa:PE
 paYcabrahmAsana:PE
 paYcaBUta:PE
 paYcamahAyajYa:PE
@@ -630,8 +628,8 @@ pAYcAlI:PE
 pAYcAlya:PE
 pARqa:PE
 pARqara:PE
+pARqava:PE
 pARqavapraveSaparva:PE
-pARqavas:PE
 pARqu:PE
 pARqura:PE
 pARqurAzwra:PE
@@ -834,7 +832,6 @@ raTAtiraTasaNKyAnaparva:PE
 rantideva:PE
 ramBa:PE
 ramBA:PE
-ralamba:PE
 rAgaKARqava:PE
 rAjasUyAramBa:PE
 ripuYjaya:PE
@@ -1003,7 +1000,7 @@ SfNgAravalli:PE
 SfNgerI:PE
 SElakampI:PE
 SESirinDra:PE
-SORqikas:PE
+SORqika:PE
 SrIkuYja:PE
 SrIkuRqa:PE
 SrIkuRqala:PE
@@ -1131,10 +1128,10 @@ hariScandra:PE
 haryaNka:PE
 hastipiRqa:PE
 hiqimba:PE
+hiqimbavaDaparva:PE
+hiqimbavana:PE
 hiqimbA:PE
-hidimbavaDaparva:PE
-hidimbavana:PE
-hidimbI:PE
+hiqimbI:PE
 hiraRyabindu:PE
 hiraRyaSfNgam:PE
 huRqa:PE

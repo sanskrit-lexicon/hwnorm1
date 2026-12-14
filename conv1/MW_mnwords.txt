@@ -27,7 +27,7 @@ aDvApanna:MW
 ananna:MW
 anavacCinna:MW
 anavacCinnahAsa:MW
-anACfRRa:MW
+anAcCfRRa:MW
 anApanna:MW
 anAmnAta:MW
 anirviRRa:MW
@@ -123,6 +123,7 @@ annAcCAdana:MW
 annAttf:MW
 annAda:MW
 annAdana:MW
+annAditamA:MW
 annAdin:MW
 annAdya:MW
 annAdyakAma:MW
@@ -295,6 +296,7 @@ AsannanivAsin:MW
 AsannaprasavA:MW
 AsannayoDin:MW
 Asannavartin:MW
+Asannizu:MW
 Asyasammita:MW
 ityunmfSya:MW
 ityetannAmaka:MW
@@ -341,7 +343,7 @@ unnatAnata:MW
 unnati:MW
 unnatimat:MW
 unnatISa:MW
-unnateCa:MW
+unnatecCa:MW
 unnad:MW
 unnadDa:MW
 unnaB:MW
@@ -698,7 +700,7 @@ CinnasTURa:MW
 Cinnahasta:MW
 CinnA:MW
 CinnAntra:MW
-CinnAbra:MW
+CinnABra:MW
 CinnodBavA:MW
 jagannATa:MW
 jagannATakzetra:MW
@@ -982,6 +984,7 @@ navAnnahOtra:MW
 navAnnezwi:MW
 nazwajanman:MW
 nAgammA:MW
+nAticCinna:MW
 nAtiBinna:MW
 nAtyupapanna:MW
 nABijanman:MW
@@ -1543,7 +1546,6 @@ mahAnAmnika:MW
 mahAnAmnI:MW
 mahAnAmnIvrata:MW
 mahAnimna:MW
-mahApuruzavidyAyAMvizRurahasyekzetrakARqejagannATamAhAtmya:MW
 mahAsanna:MW
 mahAsanni:MW
 mahAsammata:MW
@@ -1637,7 +1639,6 @@ ramaRIyajanman:MW
 raSanasammita:MW
 rasatanmAtra:MW
 rAgacCanna:MW
-rAjayakzmannAman:MW
 rAjAnna:MW
 rAjImanmatIparityAga:MW
 rAtrimmanya:MW
@@ -1999,7 +2000,7 @@ sannamusala:MW
 sannamusale:MW
 sannavAc:MW
 sannaSarIra:MW
-sannaharsha:MW
+sannaharza:MW
 sannAman:MW
 sanni:MW
 sannimat:MW
@@ -2144,7 +2145,6 @@ sammahas:MW
 sammA:MW
 sammAtura:MW
 sammAtf:MW
-sammAtri:MW
 sammAda:MW
 sammAna:MW
 sammAnakara:MW
@@ -2168,6 +2168,7 @@ sammitavarRA:MW
 sammiti:MW
 sammimardizu:MW
 sammimAnayizu:MW
+sammimikz:MW
 sammil:MW
 sammilita:MW
 sammiSra:MW
@@ -2206,6 +2207,7 @@ sammUQapiqakA:MW
 sammUQahfdaya:MW
 sammUQA:MW
 sammUtraRa:MW
+sammUrC:MW
 sammUrCa:MW
 sammUrCaja:MW
 sammUrCana:MW

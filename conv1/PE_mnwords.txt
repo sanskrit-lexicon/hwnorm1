@@ -9,7 +9,7 @@ unmAdinI:PE
 unmuca:PE
 kinnara:PE
 kuraNNu:PE
-cenkaRRarAja:PE
+ceNkaRRarAja:PE
 cennAsu:PE
 jagannATa:PE
 diNnAga:PE

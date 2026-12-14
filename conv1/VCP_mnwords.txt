@@ -35,6 +35,7 @@ aDArmmika:VCP
 aDikarmma:VCP
 aDikarmmakara:VCP
 aDikarmmakfta:VCP
+aDikarmman:VCP
 aDikarmmika:VCP
 aDivinnA:VCP
 aDvarakarmman:VCP
@@ -86,6 +87,7 @@ apratipanna:VCP
 aprapanna:VCP
 aprasanna:VCP
 abjakarRRikA:VCP
+aBigUrRRa:VCP
 aBinizpanna:VCP
 aBinna:VCP
 aBinnapuwa:VCP
@@ -102,6 +104,7 @@ ammaya:VCP
 ayaScUrRRa:VCP
 ayaskarRRI:VCP
 araRyaDarmma:VCP
+arigUrRRa:VCP
 arRRava:VCP
 arRRavaja:VCP
 arRRavodBava:VCP
@@ -274,6 +277,7 @@ unmeza:VCP
 unmocana:VCP
 upakarRRa:VCP
 upacarmma:VCP
+upacarmman:VCP
 upaDarmma:VCP
 upapanna:VCP
 upasanna:VCP
@@ -289,6 +293,7 @@ UrRRAyu:VCP
 UrRRAvana:VCP
 UrRRAstuka:VCP
 UrRRu:VCP
+UrdDakarmman:VCP
 UrdDvakarmman:VCP
 UrdDvAmnAya:VCP
 Urmmi:VCP
@@ -305,6 +310,7 @@ ekaDarmman:VCP
 ekaparRRA:VCP
 ekavarRRI:VCP
 ekAnna:VCP
+ekAnnaviMSati:VCP
 elAparRRI:VCP
 Endradyumna:VCP
 EndraSarmmi:VCP
@@ -312,6 +318,7 @@ Onnetra:VCP
 OpakarRRika:VCP
 OpaDarmmya:VCP
 OrRRa:VCP
+OrRRaka:VCP
 OrRRAvata:VCP
 OrRRika:VCP
 kakummatI:VCP
@@ -326,6 +333,7 @@ karRRakaRqU:VCP
 karRRakzveqa:VCP
 karRRagataroga:VCP
 karRRajAha:VCP
+karRRatAqa:VCP
 karRRatAla:VCP
 karRRadarpaRa:VCP
 karRRadunduBi:VCP
@@ -338,6 +346,7 @@ karRRaparAkrama:VCP
 karRRaparvan:VCP
 karRRapAka:VCP
 karRRapAli:VCP
+karRRapAlI:VCP
 karRRapAlyAmaya:VCP
 karRRapiSAcI:VCP
 karRRapura:VCP
@@ -350,6 +359,7 @@ karRRaprAya:VCP
 karRRaPala:VCP
 karRRaBUzaRa:VCP
 karRRamala:VCP
+karRRamowi:VCP
 karRRamowI:VCP
 karRRayoni:VCP
 karRRala:VCP
@@ -495,6 +505,7 @@ kftakarmman:VCP
 kftavarmman:VCP
 kftAnna:VCP
 kfmikarRRa:VCP
+kfmikarRRaka:VCP
 kfzRakarmman:VCP
 kfzRacUrRRa:VCP
 kfzRavarRRa:VCP
@@ -539,6 +550,7 @@ gIrRRi:VCP
 guRaDarmma:VCP
 guRasammUQa:VCP
 gUQotpanna:VCP
+gUrRRa:VCP
 gocarmman:VCP
 goDarmma:VCP
 gomedasanniBa:VCP
@@ -558,6 +570,7 @@ Garmmasvaram:VCP
 Garmmasveda:VCP
 GarmmAnta:VCP
 GarmmAntakAmukI:VCP
+GiRRa:VCP
 GuzwAnna:VCP
 GUrRRa:VCP
 GUrRRana:VCP
@@ -576,6 +589,7 @@ caturRRavati:VCP
 caturTIkarmma:VCP
 carmma:VCP
 carmmakazA:VCP
+carmmakasA:VCP
 carmmakAra:VCP
 carmmakArI:VCP
 carmmakIla:VCP
@@ -597,6 +611,7 @@ carmmapawwikA:VCP
 carmmapatrA:VCP
 carmmapAdukA:VCP
 carmmapuwa:VCP
+carmmapuwaka:VCP
 carmmapraBedikA:VCP
 carmmaprasevikA:VCP
 carmmamaRqala:VCP
@@ -651,9 +666,10 @@ Cinnaruha:VCP
 CinnaveSikA:VCP
 CinnaSvAsa:VCP
 CinnA:VCP
-CinnIdBavA:VCP
+CinnodBavA:VCP
 jagannATa:VCP
 jagannivAsa:VCP
+jagannu:VCP
 jaganmaNgala:VCP
 jaganmohinI:VCP
 jatUkarRRa:VCP
@@ -676,6 +692,7 @@ janmAzwamI:VCP
 janmin:VCP
 janmejaya:VCP
 jambuKaRqavinirmmARa:VCP
+jambUKaRqavinirmmARa:VCP
 jayaDarmman:VCP
 jalakUrmma:VCP
 jalajanman:VCP
@@ -737,6 +754,7 @@ dramma:VCP
 drumma:VCP
 droRaSarmmapada:VCP
 dvAdaSamAsakarmman:VCP
+dviHsvinna:VCP
 dvijanman:VCP
 dvidAmnI:VCP
 dvisvinna:VCP
@@ -786,6 +804,7 @@ DArmmapattana:VCP
 Dftavarmman:VCP
 Dfzwadyumna:VCP
 DmANkzanAmnI:VCP
+DvANkzanAmnI:VCP
 DvAntonmeza:VCP
 nagarAdisanniveSa:VCP
 narammanya:VCP
@@ -806,6 +825,7 @@ nizRRAta:VCP
 nizpanna:VCP
 nIlacarmman:VCP
 nIlAmbujanman:VCP
+nunna:VCP
 nfpAnna:VCP
 nfmRa:VCP
 nOkarmman:VCP
@@ -849,9 +869,11 @@ punarjanman:VCP
 punarRRava:VCP
 punnAga:VCP
 punnAwa:VCP
+punnAqa:VCP
 punnAman:VCP
 purojanman:VCP
 pustakarmman:VCP
+pUrbakarmman:VCP
 pUrvakarmman:VCP
 pfzWamarmman:VCP
 praklinna:VCP
@@ -868,6 +890,7 @@ pratyunnamana:VCP
 pradyumna:VCP
 prapanna:VCP
 prapannAqa:VCP
+prapunnAwa:VCP
 prapunnAqa:VCP
 praBinna:VCP
 prasanna:VCP
@@ -881,6 +904,7 @@ prokzaRRa:VCP
 bahucCinnA:VCP
 budDaDarmma:VCP
 bfhatkarmman:VCP
+bfhaddyumna:VCP
 bfhadDarmman:VCP
 bfhadDarmmapurARa:VCP
 bfhannala:VCP
@@ -897,6 +921,7 @@ Binnaparikarmman:VCP
 BinnaBinnAtman:VCP
 BinnayojanI:VCP
 Binnavarcas:VCP
+Binnavarcaska:VCP
 BinnaviwkA:VCP
 BinnArTa:VCP
 BUtalonmATa:VCP
@@ -921,6 +946,7 @@ munyanna:VCP
 mUzakaparRRI:VCP
 mUzikaparRRI:VCP
 meGavarRRA:VCP
+mnA:VCP
 rAjaDarmma:VCP
 rAjAnna:VCP
 rUpatanmAtra:VCP
@@ -932,6 +958,7 @@ varRRakUpikA:VCP
 varRRacAraka:VCP
 varRRajyezWa:VCP
 varRRatUli:VCP
+varRRatUlI:VCP
 varRRada:VCP
 varRRadAtrI:VCP
 varRRadUta:VCP
@@ -963,6 +990,11 @@ viSvakarmman:VCP
 viSvaparRRI:VCP
 vizaDarmman:VCP
 vizRuDarmma:VCP
+vfhatkarmman:VCP
+vfhaddyumna:VCP
+vfhadDarmman:VCP
+vfhadDarmmapurARa:VCP
+vfhannaqA:VCP
 vfhannala:VCP
 vfhannalA:VCP
 vetanAnapAkarmman:VCP
@@ -1074,6 +1106,7 @@ suvarRRa:VCP
 suvarRRabindu:VCP
 suSarmman:VCP
 suzumRA:VCP
+sUrmma:VCP
 sUrmmi:VCP
 sonmAda:VCP
 skanna:VCP
@@ -1089,6 +1122,7 @@ svarRRakAya:VCP
 svinna:VCP
 hanna:VCP
 hamma:VCP
+hammA:VCP
 harinmaRi:VCP
 harinmudga:VCP
 havizyAnna:VCP
