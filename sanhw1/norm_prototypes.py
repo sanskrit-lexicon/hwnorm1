@@ -83,11 +83,15 @@ def load_sanhw1_entries(path):
     """Load (hw, set_of_dicts) pairs from sanhw1.txt."""
     entries = []
     with open(path, "r", encoding="utf-8") as f:
-        for line in f:
+        for lineno, line in enumerate(f, 1):
             line = line.rstrip("\r\n")
             if not line:
                 continue
-            hw, dictstr = line.split(":", 1)
+            hw, sep, dictstr = line.partition(":")
+            if not sep or not hw or not dictstr:
+                raise ValueError(
+                    f"{path}:{lineno}: expected 'word:dicts' line, got {line!r}"
+                )
             entries.append((hw, set(dictstr.split(","))))
     return entries
 
@@ -174,7 +178,9 @@ def evaluate_key_rule(entries, rule_fn):
     - If any single dictionary D attests headwords from >=2 distinct base normkeys in that
       merged group, it is counted as a same-dictionary collision (harm / over-normalization proxy).
     """
-    base_groups = defaultdict(list)
+    # Only the count of distinct base keys is reported, so a set suffices
+    # (BUGHUNT L5: this was a defaultdict(list) holding every headword).
+    base_keys = set()
     # proto_key -> base_key -> list of (hw, dicts)
     proto_buckets = defaultdict(lambda: defaultdict(list))
     changed_examples = []
@@ -182,7 +188,7 @@ def evaluate_key_rule(entries, rule_fn):
     for hw, dicts in entries:
         base_key = normalize_key(hw)
         proto_key = rule_fn(base_key)
-        base_groups[base_key].append(hw)
+        base_keys.add(base_key)
         proto_buckets[proto_key][base_key].append((hw, dicts))
         if proto_key != base_key:
             changed_examples.append((hw, base_key, proto_key))
@@ -214,7 +220,7 @@ def evaluate_key_rule(entries, rule_fn):
 
     return {
         "total_headwords": total_headwords,
-        "base_normkeys": len(base_groups),
+        "base_normkeys": len(base_keys),
         "proto_normkeys": len(proto_buckets),
         "keys_changed": len(changed_examples),
         "change_rate": round(len(changed_examples) / total_headwords, 6) if total_headwords else 0.0,

@@ -20,14 +20,19 @@ _ANUN_EXCLUSION_RE = re.compile(
 )
 
 
-def proberrors(dictionary, convention):
-	"""Filter convention 1 anunwords for a dictionary into proberrors/anunwords.txt."""
+def proberrors(dictionary, convention, mode="a"):
+	"""Filter convention 1 anunwords for a dictionary into proberrors/anunwords.txt.
+
+	mode="w" truncates the output first (use for the first dictionary of a
+	run, so a re-run does not duplicate every row — BUGHUNT L2); later
+	dictionaries of the same run append with mode="a".
+	"""
 	if convention != 1:
 		return
 	counter1 = 0
 	with (
 		open("conv1/" + dictionary + "_anunwords.txt", encoding="utf-8") as fin_anun,
-		open("proberrors/anunwords.txt", "a", encoding="utf-8") as fout_anun,
+		open("proberrors/anunwords.txt", mode, encoding="utf-8") as fout_anun,
 	):
 		for line in fin_anun:
 			if not _ANUN_EXCLUSION_RE.search(line):
@@ -37,5 +42,5 @@ def proberrors(dictionary, convention):
 
 
 if __name__ == "__main__":
-	for dictionary in ALLDICTS:
-		proberrors(dictionary, 1)
+	for index, dictionary in enumerate(ALLDICTS):
+		proberrors(dictionary, 1, mode="w" if index == 0 else "a")

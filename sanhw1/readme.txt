@@ -16,11 +16,11 @@ NOTES
 This was previously on Cologne server in scans/awork/sanhw1 directory.
 Note: for a new dictionary, modify the 'dictyear' variable in sanhw1.py.
 * remake sanhw1.txt and hwnorm1c.txt
-python sanhw1.py sanhw1.txt
-python hwnorm1c.py sanhw1.txt hwnorm1c.txt
+python3 sanhw1.py sanhw1.txt
+python3 hwnorm1c.py sanhw1.txt hwnorm1c.txt
 * TODO remake hwnorm1c.sqlite and move to simple-search
 echo "2) hwnorm1c_sql_input.txt"
-python make_hwnorm1c_sql_input.py hwnorm1c.txt hwnorm1c_sql_input.txt
+python3 make_hwnorm1c_sql_input.py hwnorm1c.txt hwnorm1c_sql_input.txt
 echo "3) hwnorm1c.sqlite"
 rm hwnorm1c.sqlite
 sqlite3 hwnorm1c.sqlite < hwnorm1c.sql
@@ -33,12 +33,12 @@ mv hwnorm1c.sqlite ../../csl-apidev/simple-search/hwnorm1/
 * ------------------------------------------------
 * Notes from prior work
 * ------------------------------------------------
-* 01-15-2020  python2/3 conversions 
-sanhw1.py and hwnorm1.py now work in either python2 or python3.
+* 01-15-2020  python2/3 conversions (updated 14-12-2026)
+sanhw1.py, hwnorm1.py and sanhw2.py now work in either python2 or python3.
+(sanhw2.py was ported to python3 earlier; an older version of this note
+wrongly said it had not been converted.)
 The Sanskrit sorting in sanhw1 is modified to use slp_cmp.py module.
-sanhw2.py has not been converted to python3.
-There is no current need for sanhw2.txt; when the need arises,
-sanhw2.py can be adjusted to be python2/3 compatible.
+There is no current need for sanhw2.txt.
 At the same time, sanhw1.py detects where it is being run (either
 cologne or xampp); and makes appropriate adjustments.
 The assumed location of the 'hwnorm1' parent folder is

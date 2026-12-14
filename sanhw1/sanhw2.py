@@ -101,6 +101,8 @@ class HW2(object):
    (self.pagecol,self.hw,self.line12) = parts
    self.L = n  # default, line number within hw2 file
    self.type='n'
+  else:
+   raise ValueError("hw2 line %s: expected 3-5 colon-separated fields, got %s: %r" % (n, len(parts), line))
 
 def init_hw2(filein):
  recs=[]
@@ -109,6 +111,8 @@ def init_hw2(filein):
   n = 0
   for line in f:
    n = n + 1
+   if not line.strip():
+    continue
    rec = HW2(line,n)
    recs.append(rec)
  #print(len(recs),"records from",filein)
