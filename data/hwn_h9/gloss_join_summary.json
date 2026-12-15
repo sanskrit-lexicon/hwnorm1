@@ -1,0 +1,39 @@
+{
+ "stratum": "cross_dict_only",
+ "n_pairs": 200,
+ "channel_llm": {
+  "label": "blind cross-family pre-screen, executor GLM 5.3 Flash (zai-coding-plan/glm-5.3-flash); labels fixed BEFORE the ETL ran",
+  "counts": {
+   "SAME_LEXEME": 197,
+   "UNCERTAIN": 3
+  },
+  "homograph_collision_rate": "0/200 = 0.0000",
+  "uncertain_rate": "3/200 = 0.0150",
+  "zero_num_upper95_rule_of_three": "0/200 -> <= 0.0150",
+  "human_channel": "NOT run -- human-only per estate rules (MG); no fabricated labels"
+ },
+ "channel_deterministic": {
+  "source": "csl-orig v02 sibling checkout (kosha.db empty locally: 0 bytes; csl-sqlite cache only mw/ap90/pwg)",
+  "counts": {
+   "HOMOGRAPH_SUSPECT": 77,
+   "NEUTRAL": 118,
+   "UNRESOLVED_MISSING_B": 2,
+   "UNRESOLVED_MISSING_A": 3
+  },
+  "agreement_with_llm": {
+   "det=HOMOGRAPH_SUSPECT x llm=SAME_LEXEME": 77,
+   "det=NEUTRAL x llm=SAME_LEXEME": 115,
+   "det=NEUTRAL x llm=UNCERTAIN": 3,
+   "det=UNRESOLVED_MISSING_A x llm=SAME_LEXEME": 3,
+   "det=UNRESOLVED_MISSING_B x llm=SAME_LEXEME": 2
+  }
+ },
+ "coverage": {
+  "dicts_needed": 39,
+  "dict_files_missing": [
+   "PD"
+  ],
+  "pairs_unresolved": 5
+ },
+ "notes": "deterministic verdicts are heuristic witnesses, not silver truth; thresholds documented in the module docstring"
+}

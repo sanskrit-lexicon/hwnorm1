@@ -111,11 +111,11 @@ Every hypothesis below is genuinely new relative to those IDs.
 - **Claim:** Joining `cross_dict_only` merge groups from `norm_prototypes.py` against `kosha` / `csl-atlas/data/mw_vs_pw/` gloss-similarity scores reveals accidental cross-dictionary homograph collapses missed by the `same_dict_collision` proxy.
 - **Committed dataset(s) & join key:** [`docs/gold_400_sample.csv`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/gold_400_sample.csv), `kosha` concordances; join key = dictionary siglum $\times$ SLP1 `normkey`.
 - **Method:** Compute gloss-overlap / ISCLS-2024 alignment score (Patel & Kulkarni 2024) on the 200 `cross_dict_only` rows of `gold_400_sample.csv`, paired with blind cross-family LLM pre-screening (honest `model×human` channel labels).
-- **Expected output:** Homograph collision rate among `cross_dict_only` merges.
-- **Research read:** Closes the blind spot of surface-only collision proxies by incorporating lexical semantics.
-- **Learner read:** Prevents unrelated homographs from different dictionaries from being silently merged under one search key.
+- **Expected output:** Homograph collision rate among `cross_dict_only` merges — measured: [`docs/HWN_H9_HOMOGRAPH_RESULTS.md`](HWN_H9_HOMOGRAPH_RESULTS.md) (H9027).
+- **Research read:** Closes the blind spot of surface-only collision proxies by incorporating lexical semantics. **Measured (15-12-2026):** blind LLM pre-screen found **0/200** confident homographs (upper-95 ≤ 1.5%, 3 UNCERTAIN) across the three sampled strata — the hypothesis is **not supported** on this sample; the deterministic entry-body-overlap witness flags 77/200 but all are a cross-metalanguage artifact (canary: `pretar` „Wohltäter, Liebhaber" ≈ `pretf` "one who loves or cherishes" — same pretṛ, disjoint gloss languages).
+- **Learner read:** Prevents unrelated homographs from different dictionaries from being silently merged under one search key — on these strata the merge is semantically safe; the residual risk sits in the 1.5% uncertain nasal-cluster forms.
 - **Nearest existing ID + delta:** `HWN-H1` tests *same-dictionary* collision as a harm proxy; `HWN-H9` tests *cross-dictionary semantic* divergence.
-- **Data-readiness:** Needs `kosha` gloss-join ETL.
+- **Data-readiness:** Measured (H9027, 15-12-2026): shipped as the csl-orig `v02` gloss-join (kosha.db 0 bytes locally); channel D limited to same-metalanguage pairs until an ISCLS-2024-style aligner lands; `model×human` matrix open — the human leg is MG-only.
 
 ### `HWN-H10` — Learned generic rewrites from committed collapse pairs recover the cascade op inventory, but naive support-ranked promotion is harm-dominated
 - **Claim:** Brill–Moore-style context-bounded rewrites mined from `hwnorm1c.txt` collapse groups (63,809 aligned pairs → 239 distinct ops) recover the committed cascade's own op classes from data alone, while the naive top-25-by-support ruleset applied as promotion candidates on top of `normalize_key` incurs same-dict collision harm far above the 0.05 gate (measured: 0.6748, silver precision 0.3252 at 409 new merges).
