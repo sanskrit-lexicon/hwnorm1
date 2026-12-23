@@ -17,6 +17,18 @@ Method notes:
   no shipping gate is touched or relaxed (two-gates principle, H825).
 - Fence honoured: this mines committed collapse pairs, NOT unattested headword
   mining (refuted: T2607-01, 38.6% precision).
+
+Dictionary-set conditioning (the 23-12-2026 queue item, Rank 5): hand rule #7
+earns its F0.5 by restricting candidates to the normalization.pdf dictionary
+sets (OPT_6_1/6_2/6_3). The learned analogue gates each op to its SUPPORT
+DICTIONARIES — the union of dict codes of the hwnorm1c groups that yielded the
+op — and applies the op only to base normkeys attested in at least one of them.
+Conditioning operates at base-key granularity with the key's attestation taken
+as the union over all dictionaries listing it: that is the faithful-to-
+production model, since a promoted rule rewrites at key level in hwnorm1c and
+the same-dict collision harm is then measured at dictionary level by the
+unchanged harness. The naive (unconditioned) variant stays refuted; this
+re-score tests whether support-dict conditioning changes that verdict.
 """
 import argparse
 import json
@@ -38,15 +50,17 @@ START = "^"
 END = "$"
 
 
-def load_hwnorm1c_groups(path):
-    """Parse collapse-group lines into normkey -> set(keys).
+def load_hwnorm1c_groups_full(path):
+    """Parse collapse-group lines into (groups, group_dicts, stats).
 
-    Real format (one line per group): `normkey:normkey:D1,D2;variant:dicts;...`
-    — the head segment repeats the normkey, then `;`-separated variant
-    segments `key:dicts`. Malformed head lines and malformed variant segments
-    are skipped and counted, never silently dropped.
+    Same parsing contract as :func:`load_hwnorm1c_groups` (malformed lines and
+    segments skipped and counted), plus per-group dictionary sets: each
+    segment carries `key:dicts` with comma-separated dict codes, and
+    `group_dicts[normkey]` is the union over all segments of the line
+    (updated, so duplicate normkey lines union rather than overwrite).
     """
     groups = {}
+    group_dicts = defaultdict(set)
     skipped_lines = 0
     skipped_segments = 0
     total = 0
@@ -61,18 +75,26 @@ def load_hwnorm1c_groups(path):
             if len(head) != 3:
                 skipped_lines += 1
                 continue
-            normkey, key0, _dicts = head
+            normkey, key0, head_dicts = head
             keys = {key0}
+            group_dicts[normkey].update(d for d in head_dicts.split(",") if d)
             for seg in segments[1:]:
                 parts = seg.split(":")
                 if len(parts) != 2 or not parts[0]:
                     skipped_segments += 1
                     continue
                 keys.add(parts[0])
+                group_dicts[normkey].update(d for d in parts[1].split(",") if d)
             groups[normkey] = keys
     stats = {"lines_total": total, "lines_skipped_malformed": skipped_lines,
              "segments_skipped_malformed": skipped_segments,
              "groups": len(groups)}
+    return groups, group_dicts, stats
+
+
+def load_hwnorm1c_groups(path):
+    """Back-compat wrapper: (groups, stats) without per-group dict sets."""
+    groups, _group_dicts, stats = load_hwnorm1c_groups_full(path)
     return groups, stats
 
 
@@ -149,15 +171,20 @@ def op_replacement(_op, y):
     return y
 
 
-def learn_ops(groups, max_group_size=8, max_pairs_per_group=6):
+def learn_ops(groups, max_group_size=8, max_pairs_per_group=6, group_dicts=None):
     """Count per-op support (# distinct normkey groups yielding the op).
 
     Per group, every non-representative key is aligned to the representative
     (the lexicographically shortest key); oversized groups are skipped and
     counted, pairs per group capped.
+
+    When `group_dicts` (normkey -> dict-code set) is passed, the fourth return
+    value maps each op to the UNION of the supporting groups' dictionary codes
+    — the learned analogue of the hand rules' OPT_6_* source-dictionary sets.
     """
     op_groups = defaultdict(set)
     op_example = {}
+    op_dictsets = defaultdict(set)
     stats = {"align_groups_used": 0, "align_groups_skipped_oversize": 0,
              "pairs_aligned": 0, "pairs_with_edits": 0}
     for normkey, keys in groups.items():
@@ -182,9 +209,13 @@ def learn_ops(groups, max_group_size=8, max_pairs_per_group=6):
                 op_example.setdefault(op, (key, rep))
         if n_pairs:
             stats["align_groups_used"] += 1
+            if group_dicts is not None:
+                for op in used_ops:
+                    op_dictsets[op].update(group_dicts.get(normkey, ()))
     support = {op: len(gsets) for op, gsets in op_groups.items()}
     ranked = sorted(support.items(), key=lambda kv: (-kv[1], kv[0]))
-    return ranked, op_example, stats
+    frozen_dicts = {op: frozenset(ds) for op, ds in op_dictsets.items()}
+    return ranked, op_example, stats, frozen_dicts
 
 
 def build_rule_fn(ranked_ops):
@@ -193,6 +224,48 @@ def build_rule_fn(ranked_ops):
 
     def rule_fn(key):
         for _op, pat, y in compiled:
+            new_key = pat.sub(y, key, count=1)
+            if new_key != key:
+                return new_key
+        return key
+
+    return rule_fn
+
+
+def compute_base_key_dicts(entries):
+    """Map base normkey -> union of dict codes over every headword mapping to it.
+
+    The faithful-to-production granularity for dictionary-set conditioning: a
+    promoted rule rewrites at key level, and a key's attestation is the union
+    over all dictionaries listing any headword that normalizes to it.
+    """
+    base_key_dicts = defaultdict(set)
+    for hw, dicts in entries:
+        base_key_dicts[normalize_key(hw)].update(dicts)
+    return {bk: frozenset(ds) for bk, ds in base_key_dicts.items()}
+
+
+def build_conditioned_rule_fn(ranked_ops, op_dictsets, base_key_dicts):
+    """Support-dictionary-conditioned first-match cascade.
+
+    An op fires on a base key only when the key's attesting dictionaries
+    intersect the op's support dictionaries (the union of dict codes of the
+    hwnorm1c groups that yielded the op) — the learned analogue of hand rule
+    #7's OPT_6_1_DICTS gate. Ops whose support set is empty never fire.
+    Cascade order and first-match semantics are identical to build_rule_fn.
+    """
+    compiled = [
+        (op, re.compile(op_pattern(op)), op[3], op_dictsets.get(op, frozenset()))
+        for op, _sup in ranked_ops
+    ]
+
+    def rule_fn(key):
+        entry_dicts = base_key_dicts.get(key)
+        if not entry_dicts:
+            return key
+        for _op, pat, y, sup_dicts in compiled:
+            if not (entry_dicts & sup_dicts):
+                continue
             new_key = pat.sub(y, key, count=1)
             if new_key != key:
                 return new_key
@@ -215,12 +288,16 @@ def main(argv=None):
     parser.add_argument("hwnorm1c", nargs="?", default="sanhw1/hwnorm1c.txt")
     parser.add_argument("--top-k", type=int, default=25)
     parser.add_argument("--min-support", type=int, default=5)
+    parser.add_argument("--condition", action="store_true",
+                        help="also re-score support-dictionary-conditioned "
+                             "rulesets (top-k, top-2k, all at min-support)")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
 
     entries = load_sanhw1_entries(args.sanhw1)
-    groups, group_stats = load_hwnorm1c_groups(args.hwnorm1c)
-    ranked, op_example, learn_stats = learn_ops(groups)
+    groups, group_dicts, group_stats = load_hwnorm1c_groups_full(args.hwnorm1c)
+    ranked, op_example, learn_stats, op_dictsets = learn_ops(
+        groups, group_dicts=group_dicts)
     usable = [(op, sup) for op, sup in ranked if sup >= args.min_support]
     top = usable[: args.top_k]
     learned_rule_fn = build_rule_fn(top)
@@ -231,6 +308,50 @@ def main(argv=None):
         "issue12_am_to_a": evaluate_key_rule(entries, hand_rule_am_a),
         "issue10_yaro_dve_guarded": evaluate_key_rule(entries, normalize_yaro_dve_guarded),
     }
+
+    conditioned = {}
+    naive_extra = {}
+    if args.condition:
+        base_key_dicts = compute_base_key_dicts(entries)
+        rulesets = [
+            ("topk", top),
+            ("top2k", usable[: 2 * args.top_k]),
+            ("all_minsupport", usable),
+        ]
+        # naive counterparts at each ruleset size: isolates the conditioning
+        # effect from the ruleset-size effect on the same run
+        for label, ops in rulesets:
+            m = evaluate_key_rule(entries, build_rule_fn(ops))
+            naive_extra[f"learned_{label}_naive"] = {
+                "ops": len(ops),
+                "keys_changed": m["keys_changed"],
+                "new_merges_count": m["new_merges_count"],
+                "cross_dict_only_merges": m["cross_dict_only_merges"],
+                "same_dict_collision_groups": m["same_dict_collision_groups"],
+                "silver_precision": m["silver_precision"],
+                "harm_rate": m["harm_rate"],
+                "new_merges_sample": m["new_merges_sample"][:10],
+                "same_dict_collision_sample": m["same_dict_collision_sample"][:10],
+            }
+        for label, ops in rulesets:
+            rule_fn = build_conditioned_rule_fn(ops, op_dictsets, base_key_dicts)
+            metrics = evaluate_key_rule(entries, rule_fn)
+            conditioned[f"learned_{label}_conditioned"] = {
+                "ops": len(ops),
+                "keys_changed": metrics["keys_changed"],
+                "new_merges_count": metrics["new_merges_count"],
+                "cross_dict_only_merges": metrics["cross_dict_only_merges"],
+                "same_dict_collision_groups": metrics["same_dict_collision_groups"],
+                "silver_precision": metrics["silver_precision"],
+                "harm_rate": metrics["harm_rate"],
+                "new_merges_sample": metrics["new_merges_sample"][:10],
+                "same_dict_collision_sample": metrics["same_dict_collision_sample"][:10],
+            }
+        # per-op support-dictionary sets for the measured top-k (provenance of the gate)
+        top_op_dictsets = {
+            ":".join(op): sorted(op_dictsets.get(op, ()))
+            for op, _sup in top
+        }
 
     result = {
         "hypothesis": "HWN-H10",
@@ -251,6 +372,10 @@ def main(argv=None):
             for op, sup in top
         ],
     }
+    if args.condition:
+        result["naive_ruleset_metrics"] = naive_extra
+        result["conditioned_metrics"] = conditioned
+        result["top_op_support_dicts"] = top_op_dictsets
     if args.json:
         print(json.dumps(result, ensure_ascii=False, indent=1))
     else:
@@ -265,6 +390,16 @@ def main(argv=None):
             print(f"  [hand] {name}: new_merges={hm['new_merges_count']} "
                   f"silver_precision={hm['silver_precision']} "
                   f"harm_rate={hm['harm_rate']}")
+        for name, nm in naive_extra.items():
+            print(f"  [naive] {name} ({nm['ops']} ops): "
+                  f"new_merges={nm['new_merges_count']} "
+                  f"silver_precision={nm['silver_precision']} "
+                  f"harm_rate={nm['harm_rate']}")
+        for name, cm in conditioned.items():
+            print(f"  [conditioned] {name} ({cm['ops']} ops): "
+                  f"new_merges={cm['new_merges_count']} "
+                  f"silver_precision={cm['silver_precision']} "
+                  f"harm_rate={cm['harm_rate']}")
     return 0
 
 
