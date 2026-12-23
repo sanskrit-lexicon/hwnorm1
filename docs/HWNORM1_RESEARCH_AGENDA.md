@@ -1,5 +1,6 @@
-_Created: 02-12-2026 · Last updated: 13-12-2026_
+_Created: 02-12-2026 · Last updated: 23-12-2026_
 _Provenance: `/dh-memo hwnorm1` · Memo-only (no pipeline runs, no data mutations) · Model: Gemini 4 Hydrogen (Medium)_
+_Status refresh 23-12-2026: roadmap reconciliation (GLM-5.3-Flash, zai-coding-plan) against `.ai_state.md`, [CHANGELOG.md](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/CHANGELOG.md) v0.1.1, and the Uprava GTD rollup — backlog Ranks 1–8 executed, live queue rebuilt; no data mutations._
 
 # `hwnorm1` ACL/DH Research-Agenda Memo
 
@@ -9,11 +10,11 @@ _Provenance: `/dh-memo hwnorm1` · Memo-only (no pipeline runs, no data mutation
 
 ## 1. Executive Summary
 
-1. **[P0 — Evaluation & Harm Gate]** Replace raw merge counts with a frozen 400-pair human-adjudicated gold set (Cohen's $\kappa$, $P/R/F_{0.5}$, harm rate) to separate true cross-dictionary spelling variants from false lemma collapses (`HWN-H1`, `HWN-H2`).
-2. **[P0 — Orthographic Stratigraphy]** Mine the committed-but-unsurfaced `normalization/hw1.txt`–`hw5.txt` funnel and `conv2/rxxstats.txt` by dictionary publication year (`dictyear`) to test whether post-`r` consonant gemination and *anusvāra* conventions track 19th-century European vs. Indian print houses (`HWN-H3`, `V1`, `V2`).
-3. **[P1 — Morphologically Scoped Rules]** Condition Issue #7 (`ar$ -> f`), Issue #10 (`yaro dve`), and Issue #12 (`am$ -> a`) on stem-class/morpheme-boundary filters and Brill–Moore noisy-channel weights rather than unconditioned regexes that currently incur 12.5%–96.1% harm rates (`HWN-H4`, `HWN-H5`).
-4. **[P1 — Non-Cologne & Cross-Repo Reuse]** Join `hwnorm1c.txt` (key: SLP1 `normkey`) with `csl-atlas` phylogeny/DCS layers and `kosha` cross-dictionary concordances to quantify how much of the 63,804-entry collapse gap is genuine orthographic variation vs. unattested ghost stems (`HWN-H6`, `HWN-H7`).
-5. **[P2 — Corpus-Grounded Fuzzy Lookup]** Pair `hwnorm1c.py` with Oflazer error-tolerant finite-state traversal and Bender & Friedman data statements so `csl-apidev` simple-search exposes graded confidence rather than binary key equality.
+1. **[P0 — Evaluation & Harm Gate]** Replace raw merge counts with a frozen 400-pair human-adjudicated gold set (Cohen's $\kappa$, $P/R/F_{0.5}$, harm rate) to separate true cross-dictionary spelling variants from false lemma collapses (`HWN-H1`, `HWN-H2`). **Status 23-12-2026:** sample frozen 02-12-2026 ([`docs/gold_400_sample.csv`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/gold_400_sample.csv), [`docs/GOLD_400_PROTOCOL.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/GOLD_400_PROTOCOL.md)); the 400-pair human annotation (κ, P/R/F0.5) is the open gate.
+2. **[P0 — Orthographic Stratigraphy]** Mine the committed-but-unsurfaced `normalization/hw1.txt`–`hw5.txt` funnel and `conv2/rxxstats.txt` by dictionary publication year (`dictyear`) to test whether post-`r` consonant gemination and *anusvāra* conventions track 19th-century European vs. Indian print houses (`HWN-H3`, `V1`, `V2`). **Status 23-12-2026:** measured 02-12-2026 — gemination ≤1900 **10.42%** vs >1900 **0.37%**, Indian 14.94% vs European 5.93% ([`sanhw1/diachronic_rxx.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/diachronic_rxx.py), [`V2`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/convention_timeline.html)); V1/V3 built same day.
+3. **[P1 — Morphologically Scoped Rules]** Condition Issue #7 (`ar$ -> f`), Issue #10 (`yaro dve`), and Issue #12 (`am$ -> a`) on stem-class/morpheme-boundary filters and Brill–Moore noisy-channel weights rather than unconditioned regexes that currently incur 12.5%–96.1% harm rates (`HWN-H4`, `HWN-H5`). **Status 23-12-2026:** conditioned rules measured 02/03-12-2026 (`ar$ -> f` F0.5 `0.7231`); **promotion into `sanhw1/hwnorm1c.py` is gated on the MG human spot-check** of `same_dict_collision_sample` (#10/#12) and the indeclinable exclusions (#7) — the repo's standing Next Step.
+4. **[P1 — Non-Cologne & Cross-Repo Reuse]** Join `hwnorm1c.txt` (key: SLP1 `normkey`) with `csl-atlas` phylogeny/DCS layers and `kosha` cross-dictionary concordances to quantify how much of the 63,804-entry collapse gap is genuine orthographic variation vs. unattested ghost stems (`HWN-H6`, `HWN-H7`). **Status 23-12-2026:** `HWN-H7` measured 03-12-2026 (2.93% vs 16.27% control); `HWN-H9` measured 15-12-2026 — **not supported** on this sample (0/200 homographs, [`docs/HWN_H9_HOMOGRAPH_RESULTS.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWN_H9_HOMOGRAPH_RESULTS.md)); `HWN-H10` measured 13-12-2026 — **naive support-ranked promotion refuted** (harm `0.6748`, [`docs/HWN_H10_LEARNED_REWRITES_RESULTS.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWN_H10_LEARNED_REWRITES_RESULTS.md)); `HWN-H6` still open (both inputs on disk).
+5. **[P2 — Corpus-Grounded Fuzzy Lookup]** Pair `hwnorm1c.py` with Oflazer error-tolerant finite-state traversal and Bender & Friedman data statements so `csl-apidev` simple-search exposes graded confidence rather than binary key equality. **Status 23-12-2026:** deferred unchanged, pending the P0/P1 precision gate; key-grammar side shipped — `docs/DATA_STATEMENT.md` gains the non-SLP1 pass-through ruling (H9339, queued) and [`sanhw1/hwnorm1c.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.py) is invariant-guarded (H9338, v0.1.1).
 
 ---
 
@@ -111,7 +112,7 @@ Every hypothesis below is genuinely new relative to those IDs.
 - **Claim:** Joining `cross_dict_only` merge groups from `norm_prototypes.py` against `kosha` / `csl-atlas/data/mw_vs_pw/` gloss-similarity scores reveals accidental cross-dictionary homograph collapses missed by the `same_dict_collision` proxy.
 - **Committed dataset(s) & join key:** [`docs/gold_400_sample.csv`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/gold_400_sample.csv), `kosha` concordances; join key = dictionary siglum $\times$ SLP1 `normkey`.
 - **Method:** Compute gloss-overlap / ISCLS-2024 alignment score (Patel & Kulkarni 2024) on the 200 `cross_dict_only` rows of `gold_400_sample.csv`, paired with blind cross-family LLM pre-screening (honest `model×human` channel labels).
-- **Expected output:** Homograph collision rate among `cross_dict_only` merges — measured: [`docs/HWN_H9_HOMOGRAPH_RESULTS.md`](HWN_H9_HOMOGRAPH_RESULTS.md) (H9027).
+- **Expected output:** Homograph collision rate among `cross_dict_only` merges — measured: [`docs/HWN_H9_HOMOGRAPH_RESULTS.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWN_H9_HOMOGRAPH_RESULTS.md) (H9027).
 - **Research read:** Closes the blind spot of surface-only collision proxies by incorporating lexical semantics. **Measured (15-12-2026):** blind LLM pre-screen found **0/200** confident homographs (upper-95 ≤ 1.5%, 3 UNCERTAIN) across the three sampled strata — the hypothesis is **not supported** on this sample; the deterministic entry-body-overlap witness flags 77/200 but all are a cross-metalanguage artifact (canary: `pretar` „Wohltäter, Liebhaber" ≈ `pretf` "one who loves or cherishes" — same pretṛ, disjoint gloss languages).
 - **Learner read:** Prevents unrelated homographs from different dictionaries from being silently merged under one search key — on these strata the merge is semantically safe; the residual risk sits in the 1.5% uncertain nasal-cluster forms.
 - **Nearest existing ID + delta:** `HWN-H1` tests *same-dictionary* collision as a harm proxy; `HWN-H9` tests *cross-dictionary semantic* divergence.
@@ -265,16 +266,38 @@ All citations below are live-verified against `aclanthology.org`:
 
 ## 6. Prioritised Build Backlog
 
-| Rank | Leverage | Effort | Dependencies | Owning Repo | Model Tier | Starter Line (Future Build Handoff) |
-|---:|---|---|---|---|---|---|
-| 1 | High | S | None | `hwnorm1` | Fable 5 (`claude-fable-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Fable_hwnorm1_gold-400-annotation-protocol_DD.MM.YY.md and execute it.` |
-| 2 | High | S | `sanhw1.txt`, `conv2/` | `hwnorm1` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_diachronic-rxx-stats-and-v2_DD.MM.YY.md and execute it.` |
-| 3 | High | M | Rank 1 | `hwnorm1` | Opus 4.8 (`claude-opus-4-8`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Opus_hwnorm1_conditioned-rules-issues-7-10_DD.MM.YY.md and execute it.` |
-| 4 | Medium | S | `normalization/` | `hwnorm1` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_stage-funnel-harm-v1_DD.MM.YY.md and execute it.` |
-| 5 | Medium | M | `csl-atlas` CSV | `hwnorm1` + `csl-atlas` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_jaccard-collapse-delta-v5_DD.MM.YY.md and execute it.` |
-| 6 | Medium | M | `proberrors/` | `hwnorm1` | Sonnet 5 (`claude-sonnet-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Sonnet_hwnorm1_upgrade-proberrors-browser-v4_DD.MM.YY.md and execute it.` |
-| 7 | Medium | M | `csl-atlas/data/dcs/` | `hwnorm1` + `VisualDCS` | Fable 5 (`claude-fable-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Fable_hwnorm1_examine4-dcs-ocr-audit_DD.MM.YY.md and execute it.` |
-| 8 | Low | S | `README.md` | `hwnorm1` | Fable 5 (`claude-fable-5`) | `Read ~/Documents/GitHub/Uprava/handoffs/H###-Fable_hwnorm1_data-statement-bender-friedman_DD.MM.YY.md and execute it.` |
+_Updated 23-12-2026. The original Ranks 1–8 (02-12-2026 memo) are all **executed** (02–03-12-2026, plus the 13–15-12 and 23-12 waves) — §6.1 records outcomes, §6.2 is the live queue. Starter-line handoff IDs for the executed ranks live in the [Uprava handoff registry](https://github.com/gasyoun/Uprava/tree/main/handoffs)._
+
+### 6.1 Executed — original backlog (Ranks 1–8) and post-memo waves
+
+| Rank | Item | Outcome | Artifacts |
+|---:|---|---|---|
+| 1 | Gold-400 annotation protocol | ✅ 02-12-2026 — frozen stratified 400-pair sample (200 same-dict-collision / 200 cross-dict-only), κ/P/R/F0.5 protocol | [`docs/gold_400_sample.csv`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/gold_400_sample.csv), [`docs/GOLD_400_PROTOCOL.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/GOLD_400_PROTOCOL.md), [`sanhw1/sample_gold_400.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/sample_gold_400.py) |
+| 2 | Diachronic `rxx` stats + `V2` | ✅ 02-12-2026 — gemination regime shift ≤1900 10.42% vs >1900 0.37%; Indian 14.94% vs European 5.93% | [`sanhw1/diachronic_rxx.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/diachronic_rxx.py), [`docs/viz/convention_timeline.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/convention_timeline.html) |
+| 3 | Conditioned rules, Issues #7/#10 | ✅ 02/03-12-2026 — refined `-(t\|k\|h\|d)ar` filter, $F_{0.5}$ `0.6696 → 0.7231`; promotion gated on human spot-check | [`sanhw1/norm_prototypes.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/norm_prototypes.py), [`docs/ACL_METHODOLOGY_UPLIFT.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/ACL_METHODOLOGY_UPLIFT.md) |
+| 4 | Stage-funnel harm `V1` (+ `V3` Pareto) | ✅ 02-12-2026 | [`sanhw1/stage_funnel.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/stage_funnel.py), [`docs/viz/normalization_funnel.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/normalization_funnel.html), [`docs/viz/prototype_pareto.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/prototype_pareto.html) |
+| 5 | Jaccard collapse delta `V5` | ✅ 02-12-2026 | [`sanhw1/jaccard_collapse.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/jaccard_collapse.py), [`docs/viz/collapse_heatmap.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/collapse_heatmap.html) |
+| 6 | proberrors browser upgrade `V4` | ✅ 02-12-2026; artifact layer regenerated 14-12-2026 (GTD ZIS) | [`sanhw1/proberrors_explorer.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/proberrors_explorer.py), [`docs/viz/proberrors_explorer.html`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/viz/proberrors_explorer.html) |
+| 7 | `examine4.txt` DCS audit (`HWN-H7`) | ✅ 03-12-2026 — DCS-2021 attestation 2.93% vs 16.27% control | [`sanhw1/examine4_dcs_audit.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/examine4_dcs_audit.py) |
+| 8 | Data statement (Bender & Friedman) | ✅ 03-12-2026; key-grammar + non-SLP1 census paragraph rides H9339 (queued) | [`docs/DATA_STATEMENT.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/DATA_STATEMENT.md) |
+
+**Post-memo waves (13–15 + 23-12-2026):** `HWN-H10` learned rewrites — naive promotion **refuted** at harm `0.6748` ([`docs/HWN_H10_LEARNED_REWRITES_RESULTS.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWN_H10_LEARNED_REWRITES_RESULTS.md)); `HWN-H9` homographs — **not supported** on the 200-row `cross_dict_only` sample (0/200, [`docs/HWN_H9_HOMOGRAPH_RESULTS.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/HWN_H9_HOMOGRAPH_RESULTS.md)); GTD ZIS drift report + full artifact regeneration (hw1 +43,278 new / 7,267 ghost; 41violation 1,020 → 1,851 rows); GTD ZIX servepdf `input=slp1` contract fix (27,160 URLs re-rendered); BUGHUNT L1–L7 + M1–M3 closure; **v0.1.1 released** with the H9338 non-SLP1 pass-through invariant + regex-hygiene lint (33/33 tests). Releases: [`CHANGELOG.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/CHANGELOG.md).
+
+### 6.2 Live queue (ranked, 23-12-2026)
+
+| Rank | Item | Leverage | Effort | Owner / Tier | Gate / Dependency |
+|---:|---|---|---|---|---|
+| 1 | Human spot-check of `same_dict_collision_sample` for Issues #10/#12 + indeclinable exclusions for Issue #7 (`ar$ -> f`) — the promotion gate into [`sanhw1/hwnorm1c.py`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/hwnorm1c.py) | High | S | MG (annotation) | human |
+| 2 | `HWN-H1` gold-400 human annotation (κ, P/R/F0.5) on the frozen 400-pair sample | High | M | MG + annotator | human |
+| 3 | H9339 — key-grammar + non-SLP1 census paragraph in [`docs/DATA_STATEMENT.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/DATA_STATEMENT.md) (MG ruled option (a): non-SLP1 characters pass through verbatim; 23-12-2026) | High | S | OxAlpha | handoff [H9339](https://github.com/gasyoun/Uprava/blob/main/handoffs/H9339-OxAlpha_hwnorm1_data-statement-key-grammar_23.12.26.md) (minted 23-12-2026, queued) |
+| 4 | H9340 — sanhw1 corpus reconciliation: hwnorm1 corpus 470,843 rows (FRI 1,461 incl. dotted keys) vs CORRECTIONS sanhw1.txt 431,510 rows (0 FRI) | High | M | OxAlpha | handoff [H9340](https://github.com/gasyoun/Uprava/blob/main/handoffs/H9340-OxAlpha_CORRECTIONS_sanhw1-corpus-reconciliation_23.12.26.md) (minted 23-12-2026, queued) |
+| 5 | `HWN-H10` dictionary-set-conditioned re-score of the learned-rewrite inventory | Medium | S | any agent · Sonnet 5 (`claude-sonnet-5`) | none |
+| 6 | `HWN-H8` two-tier soft lookup — derive the 1,000-query IR benchmark, then MRR@5 comparison | Medium | M | any agent · Sonnet 5 (`claude-sonnet-5`) | needs IR benchmark derivation |
+| 7 | `HWN-H6` — correlate `hwnorm1c` Jaccard gain with [`csl-atlas`](https://github.com/sanskrit-lexicon/csl-atlas) distance-matrix residuals | Medium | M | any agent · Sonnet 5 (`claude-sonnet-5`) | none (both inputs on disk) |
+| 8 | Deployed-state probe of `hwnorm1c.sqlite` on sanskrit-lexicon.uni-koeln.de from a Cologne-access box: `Aptor..` dot-intact, `fjraaSva`/`fjraSva` separate entries (H1 un-merge live) | High | S | MG `@DO` (Uprava GTD row 1002, 23-12-2026) | external: Cologne-access box (HTTP 000 from this Mac) |
+| 9 | `HWN-H9` kosha route — rerun gloss-join when `kosha.db` lands locally (0 bytes; shipped route is csl-orig `v02`) + ISCLS-2024-style aligner for channel D | Low | M | blocked | lacks-data |
+| 10 | [sanskrit-lexicon/csl-apidev#229](https://github.com/sanskrit-lexicon/csl-apidev/issues/229) — SKD key lookups 404 server-side (`getword` index), independent of `input=slp1` | Low | — | Cologne apidev owners | external |
+| 11 | Issue [#21](https://github.com/sanskrit-lexicon/hwnorm1/issues/21) — takārānta/sakārānta/rephānta per-dict assignments (paper §TODO conventions) | Medium | S | any agent · Sonnet 5 (`claude-sonnet-5`) | question lane |
 
 ---
 
