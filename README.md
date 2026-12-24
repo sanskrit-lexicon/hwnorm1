@@ -1,6 +1,6 @@
 # hwnorm1
 
-_Created: 05-07-2026 · Last updated: 11-07-2026_
+_Created: 05-07-2026 · Last updated: 24-12-2026_
 
 Headword **normalization** across the Cologne Digital Sanskrit Lexicon (CDSL)
 dictionaries — a `processing-tool` repository in the
@@ -39,6 +39,11 @@ inflected vs uninflected forms, verb anusvāra, terminal `f` (ṛ), and `-yas`/`
 vs `-yaṁs`/`-vaṁs` — are catalogued option-by-option, with per-dictionary
 assignments and examples, in
 [`readme_old.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/readme_old.md).
+
+The key grammar of the normalized keys themselves — SLP1 plus verbatim
+pass-through of non-SLP1 characters, with the dated live census of the
+non-SLP1 characters in the keys — is specified in
+[`docs/DATA_STATEMENT.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/DATA_STATEMENT.md#key-grammar-non-slp1-pass-through).
 
 ## Key files
 
