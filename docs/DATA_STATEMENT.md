@@ -1,4 +1,4 @@
-_Created: 03-12-2026 · Last updated: 03-12-2026_
+_Created: 03-12-2026 · Last updated: 24-12-2026_
 
 # Data Statement for `hwnorm1` (CDSL Headword Normalization Tables)
 
@@ -32,6 +32,52 @@ Deterministic regex cascade in [`sanhw1/hwnorm1c.py`](../sanhw1/hwnorm1c.py):
 2. Post-`r` consonant deduplication (`rxx -> rx`, `rxX -> rX`) and `ttr -> tr`.
 3. Terminal `-ant -> -at`.
 4. Terminal `-aM/-aH/-uH/-iH` stripping and `cC`/`C` normalization.
+
+### Key grammar (non-SLP1 pass-through)
+
+Normalized keys are SLP1, **plus verbatim pass-through of non-SLP1 characters**:
+`normalize_key()` preserves every character outside the SLP1 alphabet in order
+and unchanged — no stripping, no rewriting (MG ruling 23-12-2026, option (a)
+*preserve*; identical to the as-shipped post-[H1] behavior, where the post-`r`
+duplication regex no longer eats abbreviation dots — see
+[`BUGHUNT-FINDINGS-hwnorm1-05.12.2026.md`](../BUGHUNT-FINDINGS-hwnorm1-05.12.2026.md)).
+Since v0.1.1 this is pinned as an invariant test (H9338): the non-SLP1 character
+multiset of `hwnorm1c.txt` must equal that of `sanhw1.txt`, and every non-SLP1
+character of every headword must pass `normalize_key()` verbatim.
+
+Live census of the non-SLP1 characters in the keys of
+[`sanhw1/sanhw1.txt`](../sanhw1/sanhw1.txt), 23-12-2026 (470,843 rows):
+
+| Character | Keys (headwords) | Examples |
+|---|---|---|
+| `.` dot | 2 | `Aptor..`, `cOs.` (both `FRI`) |
+| `\|` pipe | 33 | `ajamI\|a`, `ArA\|i` |
+| `~` tilde | 14 | `U~`, `ka~yya` |
+| avagraha `'` (U+0027) | 2 | `naBo'mbupa`, `sroto'Yjana` |
+| `V` | 2 | `IV`, `asaMBAVitopamA` |
+| `_` underscore | 2 | `rASi_udaya`, `savitf_pAripArSvaka` |
+| leading space | 2 | `apPala`, `vinetf` (leading space) |
+| `???` | 1 | `???` (`IEG`) |
+| ring above `˚` (U+02DA) | 1 | `durb˚` |
+| `,` comma | 1 | `SEla,SElI` |
+
+Generating one-liner (re-runnable against `origin/main`):
+
+```bash
+python3 -c "
+hw=[l.split(':',1)[0] for l in open('sanhw1/sanhw1.txt',encoding='utf-8') if ':' in l]
+tests=[('dot',chr(46),lambda w:chr(46) in w),('pipe',chr(124),lambda w:chr(124) in w),('tilde',chr(126),lambda w:chr(126) in w),('avagraha',chr(39),lambda w:chr(39) in w),('V',chr(86),lambda w:chr(86) in w),('underscore',chr(95),lambda w:chr(95) in w),('leading-space','^sp',lambda w:w[:1]==' '),('???','???',lambda w:w=='???'),('ring-above',chr(0x2da),lambda w:chr(0x2da) in w),('comma',chr(44),lambda w:chr(44) in w)]
+for lbl,ch,f in tests: print(f'{lbl:14s} {ch!r:8s}', sum(1 for w in hw if f(w)))
+"
+```
+
+**Corpus-generation divergence** (reconciliation tracked separately, H9340):
+the `hwnorm1` generation of `sanhw1.txt` (470,843 rows; 1,461 rows whose
+primary dictionary code is `FRI` — `awk -F: '$2 ~ /^FRI/' sanhw1/sanhw1.txt |
+wc -l` — including the dotted keys `Aptor..` and `cOs.`) diverges from the
+[`CORRECTIONS`](https://github.com/sanskrit-lexicon/CORRECTIONS) copy of
+`sanhw1.txt` (431,510 rows, 0 `FRI`). Sibling guard work: H9338 (shipped
+v0.1.1).
 
 ## G. Licensing & Maintenance
 - Repository license: GPL-3.0 ([`LICENSE`](../LICENSE)).
