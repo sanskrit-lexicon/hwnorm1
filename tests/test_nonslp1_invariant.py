@@ -25,7 +25,6 @@ keyparts of both files, not over the normkey column alone.
 
 import ast
 import os
-import re
 import sys
 import tempfile
 import unittest

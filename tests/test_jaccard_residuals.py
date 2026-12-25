@@ -13,7 +13,6 @@ from jaccard_residuals import (  # noqa: E402
     build_dict_sets,
     format_summary,
     jaccard,
-    load_entries,
     partial_spearman,
     selftest,
     spearman,
@@ -62,7 +61,7 @@ def _fixture(tmp_path):
 
     atlas = tmp_path / "atlas"
     # raw Jaccards: AP-MW 0.20, AP-PW 1/6, MW-PW 0.40
-    matrix = _write(
+    _write(
         atlas / "sanhw1_distance_matrix.csv",
         "dict,AP,MW,PW\n"
         "AP,0.0000,0.8000,0.833333\n"
@@ -82,7 +81,7 @@ def _fixture(tmp_path):
                     "a_in_b", "b_in_a", "size_a", "size_b"])
         for a, b, j, sa, sb in snap_rows:
             w.writerow([a, b, 1, 2, j, 0.1, 0.1, sa, sb])
-    conv = _write(
+    _write(
         atlas / "L0" / "content_convention_scatter.csv",
         "a,b,content_similarity,convention_similarity,gap\n"
         "MW,PW,0.4,0.3,0.1\n"

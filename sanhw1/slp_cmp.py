@@ -9,6 +9,12 @@ pyversion2 = (sys.version_info[0] == 2)
 # Not sure where they go 
 tranfrom="aAiIuUfFxXeEoOMHkKgGNcCjJYwWqLQ|RtTdDnpPbBmyrlvSzsh"
 tranto = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxy"
+# 2026-12-25 tech-debt: `cmp` was a python2 builtin; rebuild it on python3 so
+# slp_cmp() keeps the module's py2+py3 contract (it is unreachable from the
+# maintained py3 dispatchers, but must not carry a latent NameError).
+if not pyversion2:
+  def cmp(a, b):
+    return (a > b) - (a < b)
 # ref: https://stackoverflow.com/questions/41708770/translate-function-in-python-3
 if pyversion2:
  trantable = string.maketrans(tranfrom,tranto)

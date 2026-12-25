@@ -6,7 +6,6 @@ from __future__ import print_function
 import sys,re
 
 def main():
- import sys
  filein = sys.argv[1]
  fileout = sys.argv[2]
  f = open(filein, encoding='utf-8')
