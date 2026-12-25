@@ -41,7 +41,7 @@ def compute_stage_metrics(entries):
         next_keys = [fn(k) for k in current_keys]
         buckets = defaultdict(set)
         changed = 0
-        for idx, (old_k, new_k) in enumerate(zip(current_keys, next_keys)):
+        for old_k, new_k in zip(current_keys, next_keys, strict=True):
             if new_k != old_k:
                 changed += 1
             buckets[new_k].add(old_k)

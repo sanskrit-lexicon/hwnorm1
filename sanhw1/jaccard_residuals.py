@@ -164,7 +164,7 @@ def load_matrix(path):
     dist = {}
     for r in rows[1:]:
         a = r[0]
-        for b, v in zip(dicts, r[1:]):
+        for b, v in zip(dicts, r[1:], strict=True):
             if a != b and v not in ("", "n/a"):
                 dist[frozenset((a, b))] = float(v)
     return dicts, dist
@@ -226,7 +226,7 @@ def pearson(x, y):
     syy = sum((b - my) ** 2 for b in y)
     if sxx == 0.0 or syy == 0.0:
         return 0.0
-    sxy = sum((a - mx) * (b - my) for a, b in zip(x, y))
+    sxy = sum((a - mx) * (b - my) for a, b in zip(x, y, strict=True))
     return sxy / math.sqrt(sxx * syy)
 
 
@@ -243,11 +243,11 @@ def partial_spearman(x, y, z):
     sxx = sum((v - mz) ** 2 for v in rz)
     if sxx == 0.0:
         return 0.0
-    bx = sum((a - sum(rx) / len(rx)) * (c - mz) for a, c in zip(rx, rz)) / sxx
-    by = sum((b - sum(ry) / len(ry)) * (c - mz) for b, c in zip(ry, rz)) / sxx
+    bx = sum((a - sum(rx) / len(rx)) * (c - mz) for a, c in zip(rx, rz, strict=True)) / sxx
+    by = sum((b - sum(ry) / len(ry)) * (c - mz) for b, c in zip(ry, rz, strict=True)) / sxx
     mx, my = sum(rx) / len(rx), sum(ry) / len(ry)
-    ex = [a - (mx + bx * (c - mz)) for a, c in zip(rx, rz)]
-    ey = [b - (my + by * (c - mz)) for b, c in zip(ry, rz)]
+    ex = [a - (mx + bx * (c - mz)) for a, c in zip(rx, rz, strict=True)]
+    ey = [b - (my + by * (c - mz)) for b, c in zip(ry, rz, strict=True)]
     return pearson(ex, ey)
 
 

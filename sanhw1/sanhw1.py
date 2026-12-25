@@ -29,7 +29,6 @@ from __future__ import print_function
 import sys,re
 
 pyversion2 = (sys.version_info[0] == 2)
-from slp_cmp import slp_sorted
 from slp_cmp import translate_one
 # dictyear has all dictionary codes, with the 'year'.
 # This 'year' is required to locate the files
@@ -128,7 +127,7 @@ def addhw(code,d):
  # assume this directory is a subdiretory of hwnorm1 repository (folder)
  dirmain = get_dirmain(code)
  # "../../"  due to relative location of this program file
- dirbase = dirin = "../../" + dirmain
+ dirbase = "../../" + dirmain
  if False: # and (code == 'MW'):  test to use mwhw2 for mw
   # revised 2018-11-27
   #filein = dirbase + "mwaux/mwkeys/extract_keys_b.txt"
@@ -194,18 +193,13 @@ def sanhw1(fileout):
  for code in dicts:
   addhw(code,d)
  # sort hws
+ # 2026-12-25 tech-debt: the py2-era `opt==1` branch (sorted(hws,cmp=slp_cmp1),
+ # an undefined name on python3) was unreachable dead code — opt was hardcoded
+ # to 2 since 2015; the live key= path below is unchanged.
  hws = d.keys()
- opt=2 # controls which way
- if opt==1:
-  # previous way
-  sortedhws = sorted(hws,cmp=slp_cmp1)
- else:
-  # new way - 
-  hwpairs = [(hw,slp_cmp1_helper(hw)) for hw in hws]
-  #sorted_hwpairs = sorted(hwpairs,cmp=slp_cmp_pairs)
-  sorted_hwpairs = sorted(hwpairs,key=lambda x:translate_one(x[1]))
-  #sorted_hwpairs = slp_sorted(hwpairs,keyFcn = (lambda x: x[1]))
-  sortedhws = [hw for (hw,hwadj) in sorted_hwpairs]
+ hwpairs = [(hw,slp_cmp1_helper(hw)) for hw in hws]
+ sorted_hwpairs = sorted(hwpairs,key=lambda x:translate_one(x[1]))
+ sortedhws = [hw for (hw,hwadj) in sorted_hwpairs]
  # output 
  fout = open(fileout, "w", encoding="utf-8")
  for hw in sortedhws:

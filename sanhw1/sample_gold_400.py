@@ -161,7 +161,7 @@ def cohens_kappa(labels_a, labels_b):
     n = len(labels_a)
     if n == 0 or len(labels_b) != n:
         return 0.0
-    agree = sum(1 for a, b in zip(labels_a, labels_b) if a == b)
+    agree = sum(1 for a, b in zip(labels_a, labels_b, strict=True) if a == b)
     po = agree / n
     cats = set(labels_a) | set(labels_b)
     pe = sum(
