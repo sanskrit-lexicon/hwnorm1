@@ -25,9 +25,11 @@ Residual operationalisations (reported side by side):
      UPGMA cophenetic distance on the same 41x41 matrix (deterministic UPGMA
      mirroring csl-atlas scripts/lex_l2_cladogram.py; topology verified equal
      to the committed data/sanhw1_cladogram.newick).  NOTE: cophenetic
-     distances are recomputed from the matrix because the committed Newick's
-     branch lengths over-sum depths (each merge wrote d_ij/2 on its children);
-     the topology is the authority.
+     distances are recomputed from the matrix because until 26-12-2026 the
+     committed Newick's branch lengths over-summed depths (each merge wrote
+     d_ij/2 on its children); csl-atlas PR #754 fixed them to UPGMA height
+     differences (topology byte-identical), and the matrix recomputation here
+     stays the authority either way.
   3. size_null_residual -- observed distance minus the independence expected
      distance from dictionary sizes: J_exp = |A||B| / (N(|A|+|B|) - |A||B|)
      with N = distinct raw headwords in sanhw1.txt.
