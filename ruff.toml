@@ -1,0 +1,26 @@
+# ruff.toml — hwnorm1 Python linting configuration.
+#
+# Maintained code (repo-root scripts, sanhw1/, tests/) is held at zero findings
+# under ruff 0.17.1's default rule set — the classes closed by H9374 (F/B) and
+# H9381 (style: UP/I/RUF/SIM/PLW/EXE/...) plus the final 7 in
+# sanhw1/hwnorm1c.py. CI pins ruff==0.17.1 so the rule set cannot drift
+# silently; run the same gate locally with `ruff check .`.
+#
+# Excluded by design (never edited to satisfy a linter):
+#   dhaval/, ejf/ — pre-2020 Python-2 legacy research artifacts (xrange,
+#                   undefined names); kept read-only for provenance.
+#   scripts/      — Uprava-deployed copies of github-spine/changelog_guard/
+#                   (edit upstream and redeploy; never fork per repo).
+
+exclude = [
+    "dhaval/",
+    "ejf/",
+    "scripts/",
+]
+
+target-version = "py311"
+
+[lint]
+# Rule selection: ruff 0.17.1 defaults, pinned by the CI version (`ruff==0.17.1`
+# in .github/workflows/ci.yml). Do not add a `select` here without re-measuring
+# the whole maintained tree — E-family defaults deliberately exclude E501/E402.

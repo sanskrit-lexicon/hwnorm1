@@ -1,4 +1,3 @@
-# coding: utf-8
 """ hwnorm1c.py  
    Feb 25, 2016. Initially, based on hwnorm1_v1c.py used by display
    //www.sanskrit-lexicon.uni-koeln.de/scans/awork/hwnorm/hwnorm1.php
@@ -17,7 +16,6 @@
      the normalized form.
    Oct 18, 2017. Revised the 'cC -> C' normalization.
 """
-from __future__ import print_function
 import re
 
 _RE_C_VOWEL = re.compile(r'([aAiIuUfFxXeEoO])C')
@@ -139,7 +137,7 @@ def query(sanhwd_norm):
         for rec in sanhwd_norm[normkey]:
             print("     ",rec)
 
-class Normkey(object):
+class Normkey:
  def __init__(self,normkey):
   self.normkey = normkey
   self.lines = []
@@ -155,7 +153,7 @@ def main():
   for line in f:
    n = n + 1
    line = line.rstrip('\r\n')
-   (key,dictstr) = line.split(':', 1)
+   (key,_dictstr) = line.split(':', 1)
    normkey = normalize_key(key)
    if normkey in dnorm:
     rec = dnorm[normkey]
@@ -168,8 +166,8 @@ def main():
  with open(fileout, 'w', encoding='utf-8') as fout:
   for rec in recsout:
    outline = ';'.join(rec.lines)
-   out = '%s:%s' %(rec.normkey,outline)
-   fout.write("%s\n" % out)
+   out = f'{rec.normkey}:{outline}'
+   fout.write(f"{out}\n")
  print(n,"lines read from",filein)
  print(len(recsout),"lines written to",fileout)
  dups = [r for r in recsout if len(r.lines)>1]
