@@ -1,11 +1,10 @@
-# -*- coding: utf-8 -*-
 """Tests for HWN-H10 learned rewrites (sanhw1/learned_rewrites.py)."""
 import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "sanhw1"))
 
-from learned_rewrites import (  # noqa: E402
+from learned_rewrites import (
     _edit_script,
     build_conditioned_rule_fn,
     build_rule_fn,
@@ -15,7 +14,7 @@ from learned_rewrites import (  # noqa: E402
     load_hwnorm1c_groups_full,
     op_from_edit,
 )
-from norm_prototypes import evaluate_key_rule, load_sanhw1_entries  # noqa: E402
+from norm_prototypes import evaluate_key_rule, load_sanhw1_entries
 
 
 def _write(tmp_path, name, text):
@@ -25,29 +24,29 @@ def _write(tmp_path, name, text):
 
 
 def _fixture(tmp_path):
-    sanhw1 = _write(tmp_path, "sanhw1.txt", "\n".join([
-        "karma:MW",
-        "karmma:PW",
-        "kamma:PW,MW",
-        "zamma:MW",      # base key the committed pipeline never merged
-        "zama:AP",
-        "antar:MW",
-        "eva:MW",
-        "evam:PW",
-        "drumm:MW",      # 'mm$' survives base normalize_key (stage 5 is [aA][mH]$)
-        "drum:MW",
-    ]) + "\n")
-    hwnorm1c = _write(tmp_path, "hwnorm1c.txt", "\n".join([
-        "karma:karma:MW;karmma:PW;kamma:PW,MW",
-        "zamma:zamma:MW",
-        "zama:zama:AP",
-        "antar:antar:MW",
-        "eva:eva:MW;evam:PW",
-        "drumm:drumm:MW",
-        "drum:drum:MW",
-        "malformedline",
-        "x:x:MW;nocolon",
-    ]) + "\n")
+    sanhw1 = _write(tmp_path, "sanhw1.txt",
+            "karma:MW\n"
+            "karmma:PW\n"
+            "kamma:PW,MW\n"
+            "zamma:MW\n"  # base key the committed pipeline never merged
+            "zama:AP\n"
+            "antar:MW\n"
+            "eva:MW\n"
+            "evam:PW\n"
+            "drumm:MW\n"  # 'mm$' survives base normalize_key (stage 5 is [aA][mH]$)
+            "drum:MW\n"
+    )
+    hwnorm1c = _write(tmp_path, "hwnorm1c.txt",
+            "karma:karma:MW;karmma:PW;kamma:PW,MW\n"
+            "zamma:zamma:MW\n"
+            "zama:zama:AP\n"
+            "antar:antar:MW\n"
+            "eva:eva:MW;evam:PW\n"
+            "drumm:drumm:MW\n"
+            "drum:drum:MW\n"
+            "malformedline\n"
+            "x:x:MW;nocolon\n"
+    )
     return sanhw1, hwnorm1c
 
 
@@ -71,7 +70,7 @@ def test_learn_ops_support_and_malformed_count(tmp_path):
     groups, stats = load_hwnorm1c_groups(hwnorm1c)
     assert stats["lines_skipped_malformed"] == 1
     assert stats["segments_skipped_malformed"] == 1
-    ranked, op_example, learn_stats, op_dictsets = learn_ops(
+    ranked, op_example, _learn_stats, op_dictsets = learn_ops(
         groups, group_dicts=None)
     assert op_dictsets == {}  # no group_dicts passed -> no support dicts collected
     support = dict(ranked)
@@ -134,7 +133,7 @@ def test_main_json_smoke(tmp_path, capsys):
 
 def test_load_groups_with_dicts(tmp_path):
     _, hwnorm1c = _fixture(tmp_path)
-    groups, group_dicts, stats = load_hwnorm1c_groups_full(hwnorm1c)
+    _groups, group_dicts, stats = load_hwnorm1c_groups_full(hwnorm1c)
     assert stats["lines_skipped_malformed"] == 1
     assert stats["segments_skipped_malformed"] == 1
     # union over all segments of the line (karma:MW, karmma:PW, kamma:PW,MW)
@@ -147,7 +146,7 @@ def test_load_groups_with_dicts(tmp_path):
 def test_learn_ops_collects_op_support_dicts(tmp_path):
     _, hwnorm1c = _fixture(tmp_path)
     groups, group_dicts, _ = load_hwnorm1c_groups_full(hwnorm1c)
-    ranked, _, _, op_dictsets = learn_ops(groups, group_dicts=group_dicts)
+    _ranked, _, _, op_dictsets = learn_ops(groups, group_dicts=group_dicts)
     # the post-r gemination op is yielded only by the karma group -> {MW, PW}
     assert op_dictsets[("r", "m", "m", "")] == frozenset({"MW", "PW"})
     # final-m deletion op comes from the eva group -> {MW, PW}
@@ -158,11 +157,11 @@ def test_compute_base_key_dicts_unions(tmp_path):
     # two headwords with the same spelling across dicts union their dict codes
     # (normalize_key does NOT collapse evam -> eva — stage 5 is not in
     # normalize_key — so eva and evam stay distinct base keys)
-    sanhw1 = _write(tmp_path, "s.txt", "\n".join([
-        "eva:MW",
-        "eva:AP90",
-        "evam:PW",
-    ]) + "\n")
+    sanhw1 = _write(tmp_path, "s.txt",
+            "eva:MW\n"
+            "eva:AP90\n"
+            "evam:PW\n"
+    )
     entries = load_sanhw1_entries(sanhw1)
     base_key_dicts = compute_base_key_dicts(entries)
     assert base_key_dicts["eva"] == frozenset({"MW", "AP90"})
@@ -172,18 +171,18 @@ def test_compute_base_key_dicts_unions(tmp_path):
 def test_conditioned_rule_gates_by_support_dicts(tmp_path):
     # the karma group's ops are attested ONLY in MW; the identical op shape
     # attested only in AP must NOT fire under conditioning
-    sanhw1 = _write(tmp_path, "s.txt", "\n".join([
-        "karma:MW",
-        "karmma:MW",     # support group -> ops support {MW}
-        "kamma:MW",      # MW-attested: gate opens -> rewritten
-        "zamma:AP",
-        "zarma:AP",      # AP-only support-shaped pair: gate stays shut
-    ]) + "\n")
-    hwnorm1c = _write(tmp_path, "h.txt", "\n".join([
-        "karma:karma:MW;karmma:MW;kamma:MW",
-        "zarma:zarma:AP",
-        "zamma:zamma:AP",
-    ]) + "\n")
+    sanhw1 = _write(tmp_path, "s.txt",
+            "karma:MW\n"
+            "karmma:MW\n"  # support group -> ops support {MW}
+            "kamma:MW\n"  # MW-attested: gate opens -> rewritten
+            "zamma:AP\n"
+            "zarma:AP\n"  # AP-only support-shaped pair: gate stays shut
+    )
+    hwnorm1c = _write(tmp_path, "h.txt",
+            "karma:karma:MW;karmma:MW;kamma:MW\n"
+            "zarma:zarma:AP\n"
+            "zamma:zamma:AP\n"
+    )
     entries = load_sanhw1_entries(sanhw1)
     groups, group_dicts, _ = load_hwnorm1c_groups_full(hwnorm1c)
     ranked, _, _, op_dictsets = learn_ops(groups, group_dicts=group_dicts)

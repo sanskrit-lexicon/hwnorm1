@@ -8,8 +8,8 @@ for path in (ROOT_DIR, SANHW1_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-import hwnorm1c  # noqa: E402
-import norm_prototypes  # noqa: E402
+import hwnorm1c
+import norm_prototypes
 
 
 class TestNormPrototypes(unittest.TestCase):

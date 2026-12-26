@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Cross-dictionary Jaccard collapse delta (HWN-H6) and V5 heatmap generator."""
 import json
 import os

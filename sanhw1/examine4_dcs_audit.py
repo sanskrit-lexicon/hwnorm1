@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Audit normalization/examine4.txt against DCS-2021 lemmas and hwnorm1c edit-1 neighbors (HWN-H7)."""
 import json
 import os

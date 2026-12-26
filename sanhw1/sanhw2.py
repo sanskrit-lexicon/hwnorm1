@@ -24,10 +24,10 @@
    This program is changed to parse both this (new) format, and the
    old formats
 """
-from __future__ import print_function
-import sys,re
-from slp_cmp import translate_one
+import re
+import sys
 
+from slp_cmp import translate_one
 
 # dictyear has all dictionary codes, with the 'year'.
 # This 'year' is required to locate the files
@@ -53,40 +53,38 @@ san_spc_dicts = ["INM","VEI","PUI","ACC","KRM","IEG","SNP","PE","PGN","MCI"]
 sandicts = san_en_dicts + san_fr_dicts + san_de_dicts + san_lat_dicts +san_san_dicts + san_spc_dicts
 
 def extracthw_mw(filein):
- try: 
-  f = open(filein, encoding="utf-8")
- except:
+ try:
+  with open(filein, encoding="utf-8") as f:
+   hws = []
+   for line in f:
+    line = line.rstrip('\r\n')
+    (hw, _dummy1, dummy2) = re.split('\t',line)
+    recs = re.split(r';',dummy2)
+    firstrec = recs[0]
+    (_hcode, L1, _L2) = re.split(r',',firstrec)
+    L = L1  # use first L
+    hws.append((hw,L))
+ except OSError:
   print("ERROR extracthw_mw file not found:",filein)
-  exit(1)
- hws = []
- for line in f:
-  line = line.rstrip('\r\n')
-  (hw,dummy1,dummy2) = re.split('\t',line)
-  recs = re.split(r';',dummy2)
-  firstrec = recs[0]
-  (hcode,L1,L2) = re.split(r',',firstrec)
-  L = L1  # use first L
-  hws.append((hw,L))
- f.close()
+  sys.exit(1)
  return hws
 
 def old_extracthw(filein):
- try: 
-  f = open(filein, encoding="utf-8")
- except:
+ try:
+  with open(filein, encoding="utf-8") as f:
+   hws = []
+   L = 0
+   for line in f:
+    line = line.rstrip('\r\n')
+    (_dummy, hw, _dummy2) = re.split(':',line)
+    L = L + 1
+    hws.append((hw,L))
+ except OSError:
   print("ERROR extracthw file not found:",filein)
-  exit(1)
- hws = []
- L = 0
- for line in f:
-  line = line.rstrip('\r\n')
-  (dummy,hw,dummy) = re.split(':',line)
-  L = L + 1
-  hws.append((hw,L))
- f.close()
+  sys.exit(1)
  return hws
 
-class HW2(object):
+class HW2:
  def __init__(self,line,n):
   line = line.strip() # remove starting or ending whitespace
   self.line = line
@@ -102,7 +100,7 @@ class HW2(object):
    self.L = n  # default, line number within hw2 file
    self.type='n'
   else:
-   raise ValueError("hw2 line %s: expected 3-5 colon-separated fields, got %s: %r" % (n, len(parts), line))
+   raise ValueError(f"hw2 line {n}: expected 3-5 colon-separated fields, got {len(parts)}: {line!r}")
 
 def init_hw2(filein):
  recs=[]
@@ -128,11 +126,11 @@ def addhw(code,d):
  """
  try:
   year = dictyear[code]
- except:
+ except KeyError:
   print("ERROR dictyear has no code",code)
-  exit(1)
+  sys.exit(1)
  # dirmain example:  PWGScan/2020/  if code == PWG
- dirmain = "%sScan/%s/" %(code,year)
+ dirmain = f"{code}Scan/{year}/"
  # "../../"  due to relative location of this program file
  # Nov 2, 2015.  the 'hws' variable now contains a list of strings,
  # each string having the form 'hw;L', where 'L' is the L-number of the
@@ -145,21 +143,21 @@ def addhw(code,d):
   hws = extracthw_mw(filein)
  else:
   # hw2name = pwghw2.txt  for code = PWG
-  hw2name = "%shw2.txt" % code.lower()
+  hw2name = f"{code.lower()}hw2.txt"
   filein = dirbase + "pywork/" + hw2name
   hws = extracthw(filein)
- print("%s hws extracted from dict %s" %(len(hws),filein))
+ print(f"{len(hws)} hws extracted from dict {filein}")
   # add these to 'd'
  for (hw0,L) in hws:
   hw = hw0
-  curval = '%s;%s' %(code,L)  # semi
+  curval = f'{code};{L}'  # semi
   if not hw in d:
    d[hw] = [curval]
   else:
    oldvals = d[hw]
    found=False
    for val in oldvals:
-    (code1,L1) = re.split(r';',val)
+    (code1, _L1) = re.split(r';',val)
     if code == code1:
      found=True
    if not found:
@@ -203,13 +201,12 @@ def sanhw1(fileout):
  sorted_hwpairs = sorted(hwpairs,key=lambda x: translate_one(x[1]))
  sortedhws = [hw for (hw,hwadj) in sorted_hwpairs]
  # output 
- fout = open(fileout, "w", encoding="utf-8")
- for hw in sortedhws:
-  codes = sorted(d[hw])
-  codestr = ','.join(codes)
-  fout.write("%s:%s\n"%(hw,codestr))
- fout.close()
- print("%s hws written to %s" %(len(hws),fileout))
+ with open(fileout, "w", encoding="utf-8") as fout:
+  for hw in sortedhws:
+   codes = sorted(d[hw])
+   codestr = ','.join(codes)
+   fout.write(f"{hw}:{codestr}\n")
+ print(f"{len(hws)} hws written to {fileout}")
 if __name__=="__main__":
  fileout = sys.argv[1] # output path
  sanhw1(fileout)

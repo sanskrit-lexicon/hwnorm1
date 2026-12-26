@@ -2,26 +2,24 @@
    Prepare input for hwnorm1c.sqlite
    Jul 17, 2017
 """
-from __future__ import print_function
-import sys,re
+import re
+import sys
+
 
 def main():
  filein = sys.argv[1]
  fileout = sys.argv[2]
- f = open(filein, encoding='utf-8')
- fout = open(fileout, 'w', encoding='utf-8')
  n = 0
- for line in f:
-  n = n + 1
-  line = line.rstrip('\r\n')
-  m = re.search(r'^(.*?):(.*)$',line)
-  if not m:
-   print("error at line", n, line)
-   exit(1)
-  (key,data) = (m.group(1),m.group(2))
-  fout.write('%s\t%s\n' %(key,data))
- f.close()
- fout.close()
+ with open(filein, encoding='utf-8') as f, open(fileout, 'w', encoding='utf-8') as fout:
+  for line in f:
+   n = n + 1
+   line = line.rstrip('\r\n')
+   m = re.search(r'^(.*?):(.*)$',line)
+   if not m:
+    print("error at line", n, line)
+    sys.exit(1)
+   (key,data) = (m.group(1),m.group(2))
+   fout.write(f'{key}\t{data}\n')
  print(n,"lines read from",filein)
 
 

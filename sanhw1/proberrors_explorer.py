@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Filterable convention-violation browser generator (V4) over proberrors/."""
 import glob
 import json

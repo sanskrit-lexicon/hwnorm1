@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Prototype normalization rules for issues #7, #10, and #12.
 
 Non-production prototypes for evaluating candidate rules against sanhw1/sanhw1.txt

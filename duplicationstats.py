@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """duplicationstats.py
 
 To generate statistics from conv2/rxx.txt and conv2/21violation.txt.

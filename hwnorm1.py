@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """hwnorm1.py
 
 To generate normalization of headwords of sanhw1.txt.

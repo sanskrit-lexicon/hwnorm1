@@ -36,7 +36,7 @@ for path in (ROOT_DIR, SANHW1_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-import hwnorm1c  # noqa: E402
+import hwnorm1c
 
 SANHW1_TXT = os.path.join(SANHW1_DIR, "sanhw1.txt")
 HNORM1C_TXT = os.path.join(SANHW1_DIR, "hwnorm1c.txt")
@@ -174,7 +174,7 @@ class TestNonslp1PassthroughInvariant(unittest.TestCase):
         self.assertEqual(
             violations,
             [],
-            "normalize_key() altered or dropped non-SLP1 characters in: %r" % (violations[:10],),
+            f"normalize_key() altered or dropped non-SLP1 characters in: {violations[:10]!r}",
         )
 
 
@@ -194,7 +194,7 @@ class TestRegexHygiene(unittest.TestCase):
             offenders,
             [],
             "unconstrained dots outside character classes in hwnorm1c.py "
-            "(pattern, line): %r" % (offenders,),
+            f"(pattern, line): {offenders!r}",
         )
 
         # Negative control on a scratch copy (temp dir; repo untouched).
@@ -213,7 +213,7 @@ class TestRegexHygiene(unittest.TestCase):
         self.assertTrue(
             any(p == r"r(..)" for p, _ in scratch_offenders),
             "scratch copy with unconstrained dot did NOT trip the hygiene "
-            "lint (found: %r)" % (scratch_offenders,),
+            f"lint (found: {scratch_offenders!r})",
         )
 
 

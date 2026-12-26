@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Stage-funnel attrition & harm analysis (HWN-H2) and V1 HTML visualization."""
 import json
 import os
@@ -10,7 +9,18 @@ SANHW1_DIR = os.path.dirname(os.path.abspath(__file__))
 if SANHW1_DIR not in sys.path:
     sys.path.insert(0, SANHW1_DIR)
 
-from hwnorm1c import aH, aM, ant_at, homorganic_nasal, iH, normalize_key_C, rxX_rX, rxx_rx, ttr_tr, uH
+from hwnorm1c import (
+    aH,
+    aM,
+    ant_at,
+    homorganic_nasal,
+    iH,
+    normalize_key_C,
+    rxX_rX,
+    rxx_rx,
+    ttr_tr,
+    uH,
+)
 from norm_prototypes import load_sanhw1_entries
 
 

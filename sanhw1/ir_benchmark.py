@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """HWN-H8: two-tier soft lookup — 1,000-query IR benchmark + MRR@5 comparison.
 
 Derives a frozen, deterministic extrinsic IR testbed from committed data and
@@ -62,8 +61,8 @@ from hwnorm1c import (
     homorganic_nasal,
     normalize_key,
     normalize_key_C,
-    rxx_rx,
     rxX_rX,
+    rxx_rx,
     ttr_tr,
 )
 from norm_prototypes import load_sanhw1_entries

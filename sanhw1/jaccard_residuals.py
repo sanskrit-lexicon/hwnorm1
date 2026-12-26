@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """HWN-H6 — hwnorm1c Jaccard gain vs csl-atlas distance-matrix residuals.
 
 Agenda item under /acl-uplift (queue Rank 5, 24-12-2026): correlate the
@@ -73,7 +72,7 @@ REPO_ROOT = os.path.dirname(HERE)
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
-from hwnorm1c import normalize_key  # noqa: E402
+from hwnorm1c import normalize_key
 
 DEFAULT_SANHW1 = os.path.join(REPO_ROOT, "sanhw1", "sanhw1.txt")
 DEFAULT_HWNORM1C = os.path.join(REPO_ROOT, "sanhw1", "hwnorm1c.txt")
@@ -133,7 +132,7 @@ def verify_hwnorm1c_parity(path, groups):
         for line in f:
             line = line.rstrip("\r\n")
             lines += 1
-            nk, sep, rest = line.partition(":")
+            nk, _sep, rest = line.partition(":")
             ds = set()
             for seg in rest.split(";"):
                 if ":" in seg:
