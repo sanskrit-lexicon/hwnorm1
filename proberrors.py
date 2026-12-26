@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """proberrors.py
 
 To generate list of potential errors from output of hwnorm1.py.

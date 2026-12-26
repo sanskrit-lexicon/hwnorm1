@@ -57,7 +57,7 @@ class TestAgendaCorpusCounts(unittest.TestCase):
         self.assertEqual(
             claimed, actual,
             "Agenda Scope sanhw1.txt count is stale - update the doc in the "
-            "same PR as the corpus regeneration (live: %d)" % actual,
+            f"same PR as the corpus regeneration (live: {actual})",
         )
 
     def test_hwnorm1c_count(self):
@@ -66,7 +66,7 @@ class TestAgendaCorpusCounts(unittest.TestCase):
         self.assertEqual(
             claimed, actual,
             "Agenda Scope hwnorm1c.txt count is stale - update the doc in the "
-            "same PR as the corpus regeneration (live: %d)" % actual,
+            f"same PR as the corpus regeneration (live: {actual})",
         )
 
     def test_hw_funnel_counts(self):
@@ -78,7 +78,7 @@ class TestAgendaCorpusCounts(unittest.TestCase):
         self.assertEqual(
             claimed, actual,
             "Agenda Scope hw1/hw5 counts are stale - update the doc in the "
-            "same PR as the corpus regeneration (live: %s)" % actual,
+            f"same PR as the corpus regeneration (live: {actual})",
         )
 
 

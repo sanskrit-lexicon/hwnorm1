@@ -2,8 +2,9 @@
  Sanskrit sorting. Works for both python2 and python3
  Assumes words to be sorted are in slp1 transliteration of Sanskrit
 """
-from __future__ import print_function
-import string,sys
+import string
+import sys
+
 pyversion2 = (sys.version_info[0] == 2)
 # Note 'L' and '|' and 'Z' and 'V' are not present
 # Not sure where they go 
@@ -34,9 +35,9 @@ def slp_cmp(a,b):
   #b1 = string.translate(b,trantable)
   a1 = translate_one(a)
   b1 = translate_one(b)
- except:
+ except (AttributeError, TypeError):
   print("slp_cmp error: a=",a,"b=",b)
-  exit(1)
+  sys.exit(1)
  return cmp(a1,b1)
 
 def unused_slp_sorted_python2(keys,keyFcn=None):
@@ -49,9 +50,9 @@ def unused_slp_sorted_python2(keys,keyFcn=None):
    newkey = key
   try:
    newkey = newkey.decode("utf-8").encode("ascii","ignore")
-  except:
+  except (AttributeError, UnicodeError):
    print('slp_sorted_python2 error: key=',key,newkey)
-   exit(1)
+   sys.exit(1)
   newkeys.append(newkey)
  sorted_keys = sorted(newkeys,cmp=slp_cmp)
  return sorted_keys
@@ -66,9 +67,9 @@ def slp_sorted_python2(keys,keyFcn=None):
    newkey = key
   try:
    newkey = newkey.decode("utf-8").encode("ascii","ignore")
-  except:
+  except (AttributeError, UnicodeError):
    print('slp_sorted_python2 error: key=',key,newkey)
-   exit(1)
+   sys.exit(1)
   newkeys.append(newkey)
  sorted_keys = sorted(newkeys,cmp=slp_cmp)
  return sorted_keys

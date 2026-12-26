@@ -9,13 +9,13 @@ for path in (ROOT_DIR, SANHW1_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-import diachronic_rxx  # noqa: E402
-import examine4_dcs_audit  # noqa: E402
-import jaccard_collapse  # noqa: E402
-import norm_prototypes  # noqa: E402
-import proberrors_explorer  # noqa: E402
-import sample_gold_400  # noqa: E402
-import stage_funnel  # noqa: E402
+import diachronic_rxx
+import examine4_dcs_audit
+import jaccard_collapse
+import norm_prototypes
+import proberrors_explorer
+import sample_gold_400
+import stage_funnel
 
 
 class TestBacklogTools(unittest.TestCase):

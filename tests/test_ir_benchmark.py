@@ -1,19 +1,18 @@
-# -*- coding: utf-8 -*-
 """Tests for HWN-H8 two-tier IR benchmark (sanhw1/ir_benchmark.py)."""
 import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "sanhw1"))
 
-from hwnorm1c import normalize_key  # noqa: E402
-from ir_benchmark import (  # noqa: E402
+from hwnorm1c import normalize_key
+from ir_benchmark import (
     metrics_for_query,
     rank_candidates,
     reverse_rxx,
     run_benchmark,
     tier1_key,
 )
-from norm_prototypes import load_sanhw1_entries  # noqa: E402
+from norm_prototypes import load_sanhw1_entries
 
 
 def _write(tmp_path, name, text):
@@ -23,27 +22,27 @@ def _write(tmp_path, name, text):
 
 
 def _fixture(tmp_path):
-    sanhw1 = _write(tmp_path, "sanhw1.txt", "\n".join([
-        "eva:MW",
-        "evaM:PW",
-        "evaH:PW",
-        "karma:MW",
-        "karmma:PW",
-        "zama:AP",
-        "pitu:MW",
-    ]) + "\n")
-    bands = _write(tmp_path, "bands.json", "\n".join([
-        "{",
-        ' "lemmas": {',
-        '  "eva": {"freqBand": 5, "attested": true},',
-        '  "evaM": {"freqBand": 2, "attested": true},',
-        '  "evaH": {"freqBand": 1, "attested": true},',
-        '  "karma": {"freqBand": 5, "attested": true},',
-        '  "karmma": {"freqBand": 2, "attested": true},',
-        '  "pitu": {"freqBand": 4, "attested": true}',
-        " }",
-        "}",
-    ]) + "\n")
+    sanhw1 = _write(tmp_path, "sanhw1.txt",
+            "eva:MW\n"
+            "evaM:PW\n"
+            "evaH:PW\n"
+            "karma:MW\n"
+            "karmma:PW\n"
+            "zama:AP\n"
+            "pitu:MW\n"
+    )
+    bands = _write(tmp_path, "bands.json",
+            "{\n"
+            ' "lemmas": {\n'
+            '  "eva": {"freqBand": 5, "attested": true},\n'
+            '  "evaM": {"freqBand": 2, "attested": true},\n'
+            '  "evaH": {"freqBand": 1, "attested": true},\n'
+            '  "karma": {"freqBand": 5, "attested": true},\n'
+            '  "karmma": {"freqBand": 2, "attested": true},\n'
+            '  "pitu": {"freqBand": 4, "attested": true}\n'
+            " }\n"
+            "}\n"
+    )
     return sanhw1, bands
 
 
@@ -121,7 +120,7 @@ def test_run_benchmark_two_tier_wins_fixture(tmp_path):
 
 
 def test_run_benchmark_stratum_b_typed_form_gold(tmp_path):
-    sanhw1, bands_path = _fixture(tmp_path)
+    sanhw1, _bands_path = _fixture(tmp_path)
     entries = load_sanhw1_entries(sanhw1)
     bands = {"eva": 5, "evaM": 2, "evaH": 1, "karma": 5, "karmma": 2}
     # stratum B, case 1: typed form NOT a headword -> gold falls back to the

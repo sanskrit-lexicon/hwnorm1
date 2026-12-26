@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Deterministic 400-pair stratified sampler and scorer for HWN-H1.
 
 Generates a frozen 400-row sample (200 same-dict-collision / unattested,
@@ -46,8 +45,8 @@ def _collect_key_rule_pairs(entries, rule_fn, issue_label):
             continue
         base_keys = sorted(by_base)
         bk_a, bk_b = base_keys[0], base_keys[1]
-        hw_a, dicts_a = sorted(by_base[bk_a], key=lambda x: x[0])[0]
-        hw_b, dicts_b = sorted(by_base[bk_b], key=lambda x: x[0])[0]
+        hw_a, dicts_a = min(by_base[bk_a], key=lambda x: x[0])
+        hw_b, dicts_b = min(by_base[bk_b], key=lambda x: x[0])
 
         dict_to_bks = defaultdict(set)
         for bk, items in by_base.items():

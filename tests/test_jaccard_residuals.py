@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Tests for HWN-H6 hwnorm1c Jaccard gain vs csl-atlas residuals."""
 import csv
 import json
@@ -7,8 +6,8 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "sanhw1"))
 
-from hwnorm1c import normalize_key  # noqa: E402
-from jaccard_residuals import (  # noqa: E402
+from hwnorm1c import normalize_key
+from jaccard_residuals import (
     analyse,
     build_dict_sets,
     format_summary,
@@ -140,7 +139,7 @@ def test_jaccard_monotone_under_key_collapse():
 def test_parity_check_detects_corruption(tmp_path):
     entries = [("karma", frozenset({"MW"})), ("karmma", frozenset({"PW"}))]
     good = _write(tmp_path / "good.txt", _hwnorm1c_text(entries))
-    raw, norm, groups = build_dict_sets(entries)
+    _raw, _norm, groups = build_dict_sets(entries)
     assert verify_hwnorm1c_parity(good, groups)["parity"] is True
     bad = _write(tmp_path / "bad.txt", "karma: karma:MW;karmma:WRONG\n")
     res = verify_hwnorm1c_parity(bad, groups)

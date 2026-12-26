@@ -8,7 +8,7 @@ _SVCDIR = os.path.join(os.path.dirname(_HERE), "sanhw1")
 if _SVCDIR not in sys.path:
     sys.path.insert(0, _SVCDIR)
 
-import hwn_h9_gloss_join as gj  # noqa: E402
+import hwn_h9_gloss_join as gj
 
 det_verdict = gj.det_verdict
 jaccard = gj.jaccard

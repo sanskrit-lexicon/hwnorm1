@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """HWN-H9 gloss-join ETL (handoff H9027, agenda item HWN-H9).
 
 Measures the homograph-collision question over the cross_dict_only stratum of

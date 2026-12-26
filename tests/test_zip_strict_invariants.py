@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Ragged-input regression tests for the 2026-12-25 strict-zip tech-debt batch.
 
 The statistical helpers below historically paired series with plain zip(),
@@ -13,8 +12,8 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "sanhw1"))
 
-import diachronic_rxx  # noqa: E402
-from jaccard_residuals import partial_spearman, pearson  # noqa: E402
+import diachronic_rxx
+from jaccard_residuals import partial_spearman, pearson
 
 
 class TestStrictZipInvariants(unittest.TestCase):

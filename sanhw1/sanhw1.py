@@ -25,11 +25,12 @@
  Jan 27, 2020. Use mwhw2.txt for MW, no longer use mwkeys/extract_keys_b.txt
  Feb 1,2025 FRI dictionary
 """
-from __future__ import print_function
-import sys,re
+import re
+import sys
 
 pyversion2 = (sys.version_info[0] == 2)
 from slp_cmp import translate_one
+
 # dictyear has all dictionary codes, with the 'year'.
 # This 'year' is required to locate the files
 # This is a Python dictionary data structure, quite like a PHP associative array
@@ -55,7 +56,7 @@ san_san_dicts = ["SKD","VCP","ARMH","ABCH","NMMB","ACPH","ACSJ"]
 san_spc_dicts = ["INM","VEI","PUI","ACC","KRM","IEG","SNP","PE","PGN","MCI","FRI"]
 sandicts = san_en_dicts + san_fr_dicts + san_de_dicts + san_lat_dicts +san_san_dicts + san_spc_dicts
 
-class HW2(object):
+class HW2:
  def __init__(self,line,n):
   line = line.strip() # remove starting or ending whitespace
   self.line = line
@@ -71,7 +72,7 @@ class HW2(object):
    self.L = n  # default, line number within hw2 file
    self.type='n'
   else:
-   raise ValueError("hw2 line %s: expected 3-5 colon-separated fields, got %s: %r" % (n, len(parts), line))
+   raise ValueError(f"hw2 line {n}: expected 3-5 colon-separated fields, got {len(parts)}: {line!r}")
 
 def init_hw2(filein):
  recs=[]
@@ -110,13 +111,13 @@ def whichinstall():
 def get_dirmain(code):
  try:
   year = dictyear[code]
- except:
+ except KeyError:
   print("ERROR dictyear has no code",code)
-  exit(1)
+  sys.exit(1)
  # depends whether we are running at Cologne or in local installation
  if whichinstall() == 'cologne':
  # dirmain example:  PWGScan/2020/  if code == PWG
-  dirmain = "%sScan/%s/" %(code,year)
+  dirmain = f"{code}Scan/{year}/"
  else:
   dirmain = code.lower() + '/'  # e.g. pwg/
  return dirmain
@@ -136,10 +137,10 @@ def addhw(code,d):
   pass
  else:
   # hw2name = pwghw2.txt  for code = PWG
-  hw2name = "%shw2.txt" % code.lower()
+  hw2name = f"{code.lower()}hw2.txt"
   filein = dirbase + "pywork/" + hw2name
   hws = extracthw(filein)
- print("%s hws extracted from dict %s" %(len(hws),filein))
+ print(f"{len(hws)} hws extracted from dict {filein}")
  # add these to 'd'
  for ihw0,hw0 in enumerate(hws):
   if hw0 == '':  # should not happen 12-24-2023
@@ -152,11 +153,11 @@ def addhw(code,d):
     hw = hw0.encode('ascii','replace')
    else:
     hw = hw0
-  except:
-   out = "HEADWORD ERROR: ihw0=%s" %ihw0
+  except UnicodeError:
+   out = f"HEADWORD ERROR: ihw0={ihw0}"
    print(out)
    print("dict code =",code)
-   exit(1)
+   sys.exit(1)
   if not hw in d:
    d[hw] = [code]
   else:
@@ -178,9 +179,9 @@ def slp_cmp1_helper1(m):
 def slp_cmp1_helper(a):
  try:
   a1 = re.sub(r'(M)([kKgGNcCjJYwWqQRtTdDnpPbBm])',slp_cmp1_helper1,a)
- except:
+ except re.error:
   print('slp_cmp1_helper error:a=',a)
-  exit(1)
+  sys.exit(1)
  return a1
 
 def sanhw1(fileout):
@@ -201,15 +202,14 @@ def sanhw1(fileout):
  sorted_hwpairs = sorted(hwpairs,key=lambda x:translate_one(x[1]))
  sortedhws = [hw for (hw,hwadj) in sorted_hwpairs]
  # output 
- fout = open(fileout, "w", encoding="utf-8")
- for hw in sortedhws:
-  codes = sorted(d[hw])
-  codestr = ','.join(codes)
-  fout.write("%s:%s\n"%(hw,codestr))
-  #hw1=slp_cmp1_helper(hw)
-  #fout.write("%s,%s:%s\n"%(hw,hw1,codestr))
- fout.close()
- print("%s hws written to %s" %(len(hws),fileout))
+ with open(fileout, "w", encoding="utf-8") as fout:
+  for hw in sortedhws:
+   codes = sorted(d[hw])
+   codestr = ','.join(codes)
+   fout.write(f"{hw}:{codestr}\n")
+   #hw1=slp_cmp1_helper(hw)
+   #fout.write("%s,%s:%s\n"%(hw,hw1,codestr))
+ print(f"{len(hws)} hws written to {fileout}")
 if __name__=="__main__":
  fileout = sys.argv[1] # output path
  sanhw1(fileout)

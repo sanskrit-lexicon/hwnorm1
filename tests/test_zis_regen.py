@@ -18,8 +18,8 @@ for path in (ROOT_DIR, SANHW1_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-import hwnorm1  # noqa: E402
-import proberrors  # noqa: E402
+import hwnorm1
+import proberrors
 
 
 class TestMainPipelineWiring(unittest.TestCase):
@@ -72,7 +72,7 @@ class TestLinkPhpUppercase(unittest.TestCase):
                 f.write("skd:aMsraM:aMsraM:n:\n")
             proc = subprocess.run(
                 ["php", link_php, fin, fout],
-                capture_output=True, text=True, encoding="utf-8")
+                capture_output=True, text=True, encoding="utf-8", check=False)
             self.assertEqual(proc.returncode, 0, proc.stderr)
             with open(fout, encoding="utf-8") as f:
                 html = f.read()

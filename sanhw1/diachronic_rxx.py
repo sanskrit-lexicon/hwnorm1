@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Diachronic post-r gemination (rCC vs rC) analysis (HWN-H3) and V2 timeline generator."""
 import json
 import math

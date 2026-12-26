@@ -9,9 +9,10 @@ for path in (ROOT_DIR, SANHW1_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-import hwnorm1  # noqa: E402
-import hwnorm1c  # noqa: E402
-import slp_cmp  # noqa: E402
+import hwnorm1c
+import slp_cmp
+
+import hwnorm1
 
 
 class TestHwnorm1c(unittest.TestCase):

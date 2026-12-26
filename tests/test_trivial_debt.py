@@ -15,13 +15,14 @@ for path in (ROOT_DIR, SANHW1_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-import duplicationstats  # noqa: E402
-import hwnorm1  # noqa: E402
-import hwnorm1c  # noqa: E402
-import norm_prototypes  # noqa: E402
-import proberrors  # noqa: E402
-import sanhw1  # noqa: E402
-import sanhw2  # noqa: E402
+import hwnorm1c
+import norm_prototypes
+import sanhw2
+
+import duplicationstats
+import hwnorm1
+import proberrors
+import sanhw1
 
 
 class TestHW2ShortLine(unittest.TestCase):
@@ -189,7 +190,7 @@ class TestSqlInputErrorMessage(unittest.TestCase):
                 f.write("key1:data1\nno-colon-line\n")
             proc = subprocess.run(
                 [sys.executable, script, bad, out],
-                capture_output=True, text=True, encoding="utf-8",
+                capture_output=True, text=True, encoding="utf-8", check=False,
             )
             self.assertEqual(proc.returncode, 1)
             self.assertIn("error at line 2", proc.stdout)

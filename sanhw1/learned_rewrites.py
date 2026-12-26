@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """HWN-H10: Brill-Moore-style learned generic rewrites from committed collapse pairs.
 
 Learns generic substitution operations from the committed variant groups in
