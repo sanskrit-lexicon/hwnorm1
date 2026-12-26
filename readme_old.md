@@ -1,4 +1,4 @@
-_Created: 19-11-2015 · Last updated: 05-09-2026_
+_Created: 19-11-2015 · Last updated: 26-12-2026_
 
 # hwnorm1
 Headword normalization for Cologne dictionaries
@@ -212,6 +212,68 @@ Uses 'An' at the end
 ## Standard Convention
 Use 'vas' at the end.
 
+# Convention 8 - तकारान्त (takārānta: mahat-type — -at / -ant / -ān / -ānt)
+
+> Added 26-12-2026 from the [Issue #21](https://github.com/sanskrit-lexicon/hwnorm1/issues/21) probe-lemma assignments (Patel 2016 §TODO). Probe lemmas `mahat`, `bfhat`; option membership = dictionaries listing any variant form as `<k1>` in `sanhw1/sanhw1.txt`. Per-lemma hits and the Patel-2016 validation: [`docs/CONVENTIONS_8-10_PROBES.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/CONVENTIONS_8-10_PROBES.md). Dictionaries with no probe hit in any convention (`ACC,ACSJ,KRM,MCI,PGN,SNP`) are absent below.
+
+## Option 8.1
+Keep `-at` (`mahat`).
+> Dictionaries: ABCH,AP,AP90,ARMH,BHS,BOP,BUR,GRA,INM,LRV,MD,MW,MW72,NMMB,PUI,PW,SHS,SKD,VCP,WIL,YAT
+
+## Option 8.2
+Keep `-ant` (`mahant`).
+> Dictionaries: BEN,CAE,CCS,FRI,IEG,LAN,PW,PWG,PWKVN,SCH,STC
+
+## Option 8.3
+Keep `-ān` (`mahān`).
+> Dictionaries: PE,PUI,SKD
+
+## Option 8.4
+Keep `-ānt` (`mahānt`).
+> Dictionaries: STC
+
+Note - PUI, PW, SKD and STC list more than one option (the inconsistency Patel flagged for PUI/PW/SKD extends to STC: `bfhant` beside `mahAnt`).
+
+## Standard convention (proposed)
+Use `-at` (`mahat`) at the end — the same `-at` target as Convention 3.
+
+# Convention 9 - सकारान्त (sakārānta: -as / -aH)
+
+> Added 26-12-2026 from the [Issue #21](https://github.com/sanskrit-lexicon/hwnorm1/issues/21) probe-lemma assignments (Patel 2016 §TODO). Probe lemmas `manas`, `tejas`, `payas`, `yaSas`, `Danus`, `cakzus`; option membership = dictionaries listing any variant form as `<k1>` in `sanhw1/sanhw1.txt`. Per-lemma hits and the Patel-2016 validation: [`docs/CONVENTIONS_8-10_PROBES.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/CONVENTIONS_8-10_PROBES.md). Dictionaries with no probe hit in any convention (`ACC,ACSJ,KRM,MCI,PGN,SNP`) are absent below.
+
+## Option 9.1
+Keep `-as` (`manas`).
+> Dictionaries: ABCH,ACPH,AP,AP90,ARMH,BEN,BHS,BOP,BUR,CAE,CCS,FRI,GRA,IEG,INM,LAN,LRV,MD,MW,MW72,NMMB,PE,PUI,PW,PWG,PWKVN,SCH,SHS,STC,VCP,VEI,WIL,YAT
+
+## Option 9.2
+Keep `-aH` (`manaH`, visarga).
+> Dictionaries: AP,AP90,BHS,IEG,MW,SKD,STC
+
+## Option 9.3
+Keep the bare stem `-a` (no dictionary hit by the probe).
+> Dictionaries: (none)
+
+Note - AP, AP90, BHS, IEG, MW, SKD and STC list both `-as` and `-aH` (SKD only `-aH`).
+
+## Standard convention (proposed)
+Use `-as` (`manas`).
+
+# Convention 10 - रेफान्त (rephānta: -ar/-r / -aH)
+
+> Added 26-12-2026 from the [Issue #21](https://github.com/sanskrit-lexicon/hwnorm1/issues/21) probe-lemma assignments (Patel 2016 §TODO). Probe lemmas `antar`, `punar`, `prAtar`, `svar`; option membership = dictionaries listing any variant form as `<k1>` in `sanhw1/sanhw1.txt`. Per-lemma hits and the Patel-2016 validation: [`docs/CONVENTIONS_8-10_PROBES.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/docs/CONVENTIONS_8-10_PROBES.md). Dictionaries with no probe hit in any convention (`ACC,ACSJ,KRM,MCI,PGN,SNP`) are absent below.
+
+## Option 10.1
+Keep `-ar` / `-r` (`antar`).
+> Dictionaries: ABCH,ACPH,AP,AP90,ARMH,BEN,BOP,BUR,CAE,CCS,FRI,GRA,GST,INM,LAN,LRV,MD,MW,MW72,PD,PW,PWG,SHS,SKD,STC,VCP,VEI,WIL,YAT
+
+## Option 10.2
+Keep `-aH` (`antaH`, visarga).
+> Dictionaries: AP,FRI,MW,MW72,SKD,STC
+
+Note - AP, FRI, MW, MW72, SKD and STC list both options.
+
+## Standard convention (proposed)
+Use `-ar` / `-r` (`antar`).
 # Analysis of hypothesis - optionwise
 
 > Here, we would note the most relevant documentation of further discoveries / addition / alteration / whitelist / blacklist of various options.
