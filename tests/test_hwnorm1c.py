@@ -52,6 +52,28 @@ class TestHwnorm1c(unittest.TestCase):
         self.assertEqual(hwnorm1c.normalize_key("tariirE"), "tariirE")
         self.assertEqual(hwnorm1c.normalize_key("Aptor.."), "Aptor..")
 
+    def test_cli_regeneration_reproduces_committed_hwnorm1c_txt(self):
+        # Shipped-artifact parity guard (H9385): running the CLI over the
+        # committed sanhw1.txt must reproduce the committed hwnorm1c.txt
+        # byte-for-byte, so any future refactor or style fix of hwnorm1c.py
+        # that changes normalization behavior fails here.
+        import filecmp
+        import subprocess
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out = os.path.join(tmpdir, "hwnorm1c.txt")
+            subprocess.run(
+                [sys.executable, os.path.join(SANHW1_DIR, "hwnorm1c.py"),
+                 os.path.join(SANHW1_DIR, "sanhw1.txt"), out],
+                check=True, capture_output=True, text=True,
+            )
+            self.assertTrue(
+                filecmp.cmp(out, os.path.join(SANHW1_DIR, "hwnorm1c.txt"),
+                            shallow=False),
+                "hwnorm1c.py output differs from committed sanhw1/hwnorm1c.txt",
+            )
+
 
 class TestSlpCmp(unittest.TestCase):
     def test_sanskrit_alphabetical_order(self):
