@@ -76,4 +76,11 @@ This script recomputes the hwnorm1c.sqlite database, as described above.
   https://github.com/sanskrit-lexicon/hwnorm1/blob/master/ejf/hwnorm1c/hwnorm1c.py
 * Nov 9, 2019. Copy sqlite file to simple-search
 
+* Dec 27, 2026  sank1.txt, composite list of key2
+ ref = https://github.com/sanskrit-lexicon/COLOGNE/issues/83
+python sank1.py ../../csl-orig/v02 sank1.txt
+ With L-numbers (sank2.txt is not kept here):
+python sank1.py ../../csl-orig/v02 sank1.txt sank2.txt
+ The current file was made from csl-orig at commit 6fc1ae9.
+
 * THE END
