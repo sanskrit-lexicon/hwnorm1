@@ -56,7 +56,7 @@ non-SLP1 characters in the keys — is specified in
 | [`link.php`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/link.php) | Renders violation lists to browsable HTML |
 | [`sanhw1/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/sanhw1) | Rebuilds `sanhw1.txt` + `hwnorm1c.txt` + `hwnorm1c.sqlite` (see its [`readme.txt`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/sanhw1/readme.txt)) |
 | [`normalization/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/normalization) | The staged `hw1`–`hw5` output and its [`readme.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/readme.md) |
-| [`conv1/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv1), [`conv2/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv2), [`conv3/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv3) | Per-convention working files (anusvāra / duplication / `-ant`) per dictionary |
+| [`conv1/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv1), [`conv2/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv2), [`conv3/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv3) | Per-convention working files (anusvāra / duplication / `-ant`) per dictionary. The `rxx` / `21violation` lists are frozen 2015 probe outputs (see [issue #1](https://github.com/sanskrit-lexicon/hwnorm1/issues/1)); the maintained `hwnorm1.py` does not rewrite them, and `hwnorm1c.py` handles post-`r` gemination in normalization |
 | [`normalization.pdf`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization.pdf) | Written write-up of the normalization approach |
 
 ## Rebuilding the SQLite database
