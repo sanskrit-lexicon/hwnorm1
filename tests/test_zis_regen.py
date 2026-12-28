@@ -84,6 +84,42 @@ class TestLinkPhpUppercase(unittest.TestCase):
             self.assertNotIn("skdScan", html)
             self.assertNotIn("dict=skd", html)
 
+    def test_word_first_legacy_layout(self):
+        # proberrors/rxx.txt, 21/61/62violation.txt, anunwords.txt are
+        # word:DICT (issue #1): dict must come from field 1, word from field 0.
+        link_php = os.path.join(ROOT_DIR, "link.php")
+        with tempfile.TemporaryDirectory() as tmp:
+            fin = os.path.join(tmp, "in.txt")
+            fout = os.path.join(tmp, "out.html")
+            with open(fin, "w", encoding="utf-8") as f:
+                f.write("akarkkaSa:WIL\naMSasavarRRana:VCP\n")
+            proc = subprocess.run(
+                ["php", link_php, fin, fout],
+                capture_output=True, text=True, encoding="utf-8", check=False)
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            with open(fout, encoding="utf-8") as f:
+                html = f.read()
+            self.assertIn("scans/WILScan/2014/", html)
+            self.assertIn("key=akarkkaSa", html)
+            self.assertIn("dict=WIL", html)
+            self.assertNotIn("dict=akarkkaSa", html)
+            self.assertNotIn("%3F", html)  # unknown dict code would yield '?' year
+
+
+class TestCommittedProberrorsHtml(unittest.TestCase):
+    def test_html_row_parity_and_known_dict_links(self):
+        proberrors = os.path.join(ROOT_DIR, "proberrors")
+        for name in sorted(os.listdir(proberrors)):
+            if not name.endswith(".txt.html"):
+                continue
+            txt = os.path.join(proberrors, name[:-5])
+            with open(txt, encoding="utf-8") as f:
+                rows = sum(1 for line in f if line.strip())
+            with open(os.path.join(proberrors, name), encoding="utf-8") as f:
+                html = f.read()
+            self.assertEqual(html.count("<tr>"), rows, name)
+            self.assertNotIn("%3F", html, name)
+
 
 if __name__ == "__main__":
     unittest.main()

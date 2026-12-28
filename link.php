@@ -35,9 +35,9 @@ function pdflink($dict, $word)
 	return '<a href="' . h($url) . '" target="_blank" rel="noopener noreferrer">' . h($dict) . '</a>';
 }
 
-function Cologne_hrefyear($dict)
+function cologne_years()
 {
-	$years = array(
+	return array(
 		"ACC" => "2014", "AE" => "2014", "AP90" => "2014", "AP" => "2014",
 		"BEN" => "2014", "BHS" => "2014", "BOP" => "2014", "BOR" => "2014",
 		"BUR" => "2013", "CAE" => "2014", "CCS" => "2014", "GRA" => "2014",
@@ -51,6 +51,17 @@ function Cologne_hrefyear($dict)
 		"ACPH" => "2023", "ACSJ" => "2023", "PWKVN" => "2020", "FRI" => "2025",
 		"NMMB" => "2026",
 	);
+}
+
+function is_dict_code($token)
+{
+	$years = cologne_years();
+	return array_key_exists(strtoupper($token), $years);
+}
+
+function Cologne_hrefyear($dict)
+{
+	$years = cologne_years();
 	$key = strtoupper($dict);
 	return isset($years[$key]) ? $years[$key] : '?';
 }
@@ -95,8 +106,20 @@ function linking($fin, $fout, $issuedescription = 'Violation list', $issuenumber
 		// dictionary.lower()), but the Cologne scans tree is case-sensitive:
 		// scans/SKDScan/... responds, scans/skdScan/... is 404 (live-probed
 		// 14-12-2026, BUGHUNT M4 / GTD ZIS). Upper-case before building URLs.
-		$dict = strtoupper($split[0]);
-		$word = $split[1];
+		// Two legacy layouts exist: dict:word:... (hwnorm1.py writers) and
+		// word:DICT (proberrors/rxx.txt, 21/61/62violation.txt, anunwords.txt,
+		// see issue #1). Pick dict/word by which field is a dictionary code so
+		// the word-first lists do not render swapped links.
+		if (is_dict_code($split[0])) {
+			$dict = strtoupper($split[0]);
+			$word = $split[1];
+		} elseif (count($split) > 1 && is_dict_code($split[1])) {
+			$word = $split[0];
+			$dict = strtoupper($split[1]);
+		} else {
+			$dict = strtoupper($split[0]);
+			$word = isset($split[1]) ? $split[1] : '';
+		}
 		fputs($outfile, "<tr><td>" . $counter . "</td><td>" . webpagelink($dict, $word) . "</td><td>" . pdflink($dict, $word) . "</td></tr>\n");
 		$counter++;
 	}
