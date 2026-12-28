@@ -63,6 +63,33 @@ class TestNormPrototypes(unittest.TestCase):
         self.assertAlmostEqual(res12["silver_precision"], 0.0)
         self.assertAlmostEqual(res12["harm_rate"], 1.0)
 
+    def test_issue_12_ap_only_am_to_a_safe_rule(self):
+        existing = {"vana", "gam", "aham", "vanam"}
+        fn = norm_prototypes.normalize_am_to_a_ap_only
+
+        # AP-only 'vanam' with attested 'vana' counterpart merges.
+        self.assertEqual(fn("vanam", {"AP"}, existing), "vana")
+        # Cross-dictionary verbs and indeclinables stay untouched.
+        self.assertEqual(fn("gam", {"AP", "MW"}, existing), "gam")
+        self.assertEqual(fn("aham", {"AP", "MW"}, existing), "aham")
+        # AP-only key without a counterpart, or not ending in 'am', is untouched.
+        self.assertEqual(fn("vanam", {"AP"}, {"vanam"}), "vanam")
+        self.assertEqual(fn("vana", {"AP"}, existing), "vana")
+
+    def test_issue_12_ap_only_rule_on_real_sanhw1(self):
+        entries = norm_prototypes.load_sanhw1_entries(
+            os.path.join(SANHW1_DIR, "sanhw1.txt")
+        )
+        by_key = dict(entries)
+        self.assertEqual(by_key.get("vanam"), {"AP"})
+        self.assertIn("vana", by_key)
+
+        res = norm_prototypes.evaluate_am_to_a_ap_only(entries)
+        # ~14,050 AP-only attested pairs; verbs/indeclinables remain protected.
+        self.assertGreater(res["changed_count"], 13000)
+        self.assertLess(res["changed_count"], 15000)
+        self.assertGreater(res["protected_count"], 7000)
+
     def test_issue_10_yaro_dve(self):
         self.assertEqual(norm_prototypes.normalize_yaro_dve("sattva"), "satva")
         self.assertEqual(norm_prototypes.normalize_yaro_dve("puttra"), "putra")
