@@ -1,1 +1,0 @@
-- **docs (README):** new "Requirements" section — Python 3.10 or newer (the analysis scripts call `zip(..., strict=True)`), scripts use only the standard library, CI tests on 3.12 with `pytest` and lints with `ruff` 0.17.1 under the rule set pinned in `ruff.toml`; the two gate commands are listed. Closes the README residual of H9452.
