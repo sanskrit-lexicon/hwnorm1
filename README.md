@@ -1,6 +1,6 @@
 # hwnorm1
 
-_Created: 05-07-2026 · Last updated: 26-12-2026_
+_Created: 05-07-2026 · Last updated: 30-12-2026_
 
 Headword **normalization** across the Cologne Digital Sanskrit Lexicon (CDSL)
 dictionaries — a `processing-tool` repository in the
@@ -58,6 +58,18 @@ non-SLP1 characters in the keys — is specified in
 | [`normalization/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/normalization) | The staged `hw1`–`hw5` output and its [`readme.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization/readme.md) |
 | [`conv1/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv1), [`conv2/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv2), [`conv3/`](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/conv3) | Per-convention working files (anusvāra / duplication / `-ant`) per dictionary. The `rxx` / `21violation` lists are frozen 2015 probe outputs (see [issue #1](https://github.com/sanskrit-lexicon/hwnorm1/issues/1)); the maintained `hwnorm1.py` does not rewrite them, and `hwnorm1c.py` handles post-`r` gemination in normalization |
 | [`normalization.pdf`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/normalization.pdf) | Written write-up of the normalization approach |
+
+## Requirements
+
+Python 3.10 or newer: the analysis scripts call `zip(..., strict=True)`, which
+exists since 3.10. The scripts use only the standard library. CI runs the test
+suite on Python 3.12 with `pytest` and lints with `ruff` (pinned to 0.17.1,
+rule set in [`ruff.toml`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/ruff.toml)):
+
+```bash
+python3 -m pytest -q
+ruff check .
+```
 
 ## Rebuilding the SQLite database
 
