@@ -102,8 +102,8 @@ def load_dict_headwords(path):
     """Return {dict code: set of headwords} from a sanhw1-format file."""
     by_dict = defaultdict(set)
     with open(path, encoding="utf-8") as handle:
-        for lineno, line in enumerate(handle, 1):
-            line = line.rstrip("\r\n")
+        for lineno, raw_line in enumerate(handle, 1):
+            line = raw_line.rstrip("\r\n")
             if not line:
                 continue
             hw, sep, dictstr = line.rpartition(":")
@@ -111,8 +111,8 @@ def load_dict_headwords(path):
                 raise ValueError(
                     f"{path}:{lineno}: expected 'word:dicts' line, got {line!r}"
                 )
-            for code in dictstr.split(","):
-                code = code.strip()
+            for raw_code in dictstr.split(","):
+                code = raw_code.strip()
                 if code:
                     by_dict[code].add(hw)
     return dict(by_dict)

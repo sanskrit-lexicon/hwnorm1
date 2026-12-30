@@ -19,7 +19,7 @@ def _write_pattern_stats(patterns, input_path, output_path):
 	"""Count pattern occurrences per dictionary and write summary stats."""
 	dupdicts = ["SKD", "VCP", "SHS", "WIL", "YAT", "PD"]
 	entries = []
-	with open(input_path, 'r', encoding='utf-8') as fin:
+	with open(input_path, encoding='utf-8') as fin:
 		for line in fin:
 			# conv2 lines are dict:word:word:n: — dictionary code is field 0
 			# (lowercase on disk), headword is field 1 (BUGHUNT M1/L3).

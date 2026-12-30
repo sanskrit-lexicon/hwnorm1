@@ -23,10 +23,7 @@ else: #version3 of python
  trantable = str.maketrans(tranfrom,tranto)
 
 def translate_one(a):
- if pyversion2:
-  a1 = string.translate(a,trantable)
- else:
-  a1 = a.translate(trantable)
+ a1 = string.translate(a,trantable) if pyversion2 else a.translate(trantable)
  return a1
 
 def slp_cmp(a,b):
@@ -44,10 +41,7 @@ def unused_slp_sorted_python2(keys,keyFcn=None):
  # for slp_cmp to work (namely, string.translate, need array of ascii keys
  newkeys=[]
  for key in keys:
-  if keyFcn != None:
-   newkey = keyFcn(key)
-  else:
-   newkey = key
+  newkey = keyFcn(key) if keyFcn is not None else key
   try:
    newkey = newkey.decode("utf-8").encode("ascii","ignore")
   except (AttributeError, UnicodeError):
@@ -61,10 +55,7 @@ def slp_sorted_python2(keys,keyFcn=None):
  # for slp_cmp to work (namely, string.translate, need array of ascii keys
  newkeys=[]
  for key in keys:
-  if keyFcn != None:
-   newkey = keyFcn(key)
-  else:
-   newkey = key
+  newkey = keyFcn(key) if keyFcn is not None else key
   try:
    newkey = newkey.decode("utf-8").encode("ascii","ignore")
   except (AttributeError, UnicodeError):
@@ -75,8 +66,8 @@ def slp_sorted_python2(keys,keyFcn=None):
  return sorted_keys
 
 def slp_sorted_python3(keys,keyFcn=None):
- if keyFcn == None:
-  sorted_keys = sorted(keys,key=lambda x: translate_one(x))
+ if keyFcn is None:
+  sorted_keys = sorted(keys,key=translate_one)
  else:
   sorted_keys = sorted(keys,key=lambda x: translate_one(keyFcn(x)))  
  return sorted_keys

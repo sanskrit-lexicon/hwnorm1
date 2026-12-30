@@ -42,15 +42,15 @@ def edit1_neighbor_count(word, vocab_set):
 
 
 def load_word_list(path):
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         return [line.strip() for line in f if line.strip()]
 
 
 def load_hwnorm1c_keys(path):
     keys = set()
-    with open(path, "r", encoding="utf-8") as f:
-        for line in f:
-            line = line.rstrip("\r\n")
+    with open(path, encoding="utf-8") as f:
+        for raw_line in f:
+            line = raw_line.rstrip("\r\n")
             if line and ":" in line:
                 keys.add(line.split(":", 1)[0])
     return keys
@@ -107,7 +107,7 @@ if __name__ == "__main__":
 
     dcs_lemmas = None
     if os.path.exists(dcs_path):
-        with open(dcs_path, "r", encoding="utf-8") as f:
+        with open(dcs_path, encoding="utf-8") as f:
             dcs_lemmas = set(json.load(f).get("lemmas", {}).keys())
 
     res = audit_examine4(

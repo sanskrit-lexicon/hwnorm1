@@ -98,8 +98,8 @@ def load_entries(path):
     """
     entries = []
     with open(path, encoding="utf-8") as f:
-        for lineno, line in enumerate(f, 1):
-            line = line.rstrip("\r\n")
+        for lineno, raw_line in enumerate(f, 1):
+            line = raw_line.rstrip("\r\n")
             if not line:
                 continue
             hw, sep, dictstr = line.partition(":")
@@ -131,8 +131,8 @@ def verify_hwnorm1c_parity(path, groups):
     lines = 0
     mismatches = 0
     with open(path, encoding="utf-8") as f:
-        for line in f:
-            line = line.rstrip("\r\n")
+        for raw_line in f:
+            line = raw_line.rstrip("\r\n")
             lines += 1
             nk, _sep, rest = line.partition(":")
             ds = set()

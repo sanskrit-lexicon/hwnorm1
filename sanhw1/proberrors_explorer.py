@@ -18,9 +18,9 @@ def parse_violation_files(proberrors_dir):
         if fname.endswith("submission.txt"):
             continue
         conv = fname.replace(".txt", "")
-        with open(path, "r", encoding="utf-8", errors="replace") as f:
-            for line in f:
-                line = line.strip()
+        with open(path, encoding="utf-8", errors="replace") as f:
+            for raw_line in f:
+                line = raw_line.strip()
                 if not line:
                     continue
                 parts = line.split(":")

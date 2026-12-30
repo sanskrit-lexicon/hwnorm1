@@ -24,9 +24,9 @@ def load_sanhw1(path=DEFAULT_SANHW1_PATH):
 	split unpacking error with no location (BUGHUNT L6).
 	"""
 	output = []
-	with open(path, 'r', encoding='utf-8') as fin:
-		for lineno, line in enumerate(fin, 1):
-			line = line.strip()
+	with open(path, encoding='utf-8') as fin:
+		for lineno, raw_line in enumerate(fin, 1):
+			line = raw_line.strip()
 			if not line:
 				continue
 			word, sep, dicts_str = line.partition(':')
@@ -139,10 +139,7 @@ def normupasarga(hw_set, word):
 		'A', 'ni', 'ny', 'aDi', 'aDy', 'ati', 'aty', 'su', 'sv', 'ut', 'ud', 'ul',
 		'pari', 'pary', 'upa',
 	]
-	for upas in upasargas:
-		if re.sub("^" + upas, '', word) in hw_set:
-			return True
-	return False
+	return any(re.sub("^" + upas, '', word) in hw_set for upas in upasargas)
 
 
 def normanusvara(hw_set, word):
@@ -262,8 +259,8 @@ def countlen(hw1_list):
 	print("Total entries without normalization are", len(hw1_sorted))
 
 	output = []
-	for word in hw1_sorted:
-		word = re.sub('N([kKgG])', r'M\g<1>', word)
+	for word0 in hw1_sorted:
+		word = re.sub('N([kKgG])', r'M\g<1>', word0)
 		word = re.sub('Y([cCjJ])', r'M\g<1>', word)
 		word = re.sub('R([wWqQ])', r'M\g<1>', word)
 		word = re.sub('n([tTdD])', r'M\g<1>', word)
@@ -279,7 +276,8 @@ def countlen(hw1_list):
 	duplicates = duplicatedlist()
 	singles = ['r' + con for con in CONSONANTS] + ['rK', 'rG', 'rC', 'rJ', 'rW', 'rQ', 'rT', 'rD', 'rP', 'rB']
 	output1 = []
-	for word in hw2:
+	for word0 in hw2:
+		word = word0
 		for i in range(len(duplicates)):
 			word = word.replace(duplicates[i], singles[i])
 		output1.append(word)
@@ -325,7 +323,7 @@ def difflister():
 	"""Generate pairwise diff files for hw1.txt through hw5.txt."""
 	stages = []
 	for idx in range(1, 6):
-		with open(f'normalization/hw{idx}.txt', 'r', encoding='utf-8') as f:
+		with open(f'normalization/hw{idx}.txt', encoding='utf-8') as f:
 			stages.append(triming(f.readlines()))
 	difffiles = [
 		('normalization/hw1minushw2.txt', stages[0], stages[1]),

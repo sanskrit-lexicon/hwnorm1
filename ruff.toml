@@ -1,10 +1,17 @@
 # ruff.toml — hwnorm1 Python linting configuration.
 #
 # Maintained code (repo-root scripts, sanhw1/, tests/) is held at zero findings
-# under ruff 0.17.1's default rule set — the classes closed by H9374 (F/B) and
-# H9381 (style: UP/I/RUF/SIM/PLW/EXE/...) plus the final 7 in
-# sanhw1/hwnorm1c.py. CI pins ruff==0.17.1 so the rule set cannot drift
-# silently; run the same gate locally with `ruff check .`.
+# under the EXPLICIT rule selection in [lint] below: ruff's E4/E7/E9/F defaults
+# plus the classes closed by H9374 (F/B) and H9381/H9385 (style: UP/I/RUF/FLY/
+# SIM/FURB/PLW/EXE). CI pins ruff==0.17.1 so the rule set cannot drift silently;
+# run the same gate locally with `ruff check .`.
+#
+# H9452 (30-12-2026): until that pass the gate ran with no `select`, i.e. ruff's
+# default selection only. That selection enables F401 but not E711/E702/E713/
+# E741 and none of the style classes, so the earlier fixes were not held by CI
+# and 64 findings had re-accumulated in the maintained tree. They were closed
+# behaviour-neutrally (91/91 pytest, hwnorm1c.txt byte-parity test green) and
+# the selection is now explicit so the gate holds them.
 #
 # Excluded by design (never edited to satisfy a linter):
 #   dhaval/, ejf/ — pre-2020 Python-2 legacy research artifacts (xrange,
@@ -21,6 +28,13 @@ exclude = [
 target-version = "py311"
 
 [lint]
-# Rule selection: ruff 0.17.1 defaults, pinned by the CI version (`ruff==0.17.1`
-# in .github/workflows/ci.yml). Do not add a `select` here without re-measuring
-# the whole maintained tree — E-family defaults deliberately exclude E501/E402.
+# Explicit selection (H9452). `E501` (line length) is not selected and `E402`
+# (module import not at top of file) is ignored on purpose — both were outside
+# the gate before this pass (35 E402 sites in the maintained tree on
+# 30-12-2026) and stay outside. Before adding a class, re-measure the whole
+# maintained tree:  ruff check . --select <CLASS> --statistics
+select = ["E4", "E7", "E9", "F", "B", "UP", "I", "RUF", "FLY", "SIM", "FURB", "PLW", "EXE"]
+ignore = ["E402"]
+# EN DASH is legitimate typography in chart/label strings (e.g. "LAN–MW");
+# RUF001 would otherwise flag it as an ambiguous HYPHEN-MINUS.
+allowed-confusables = ["–"]
