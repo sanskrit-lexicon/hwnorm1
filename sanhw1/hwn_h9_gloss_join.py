@@ -81,7 +81,8 @@ def strip_ls(text):
     literary references do not inflate overlap."""
     out_lines = []
     in_ls = False
-    for line in text.split("\n"):
+    for raw_line in text.split("\n"):
+        line = raw_line
         if in_ls:
             if "</ls>" in line:
                 line = line[line.index("</ls>") + len("</ls>") :]
@@ -180,12 +181,12 @@ def run(args):
 
     needed = defaultdict(set)  # dict_code -> {forms}
     for r in rows:
-        for code in r["dicts_a"].split(","):
-            code = code.strip().strip('"')
+        for raw_code in r["dicts_a"].split(","):
+            code = raw_code.strip().strip('"')
             if code:
                 needed[code].add(r["form_a"])
-        for code in r["dicts_b"].split(","):
-            code = code.strip().strip('"')
+        for raw_code in r["dicts_b"].split(","):
+            code = raw_code.strip().strip('"')
             if code:
                 needed[code].add(r["form_b"])
 
@@ -204,8 +205,8 @@ def run(args):
     score_rows = []
     for r in rows:
         lem_a, bod_a, hit_a = set(), set(), 0
-        for code in r["dicts_a"].split(","):
-            code = code.strip().strip('"')
+        for raw_code in r["dicts_a"].split(","):
+            code = raw_code.strip().strip('"')
             res = extracted.get(code)
             if res and r["form_a"] in res:
                 le, bo = res[r["form_a"]]
@@ -214,8 +215,8 @@ def run(args):
                 lem_a |= le
                 bod_a |= bo
         lem_b, bod_b, hit_b = set(), set(), 0
-        for code in r["dicts_b"].split(","):
-            code = code.strip().strip('"')
+        for raw_code in r["dicts_b"].split(","):
+            code = raw_code.strip().strip('"')
             res = extracted.get(code)
             if res and r["form_b"] in res:
                 le, bo = res[r["form_b"]]
@@ -278,7 +279,7 @@ def run(args):
             "source": "csl-orig v02 sibling checkout (kosha.db empty locally: 0 bytes; csl-sqlite cache only mw/ap90/pwg)",
             "counts": dict(det_counter),
             "agreement_with_llm": {
-                f"det={d} x llm={l}": c for (d, l), c in sorted(agree_matrix.items())
+                f"det={d} x llm={llm}": c for (d, llm), c in sorted(agree_matrix.items())
             },
         },
         "coverage": {

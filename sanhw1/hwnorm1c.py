@@ -58,7 +58,7 @@ def rxX_helper(m):
  # m.group(0) == rxX
  x = m.group(1)
  X = m.group(2)
- if (x in rxX_helper_data) and (X == rxX_helper_data[x]):
+ if (x in rxX_helper_data) and (rxX_helper_data[x] == X):
   return 'r'+X
  else:
   # no change
@@ -150,9 +150,9 @@ def main():
  dnorm={}
  recsout=[]
  with open(filein, encoding='utf-8') as f:
-  for line in f:
+  for raw_line in f:
    n = n + 1
-   line = line.rstrip('\r\n')
+   line = raw_line.rstrip('\r\n')
    (key,_dictstr) = line.split(':', 1)
    normkey = normalize_key(key)
    if normkey in dnorm:

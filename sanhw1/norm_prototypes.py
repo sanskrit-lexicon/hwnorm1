@@ -81,9 +81,9 @@ def normalize_am_to_a(key):
 def load_sanhw1_entries(path):
     """Load (hw, set_of_dicts) pairs from sanhw1.txt."""
     entries = []
-    with open(path, "r", encoding="utf-8") as f:
-        for lineno, line in enumerate(f, 1):
-            line = line.rstrip("\r\n")
+    with open(path, encoding="utf-8") as f:
+        for lineno, raw_line in enumerate(f, 1):
+            line = raw_line.rstrip("\r\n")
             if not line:
                 continue
             hw, sep, dictstr = line.partition(":")

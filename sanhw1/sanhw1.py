@@ -102,10 +102,7 @@ def extracthw(filein):
 def whichinstall():
  import os
  path = os.path.realpath(__file__) 
- if path.startswith('/nfs/'):
-  which = 'cologne'
- else: 
-  which = 'xampp'
+ which = 'cologne' if path.startswith('/nfs/') else 'xampp'
  return which
 
 def get_dirmain(code):
@@ -115,11 +112,8 @@ def get_dirmain(code):
   print("ERROR dictyear has no code",code)
   sys.exit(1)
  # depends whether we are running at Cologne or in local installation
- if whichinstall() == 'cologne':
  # dirmain example:  PWGScan/2020/  if code == PWG
-  dirmain = f"{code}Scan/{year}/"
- else:
-  dirmain = code.lower() + '/'  # e.g. pwg/
+ dirmain = f"{code}Scan/{year}/" if whichinstall() == 'cologne' else code.lower() + '/'  # e.g. pwg/
  return dirmain
 
 def addhw(code,d):
@@ -149,16 +143,13 @@ def addhw(code,d):
   #hw = hw0.encode('ascii','replace')
   # this may be un-needed in python3
   try:
-   if pyversion2:
-    hw = hw0.encode('ascii','replace')
-   else:
-    hw = hw0
+   hw = hw0.encode('ascii','replace') if pyversion2 else hw0
   except UnicodeError:
    out = f"HEADWORD ERROR: ihw0={ihw0}"
    print(out)
    print("dict code =",code)
    sys.exit(1)
-  if not hw in d:
+  if hw not in d:
    d[hw] = [code]
   else:
    if code not in d[hw]:

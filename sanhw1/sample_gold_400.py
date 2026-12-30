@@ -174,7 +174,7 @@ def cohens_kappa(labels_a, labels_b):
 
 def score_annotated_csv(csv_path):
     """Score Cohen's kappa and silver-proxy P/R/F0.5 on an annotated gold CSV."""
-    with open(csv_path, "r", encoding="utf-8") as f:
+    with open(csv_path, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
 
     a1, a2 = [], []

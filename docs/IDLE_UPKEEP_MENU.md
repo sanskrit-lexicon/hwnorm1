@@ -1,6 +1,6 @@
 # Idle upkeep menu — what can always be done to keep hwnorm1 updated
 
-_Created: 28-12-2026 · Last updated: 28-12-2026_
+_Created: 28-12-2026 · Last updated: 30-12-2026_
 
 _Dr. Mārcis Gasūns_
 
@@ -16,7 +16,10 @@ tag, 6 unconsumed queue entries, dependabot run green same morning).
 - CI + Semgrep + Changelog lint green on
   [`main`](https://github.com/sanskrit-lexicon/hwnorm1/actions)
 - `python3 -m pytest -q` green (91 tests as of 28-12-2026)
-- `ruff check .` green (CI pins `ruff==0.17.1` so the rule set cannot drift)
+- `ruff check .` green (CI pins `ruff==0.17.1` and, since H9452, `ruff.toml`
+  states the rule set explicitly — `E4/E7/E9/F` plus
+  `B/UP/I/RUF/FLY/SIM/FURB/PLW/EXE`; `E402` ignored on purpose — so neither the
+  linter version nor the rule set can drift silently)
 - changelog released — no unconsumed
   [changelog_queue/](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/changelog_queue)
   entries older than the latest tag
@@ -33,8 +36,8 @@ tag, 6 unconsumed queue entries, dependabot run green same morning).
    [changelog_queue/](https://github.com/sanskrit-lexicon/hwnorm1/tree/main/changelog_queue)
    into [CHANGELOG.md](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/CHANGELOG.md)
    (entries land via the queue, consumed at release-cut — H3355), tag, push.
-   Between releases this is the single highest-value idle item; on 28-12-2026
-   six entries sit unreleased on top of `v0.1.1` (22 commits).
+   Between releases this is the single highest-value idle item; on 30-12-2026
+   eight entries sit unreleased on top of `v0.1.1`.
 3. **Upstream corpus drift check — the real «keep the data code updated».**
    Compare the current `csl-orig` `sanhw1.txt` against the committed copy;
    if drifted, write the drift report *first*, then regenerate the staged

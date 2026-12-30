@@ -63,9 +63,9 @@ def load_hwnorm1c_groups_full(path):
     skipped_lines = 0
     skipped_segments = 0
     total = 0
-    with open(path, "r", encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
+    with open(path, encoding="utf-8") as f:
+        for raw_line in f:
+            line = raw_line.strip()
             if not line:
                 continue
             total += 1

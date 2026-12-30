@@ -11,9 +11,9 @@ def main():
  fileout = sys.argv[2]
  n = 0
  with open(filein, encoding='utf-8') as f, open(fileout, 'w', encoding='utf-8') as fout:
-  for line in f:
+  for raw_line in f:
    n = n + 1
-   line = line.rstrip('\r\n')
+   line = raw_line.rstrip('\r\n')
    m = re.search(r'^(.*?):(.*)$',line)
    if not m:
     print("error at line", n, line)

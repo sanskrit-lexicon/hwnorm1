@@ -56,8 +56,8 @@ def extracthw_mw(filein):
  try:
   with open(filein, encoding="utf-8") as f:
    hws = []
-   for line in f:
-    line = line.rstrip('\r\n')
+   for raw_line in f:
+    line = raw_line.rstrip('\r\n')
     (hw, _dummy1, dummy2) = re.split('\t',line)
     recs = re.split(r';',dummy2)
     firstrec = recs[0]
@@ -74,8 +74,8 @@ def old_extracthw(filein):
   with open(filein, encoding="utf-8") as f:
    hws = []
    L = 0
-   for line in f:
-    line = line.rstrip('\r\n')
+   for raw_line in f:
+    line = raw_line.rstrip('\r\n')
     (_dummy, hw, _dummy2) = re.split(':',line)
     L = L + 1
     hws.append((hw,L))
@@ -151,7 +151,7 @@ def addhw(code,d):
  for (hw0,L) in hws:
   hw = hw0
   curval = f'{code};{L}'  # semi
-  if not hw in d:
+  if hw not in d:
    d[hw] = [curval]
   else:
    oldvals = d[hw]

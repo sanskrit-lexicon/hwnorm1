@@ -92,7 +92,7 @@ def load_dcs_bands(path):
     """SLP1 lemma -> freqBand (5=very-common ... 1=hapax); missing file -> {}."""
     if not path or not os.path.exists(path):
         return {}
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         data = json.load(f)
     return {lemma: entry.get("freqBand", 0)
             for lemma, entry in data.get("lemmas", {}).items()}
@@ -162,10 +162,8 @@ def derive_queries(entries, bands, seed=SEED):
     seen_b = set()
     while len([q for q in queries if q["stratum"] == "B"]) < STRATUM_B_N:
         s = rng.choices(pool_b, weights=[weight(w) for w in pool_b], k=1)[0]
-        if s.endswith("a"):
-            q = s + ("H" if rng.random() < 0.5 else "M")
-        else:  # u / i finals: the uH / iH rules' reverse
-            q = s + "H"
+        # u / i finals: the uH / iH rules' reverse
+        q = s + ("H" if rng.random() < 0.5 else "M") if s.endswith("a") else s + "H"
         if q in seen_b:
             continue
         seen_b.add(q)
@@ -250,11 +248,15 @@ def run_benchmark(queries, entries, bands):
             qb = tier1_key(q["query_form"])
             binary, two_tier = rank_candidates(members, qb, bands)
             rr, h1, h5, gr = metrics_for_query(binary, q["gold_form"], members)
-            agg["mrr"] += rr; agg["recall1"] += h1
-            agg["recall5"] += h5; agg["group_recall5"] += gr
+            agg["mrr"] += rr
+            agg["recall1"] += h1
+            agg["recall5"] += h5
+            agg["group_recall5"] += gr
             rr, h1, h5, gr = metrics_for_query(two_tier, q["gold_form"], members)
-            agg_t["mrr"] += rr; agg_t["recall1"] += h1
-            agg_t["recall5"] += h5; agg_t["group_recall5"] += gr
+            agg_t["mrr"] += rr
+            agg_t["recall1"] += h1
+            agg_t["recall5"] += h5
+            agg_t["group_recall5"] += gr
             if binary[:TOP_K] != two_tier[:TOP_K]:
                 changed += 1
         out = {
@@ -286,7 +288,7 @@ def freeze_csv(queries, path):
 
 def load_frozen_csv(path):
     queries = []
-    with open(path, "r", encoding="utf-8", newline="") as f:
+    with open(path, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
             row["query_id"] = int(row["query_id"])
             row["source_freq_band"] = int(row["source_freq_band"])
