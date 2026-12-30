@@ -78,6 +78,49 @@ def normalize_am_to_a(key):
     return _RE_AM_END.sub("a", key)
 
 
+AP_ONLY_AM_DICTS = frozenset({"AP"})
+
+
+def normalize_am_to_a_ap_only(key, dict_codes, existing_normkeys):
+    """Issue #12 safe rule: drop trailing 'am' only for AP-only attested pairs.
+
+    AP (Apte 1957) prints many neuter nouns with final -m (e.g. 'vanam')
+    where other dictionaries use -a ('vana'). Verbs and indeclinables such
+    as 'gam', 'nam', 'yam', 'aham', 'evam', 'svayam' all occur in other
+    dictionaries, so restricting the rule to AP-only keys that already have
+    a counterpart without -m leaves them untouched.
+    """
+    if not key.endswith("am"):
+        return key
+    if set(dict_codes) != AP_ONLY_AM_DICTS:
+        return key
+    if key[:-1] not in existing_normkeys:
+        return key
+    return key[:-1]
+
+
+def evaluate_am_to_a_ap_only(entries):
+    """Measure the AP-only 'am$ -> a' rule over (hw, dicts) entries."""
+    existing_normkeys = {normalize_key(key) for key, _ in entries}
+    changed = []
+    protected = []
+    for key, codes in entries:
+        norm = normalize_key(key)
+        if not norm.endswith("am"):
+            continue
+        updated = normalize_am_to_a_ap_only(norm, codes, existing_normkeys)
+        if updated != norm:
+            changed.append((key, norm, updated))
+        else:
+            protected.append(norm)
+    return {
+        "candidate_count": len(changed) + len(protected),
+        "changed_count": len(changed),
+        "protected_count": len(protected),
+        "changed_sample": changed[:10],
+    }
+
+
 def load_sanhw1_entries(path):
     """Load (hw, set_of_dicts) pairs from sanhw1.txt."""
     entries = []
@@ -248,6 +291,7 @@ if __name__ == "__main__":
     res10 = evaluate_key_rule(all_entries, normalize_yaro_dve)
     res10_guarded = evaluate_key_rule(all_entries, normalize_yaro_dve_guarded)
     res12 = evaluate_key_rule(all_entries, normalize_am_to_a)
+    res12_ap_only = evaluate_am_to_a_ap_only(all_entries)
 
     if as_json:
         summary = {
@@ -261,6 +305,7 @@ if __name__ == "__main__":
             "issue_10_yaro_dve": {k: v for k, v in res10.items() if not k.endswith("_sample")},
             "issue_10_yaro_dve_guarded": {k: v for k, v in res10_guarded.items() if not k.endswith("_sample")},
             "issue_12_am_to_a": {k: v for k, v in res12.items() if not k.endswith("_sample")},
+            "issue_12_am_to_a_ap_only": {k: v for k, v in res12_ap_only.items() if not k.endswith("_sample")},
         }
         print(json.dumps(summary, indent=2, ensure_ascii=False))
     else:
@@ -278,3 +323,4 @@ if __name__ == "__main__":
 
         print("\n=== Issue #12 (am$ -> a) ===")
         print({k: v for k, v in res12.items() if k != "changed_sample"})
+        print("AP-only attested-pair rule:", {k: v for k, v in res12_ap_only.items() if k != "changed_sample"})
