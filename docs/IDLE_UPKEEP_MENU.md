@@ -37,7 +37,9 @@ tag, 6 unconsumed queue entries, dependabot run green same morning).
    into [CHANGELOG.md](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/CHANGELOG.md)
    (entries land via the queue, consumed at release-cut — H3355), tag, push.
    Between releases this is the single highest-value idle item; on 30-12-2026
-   eight entries sit unreleased on top of `v0.1.1`.
+   `v0.2.0` consumed ten entries and left the queue empty. Releases are
+   PR-gated — see "Releases are PR-gated" in
+   [`CLAUDE.md`](https://github.com/sanskrit-lexicon/hwnorm1/blob/main/CLAUDE.md).
 3. **Upstream corpus drift check — the real «keep the data code updated».**
    Compare the current `csl-orig` `sanhw1.txt` against the committed copy;
    if drifted, write the drift report *first*, then regenerate the staged

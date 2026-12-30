@@ -1,4 +1,4 @@
-_Created: 15-05-2026 · Last updated: 05-09-2026_
+_Created: 15-05-2026 · Last updated: 30-12-2026_
 
 # CLAUDE.md
 
@@ -42,6 +42,23 @@ This repository uses the **Cologne tooling-repo taxonomy**. All issues must have
 - **Data Quality** — data-pipeline issues, integrity
 - **Developer Experience** — tech-debt, infrastructure, docs
 - **Community** — questions, proposals, discussions
+
+## Releases are PR-gated
+
+Cut a release in three steps, never in one:
+
+1. Promote on a `release-vX.Y.Z` branch and land it by PR (`/cut-release`:
+   `--apply`, no `--tag`).
+2. `git fetch origin`, fast-forward `main`, and tag the **merge commit**. Before
+   `git tag`, assert that `git rev-parse HEAD` equals the PR's merge SHA — make
+   the assertion abort the command. On 30-12-2026 (PR #65) a quiet fetch that
+   did not advance `main` put `v0.2.0` on the pre-release commit; it was
+   corrected within a minute, but only because the error was caught at once.
+3. `gh release create` with the `## [X.Y.Z]` section as notes, then
+   `cut_release.py . --verify-tag X.Y.Z`.
+
+The repository's only webhook is Zenodo (`release` events): a wrong tag is
+announced the moment its release is published.
 
 ## Cross-Repo Coordination
 
